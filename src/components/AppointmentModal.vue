@@ -51,44 +51,55 @@
                 <Sun class="w-8 h-8 text-brand-yellow animate-spin-slow" />
               </div>
               <h4 class="text-2xl font-bold font-heading text-[#0A3366]">
-                Tour Request Received!
+                {{ deliveryOk ? 'Tour Request Received!' : 'One Quick Tap to Confirm!' }}
               </h4>
-              <p class="text-xs sm:text-sm text-[#566593] leading-relaxed">
-                Thank you, <strong class="text-[#0A3366]">{{ submittedInfo?.parentName }}</strong>! Your tour request for <strong class="text-[#0A3366]">{{ submittedInfo?.childDetails }}</strong> on <strong class="text-[#00BDE0] font-bold">{{ submittedInfo?.preferredDate }}</strong> at <strong class="text-[#00BDE0] font-bold">{{ submittedInfo?.preferredTime }}</strong> has been prepared.
+              <p v-if="deliveryOk" class="text-xs sm:text-sm text-[#566593] leading-relaxed">
+                Thank you, <strong class="text-[#0A3366]">{{ submittedInfo?.parentName }}</strong>! Your tour request for <strong class="text-[#0A3366]">{{ submittedInfo?.childDetails }}</strong><span v-if="submittedInfo?.preferredDate"> on <strong class="text-[#00BDE0] font-bold">{{ submittedInfo?.preferredDate }}</strong></span><span v-if="submittedInfo?.preferredTime"> at <strong class="text-[#00BDE0] font-bold">{{ submittedInfo?.preferredTime }}</strong></span> has been sent to our director.
               </p>
-              <p class="text-xs text-[#566593]">
-                Sent to <strong class="text-[#0A3366]">sunnyskiescare@gmail.com</strong> and WhatsApp (<strong class="text-[#0A3366]">+1 703 606-1557</strong>). Form fields have been cleared.
+              <p v-else class="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3 leading-relaxed">
+                Our email relay is temporarily busy — tap <strong>Send via Text (SMS)</strong> or <strong>Open in Gmail</strong> below so we receive your request right away!
               </p>
 
-              <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200">
+              <div v-if="deliveryOk" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200">
                 <Check class="w-3.5 h-3.5 text-emerald-600" />
-                <span>Notification copy sent to sunnyskiescare@gmail.com</span>
+                <span>Notification sent to sunnyskiescare@gmail.com</span>
               </div>
 
               <div class="pt-4 space-y-3 max-w-md mx-auto">
-                <!-- Primary Action: Open in Gmail -->
+                <!-- Primary Action: Text / SMS -->
+                <a 
+                  :href="smsUrl"
+                  @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'modal_confirm' })"
+                  class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#0A3366] hover:bg-[#031B4E] shadow-lg transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
+                >
+                  <MessageSquare class="w-5 h-5 text-amber-300 shrink-0" />
+                  <span>Send via Text / SMS (+1 703 606-1557)</span>
+                </a>
+
+                <!-- Secondary Action: Open in Gmail -->
                 <a 
                   :href="gmailUrl" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#EA4335] hover:bg-[#d93025] shadow-lg shadow-red-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
+                  class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-white bg-[#EA4335] hover:bg-[#d93025] shadow-md shadow-red-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
                 >
                   <Mail class="w-5 h-5 text-white shrink-0" />
                   <span>Open in Gmail (sunnyskiescare@gmail.com)</span>
                 </a>
 
-                <!-- Secondary Action: WhatsApp -->
+                <!-- Tertiary Action: WhatsApp -->
                 <a 
                   :href="whatsappUrl" 
                   target="_blank" 
                   rel="noopener noreferrer"
+                  @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'modal_confirm' })"
                   class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-md shadow-emerald-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
                 >
                   <IconWhatsApp class="w-4 h-4 fill-current shrink-0" />
                   <span>Chat on WhatsApp (+1 703 606-1557)</span>
                 </a>
 
-                <!-- Tertiary Action: Default Email -->
+                <!-- Default Email -->
                 <a 
                   :href="emailUrl"
                   class="w-full py-2.5 px-6 rounded-2xl font-semibold text-xs text-[#0A3366] bg-[#ECF5FB] hover:bg-[#CCF2F9] border border-[#00BDE0]/30 shadow-sm transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
@@ -142,11 +153,10 @@
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs font-bold text-[#0A3366] uppercase tracking-wider mb-1.5">
-                    Email Address <span class="text-[#00BDE0]">*</span>
+                    Email Address <span class="text-gray-400 font-normal">(optional)</span>
                   </label>
                   <input 
                     type="email" 
-                    required 
                     v-model="form.email"
                     placeholder="parent@example.com"
                     class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/30 focus:border-[#00BDE0] text-sm text-[#0A3366]"
@@ -170,14 +180,13 @@
               <!-- Program Selection -->
               <div>
                 <label class="block text-xs font-bold text-[#0A3366] uppercase tracking-wider mb-1.5">
-                  Program of Interest <span class="text-[#00BDE0]">*</span>
+                  Program of Interest <span class="text-gray-400 font-normal">(optional)</span>
                 </label>
                 <select 
-                  required 
                   v-model="form.program"
                   class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/30 focus:border-[#00BDE0] text-sm bg-white text-[#0A3366]"
                 >
-                  <option value="" disabled>Select a program</option>
+                  <option value="">Select a program (Optional)</option>
                   <option value="Infant & Newborn Care (0-12 Mo)">Infant & Newborn Care (0–12 Mo)</option>
                   <option value="Toddler Discovery & Puzzles (1-3 Yr)">Toddler Discovery & Puzzles (1–3 Yr)</option>
                   <option value="Preschool Readiness & Circle Time (3-5 Yr)">Preschool Readiness & Circle Time (3–5 Yr)</option>
@@ -190,11 +199,10 @@
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs font-bold text-[#0A3366] uppercase tracking-wider mb-1.5">
-                    Preferred Tour Date <span class="text-[#00BDE0]">*</span>
+                    Preferred Tour Date <span class="text-gray-400 font-normal">(optional)</span>
                   </label>
                   <input 
                     type="date" 
-                    required 
                     v-model="form.preferredDate"
                     :min="minDate"
                     class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/30 focus:border-[#00BDE0] text-sm text-[#0A3366]"
@@ -203,14 +211,13 @@
 
                 <div>
                   <label class="block text-xs font-bold text-[#0A3366] uppercase tracking-wider mb-1.5">
-                    Preferred Time Slot <span class="text-[#00BDE0]">*</span>
+                    Preferred Time Slot <span class="text-gray-400 font-normal">(optional)</span>
                   </label>
                   <select 
-                    required 
                     v-model="form.preferredTime"
                     class="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/30 focus:border-[#00BDE0] text-sm bg-white text-[#0A3366]"
                   >
-                    <option value="" disabled>Select convenient time (6am - 6pm)</option>
+                    <option value="">Any convenient time (6am - 6pm)</option>
                     <option value="6:30 AM - Early Morning Drop-in">6:30 AM – Early Morning Drop-in</option>
                     <option value="9:30 AM - Circle Time & Activity Session">9:30 AM – Circle Time & Activity Session</option>
                     <option value="11:30 AM - Lunch & CACFP Meal Routine">11:30 AM – Lunch & CACFP Meal Routine</option>
@@ -237,10 +244,11 @@
               <!-- Submit Button -->
               <button 
                 type="submit"
-                class="w-full py-3.5 rounded-full text-sm font-bold text-white bg-[#00BDE0] hover:bg-[#00A1BE] shadow-md shadow-[#00BDE0]/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer transform hover:-translate-y-0.5"
+                :disabled="isSubmitting"
+                class="w-full py-3.5 rounded-full text-sm font-bold text-white bg-[#00BDE0] hover:bg-[#00A1BE] disabled:opacity-60 shadow-md shadow-[#00BDE0]/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer transform hover:-translate-y-0.5"
               >
-                <span>Confirm & Request Tour Booking</span>
-                <ArrowRight class="w-4 h-4 text-white" />
+                <span>{{ isSubmitting ? 'Sending Request...' : 'Confirm & Request Tour Booking' }}</span>
+                <ArrowRight v-if="!isSubmitting" class="w-4 h-4 text-white" />
               </button>
 
               <div class="text-center pt-1">
@@ -260,8 +268,16 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import { Calendar, Phone, Mail, ArrowRight, Sun, X, Check } from 'lucide-vue-next'
+import { Calendar, Phone, Mail, ArrowRight, Sun, X, Check, MessageSquare } from 'lucide-vue-next'
 import IconWhatsApp from './icons/IconWhatsApp.vue'
+import {
+  submitLead,
+  buildSmsUrl,
+  buildWhatsAppUrl,
+  buildGmailUrl,
+  buildMailtoUrl,
+  trackLeadEvent
+} from '../utils/leadSubmit.js'
 
 const props = defineProps({
   isOpen: {
@@ -273,7 +289,10 @@ const props = defineProps({
 const emit = defineEmits(['close'])
 
 const isSubmitted = ref(false)
+const isSubmitting = ref(false)
+const deliveryOk = ref(true)
 const submittedInfo = ref(null)
+const smsUrl = ref('')
 const whatsappUrl = ref('')
 const emailUrl = ref('')
 const gmailUrl = ref('')
@@ -312,51 +331,62 @@ const closeModal = () => {
   emit('close')
 }
 
-const submitAppointment = () => {
+const submitAppointment = async () => {
+  if (isSubmitting.value) return
+  isSubmitting.value = true
+
   // Capture submitted info before emptying fields
-  submittedInfo.value = { ...form.value }
+  const snapshot = { ...form.value }
+  submittedInfo.value = snapshot
+
+  const plainSummary =
+    `Hi Sunny Skies Daycare! Tour Booking Request:\n` +
+    `Parent: ${snapshot.parentName}\n` +
+    `Phone: ${snapshot.phone}\n` +
+    (snapshot.email ? `Email: ${snapshot.email}\n` : '') +
+    `Child: ${snapshot.childDetails}\n` +
+    `Program: ${snapshot.program || 'General Tour'}\n` +
+    `Date: ${snapshot.preferredDate || 'Flexible'} | Time: ${snapshot.preferredTime || 'Flexible'}\n` +
+    (snapshot.notes ? `Notes: ${snapshot.notes}` : '')
 
   // Build WhatsApp Message
   const waText = `*Sunny Skies Daycare Tour Booking Request*\n\n` +
-    `👤 *Parent Name:* ${form.value.parentName}\n` +
-    `📞 *Phone:* ${form.value.phone}\n` +
-    `✉️ *Email:* ${form.value.email}\n` +
-    `👶 *Child:* ${form.value.childDetails}\n` +
-    `🎒 *Program:* ${form.value.program || 'Not specified'}\n` +
-    `📅 *Preferred Date:* ${form.value.preferredDate}\n` +
-    `⏰ *Preferred Time:* ${form.value.preferredTime}\n` +
-    `📝 *Special Notes:* ${form.value.notes || 'None'}`
+    `👤 *Parent Name:* ${snapshot.parentName}\n` +
+    `📞 *Phone:* ${snapshot.phone}\n` +
+    (snapshot.email ? `✉️ *Email:* ${snapshot.email}\n` : '') +
+    `👶 *Child:* ${snapshot.childDetails}\n` +
+    `🎒 *Program:* ${snapshot.program || 'Not specified'}\n` +
+    `📅 *Preferred Date:* ${snapshot.preferredDate || 'Flexible'}\n` +
+    `⏰ *Preferred Time:* ${snapshot.preferredTime || 'Flexible'}\n` +
+    `📝 *Special Notes:* ${snapshot.notes || 'None'}`
 
-  whatsappUrl.value = `https://wa.me/17036061557?text=${encodeURIComponent(waText)}`
+  smsUrl.value = buildSmsUrl(plainSummary)
+  whatsappUrl.value = buildWhatsAppUrl(waText)
 
   // Build Email to sunnyskiescare@gmail.com
-  const mailSubject = `Tour Booking: ${form.value.childDetails} (${form.value.preferredDate} at ${form.value.preferredTime})`
-  const mailBody = `Parent Name: ${form.value.parentName}\nPhone: ${form.value.phone}\nEmail: ${form.value.email}\nChild Details: ${form.value.childDetails}\nProgram: ${form.value.program}\nPreferred Date: ${form.value.preferredDate}\nPreferred Time: ${form.value.preferredTime}\nNotes: ${form.value.notes}\n\nSent via Sunny Skies Daycare Website`
-  emailUrl.value = `mailto:sunnyskiescare@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`
-  gmailUrl.value = `https://mail.google.com/mail/?view=cm&fs=1&to=sunnyskiescare@gmail.com&su=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`
+  const mailSubject = `Tour Booking: ${snapshot.childDetails} (${snapshot.preferredDate || 'Flexible Date'})`
+  const mailBody = `${plainSummary}\n\nSent via Sunny Skies Daycare Website`
+  emailUrl.value = buildMailtoUrl(mailSubject, mailBody)
+  gmailUrl.value = buildGmailUrl(mailSubject, mailBody)
 
-  // Background dispatch directly to sunnyskiescare@gmail.com inbox
-  try {
-    fetch('https://formsubmit.co/ajax/sunnyskiescare@gmail.com', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
-      },
-      body: JSON.stringify({
-        _subject: `New Daycare Tour Request: ${submittedInfo.value.childDetails} (${submittedInfo.value.preferredDate})`,
-        "Parent Name": submittedInfo.value.parentName,
-        "Phone": submittedInfo.value.phone,
-        "Email": submittedInfo.value.email,
-        "Child Details": submittedInfo.value.childDetails,
-        "Program": submittedInfo.value.program || 'General Tour',
-        "Preferred Date": submittedInfo.value.preferredDate,
-        "Preferred Time": submittedInfo.value.preferredTime,
-        "Notes": submittedInfo.value.notes || 'None',
-        _template: 'table'
-      })
-    }).catch(() => {})
-  } catch (err) {}
+  const result = await submitLead({
+    formName: 'Floating Quick Tour Modal',
+    subject: `New Daycare Tour Request: ${snapshot.childDetails} (${snapshot.preferredDate || 'Flexible'})`,
+    replyTo: snapshot.email,
+    fields: {
+      'Parent Name': snapshot.parentName,
+      'Phone': snapshot.phone,
+      'Email': snapshot.email || 'Not provided',
+      'Child Details': snapshot.childDetails,
+      'Program': snapshot.program || 'General Tour',
+      'Preferred Date': snapshot.preferredDate || 'Flexible',
+      'Preferred Time': snapshot.preferredTime || 'Flexible',
+      'Notes': snapshot.notes || 'None'
+    }
+  })
+
+  deliveryOk.value = result.ok
+  isSubmitting.value = false
 
   // Reset form fields immediately
   resetForm()

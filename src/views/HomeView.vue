@@ -239,22 +239,46 @@
                     <Check class="w-7 h-7 text-[#00BDE0]" />
                   </div>
                   <h3 class="text-xl font-bold font-heading text-[#0A3366]">
-                    Tour Request Received!
+                    {{ mobileDeliveryOk ? 'Tour Request Received!' : 'One Quick Tap to Confirm!' }}
                   </h3>
-                  <p class="text-xs text-[#566593] leading-relaxed px-2">
-                    Thank you, <strong class="text-[#0A3366]">{{ mobileSubmittedInfo?.parentName }}</strong>! Your tour request for <strong class="text-[#0A3366]">{{ mobileSubmittedInfo?.childDetails }}</strong> on <strong class="text-[#00BDE0]">{{ mobileSubmittedInfo?.preferredDate || 'Upcoming date' }}</strong> ({{ mobileSubmittedInfo?.preferredTime || 'Preferred time' }}) has been dispatched to our director.
+                  <p v-if="mobileDeliveryOk" class="text-xs text-[#566593] leading-relaxed px-2">
+                    Thank you, <strong class="text-[#0A3366]">{{ mobileSubmittedInfo?.parentName }}</strong>! Your tour request for <strong class="text-[#0A3366]">{{ mobileSubmittedInfo?.childDetails }}</strong> on <strong class="text-[#00BDE0]">{{ mobileSubmittedInfo?.preferredDate || 'Upcoming date' }}</strong> ({{ mobileSubmittedInfo?.preferredTime || 'Preferred time' }}) has been sent to our director.
+                  </p>
+                  <p v-else class="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3 leading-relaxed">
+                    Our email relay is temporarily busy — tap <strong>Send via Text (SMS)</strong> or <strong>Call Now</strong> below so our director gets your request instantly!
                   </p>
 
                   <div class="space-y-2.5 pt-2">
+                    <!-- Instant Text (SMS) Direct Confirm -->
+                    <a 
+                      :href="mobileSmsUrl"
+                      @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'mobile_hero_confirm' })"
+                      class="w-full py-3.5 px-5 rounded-2xl font-bold text-xs sm:text-sm text-white bg-[#0A3366] hover:bg-[#031B4E] shadow-md flex items-center justify-center gap-2.5 transition-all"
+                    >
+                      <MessageSquare class="w-4 h-4 text-amber-300 shrink-0" />
+                      <span>Send via Text / SMS (+1 703 606-1557)</span>
+                    </a>
+
+                    <!-- Direct Call -->
+                    <a 
+                      href="tel:+17036061557"
+                      @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'mobile_hero_confirm' })"
+                      class="w-full py-3 px-5 rounded-2xl font-bold text-xs text-[#0A3366] bg-[#ECF5FB] hover:bg-[#CCF2F9] border border-[#00BDE0]/30 flex items-center justify-center gap-2 transition-all"
+                    >
+                      <Phone class="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                      <span>Call Director: (703) 606-1557</span>
+                    </a>
+
                     <!-- WhatsApp Direct Confirm -->
                     <a 
                       :href="mobileWhatsappUrl"
                       target="_blank"
                       rel="noopener noreferrer"
-                      class="w-full py-3.5 px-5 rounded-2xl font-bold text-xs sm:text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-md flex items-center justify-center gap-2.5 transition-all"
+                      @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'mobile_hero_confirm' })"
+                      class="w-full py-3 px-5 rounded-2xl font-bold text-xs sm:text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-md flex items-center justify-center gap-2.5 transition-all"
                     >
                       <IconWhatsApp class="w-4 h-4 fill-current shrink-0" />
-                      <span>Chat on WhatsApp (+1 703 606-1557)</span>
+                      <span>Chat on WhatsApp</span>
                     </a>
 
                     <!-- Gmail Direct Confirm -->
@@ -262,19 +286,10 @@
                       :href="mobileGmailUrl"
                       target="_blank"
                       rel="noopener noreferrer"
-                      class="w-full py-3 px-5 rounded-2xl font-bold text-xs sm:text-sm text-white bg-[#EA4335] hover:bg-[#d93025] shadow-md flex items-center justify-center gap-2.5 transition-all"
+                      class="w-full py-2.5 px-5 rounded-2xl font-bold text-xs text-[#EA4335] bg-red-50 hover:bg-red-100 border border-red-200 flex items-center justify-center gap-2 transition-all"
                     >
-                      <Mail class="w-4 h-4 text-white shrink-0" />
+                      <Mail class="w-3.5 h-3.5 text-[#EA4335] shrink-0" />
                       <span>Open in Gmail (sunnyskiescare@gmail.com)</span>
-                    </a>
-
-                    <!-- Direct Call -->
-                    <a 
-                      href="tel:+17036061557"
-                      class="w-full py-3 px-5 rounded-2xl font-bold text-xs text-[#0A3366] bg-[#ECF5FB] hover:bg-[#CCF2F9] border border-[#00BDE0]/30 flex items-center justify-center gap-2 transition-all"
-                    >
-                      <Phone class="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                      <span>Call Director: (703) 606-1557</span>
                     </a>
 
                     <button 
@@ -354,14 +369,13 @@
 
                     <div>
                       <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
-                        Program of Interest <span class="text-[#00BDE0]">*</span>
+                        Program of Interest <span class="text-gray-400 font-normal">(optional)</span>
                       </label>
                       <select 
-                        required 
                         v-model="mobileForm.program"
                         class="w-full px-3 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-xs sm:text-sm text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
                       >
-                        <option value="" disabled>Select Daycare Program</option>
+                        <option value="">Select Daycare Program (Optional)</option>
                         <option value="Infants Care in Lorton VA (Newborn - 16 Mo)">Infants Care (Newborn – 16 Months)</option>
                         <option value="Toddlers Care in Lorton VA (16 Mo - 3 Yrs)">Toddlers Care (16 Mo – 3 Years)</option>
                         <option value="Pre-K & Preschool in Lorton VA (3 - 5 Yrs)">Pre-K & Preschool (3 – 5 Years)</option>
@@ -406,27 +420,28 @@
                   <div class="pt-1.5">
                     <button 
                       type="submit"
-                      class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#00BDE0] hover:bg-[#00A1BE] shadow-lg shadow-[#00BDE0]/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer transform active:scale-95"
+                      :disabled="isMobileSubmitting"
+                      class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#00BDE0] hover:bg-[#00A1BE] disabled:opacity-60 shadow-lg shadow-[#00BDE0]/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer transform active:scale-95"
                     >
                       <Calendar class="w-4 h-4 text-white" />
-                      <span>Confirm & Request Daycare Tour</span>
-                      <ArrowRight class="w-4 h-4 text-white" />
+                      <span>{{ isMobileSubmitting ? 'Sending Request...' : 'Confirm & Request Daycare Tour' }}</span>
+                      <ArrowRight v-if="!isMobileSubmitting" class="w-4 h-4 text-white" />
                     </button>
                   </div>
 
                   <!-- Quick One-Tap Contact Pills -->
                   <div class="grid grid-cols-2 gap-2 pt-1 text-center">
                     <a 
-                      href="https://wa.me/17036061557?text=Hi%20Sunny%20Skies%20Daycare%2C%20I%20would%20like%20to%20inquire%20about%20daycare%20enrollment."
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="sms:+17036061557?&body=Hi%20Sunny%20Skies%20Daycare%2C%20I%20would%20like%20to%20inquire%20about%20daycare%20openings%20and%20a%20tour."
+                      @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'mobile_hero_form' })"
                       class="py-2.5 px-3 rounded-xl bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200 flex items-center justify-center gap-1.5 hover:bg-emerald-100 transition-colors"
                     >
-                      <IconWhatsApp class="w-3.5 h-3.5 fill-current shrink-0" />
-                      <span>WhatsApp Chat</span>
+                      <MessageSquare class="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                      <span>Text Us (SMS)</span>
                     </a>
                     <a 
                       href="tel:+17036061557"
+                      @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'mobile_hero_form' })"
                       class="py-2.5 px-3 rounded-xl bg-blue-50 text-[#0A3366] text-xs font-bold border border-blue-200 flex items-center justify-center gap-1.5 hover:bg-blue-100 transition-colors"
                     >
                       <Phone class="w-3.5 h-3.5 text-[#00BDE0] shrink-0" />
@@ -883,12 +898,6 @@
     <!-- Latest Childcare Guides & Parenting Articles (New SEO & Internal Linking Hub) -->
     <section class="py-16 sm:py-20 bg-[#F6FAFC] border-t border-gray-100">
       <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-        
-        <!-- Google AdSense Contextual Content Unit -->
-        <AdSenseUnit 
-          format="auto" 
-          container-class="bg-white rounded-3xl p-4 sm:p-5 border border-gray-100 shadow-sm" 
-        />
 
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div class="max-w-2xl">
@@ -1066,15 +1075,23 @@ import {
   Baby,
   School,
   Check,
-  Mail
+  Mail,
+  MessageSquare
 } from 'lucide-vue-next'
 import IconWhatsApp from '../components/icons/IconWhatsApp.vue'
 import SocialIcons from '../components/SocialIcons.vue'
 import ShowcaseGallery from '../components/ShowcaseGallery.vue'
 import CitationsAccreditationSection from '../components/CitationsAccreditationSection.vue'
 import TopSeoKeywords from '../components/TopSeoKeywords.vue'
-import AdSenseUnit from '../components/AdSenseUnit.vue'
 import { blogs } from '../data/blogs.js'
+import {
+  submitLead,
+  buildSmsUrl,
+  buildWhatsAppUrl,
+  buildGmailUrl,
+  buildMailtoUrl,
+  trackLeadEvent
+} from '../utils/leadSubmit.js'
 
 const activeHeroTab = ref('flyer')
 const featuredBlogs = blogs.slice(0, 3)
@@ -1090,7 +1107,10 @@ const mobileForm = ref({
   preferredTime: ''
 })
 const isMobileSubmitted = ref(false)
+const isMobileSubmitting = ref(false)
+const mobileDeliveryOk = ref(true)
 const mobileSubmittedInfo = ref(null)
+const mobileSmsUrl = ref('')
 const mobileWhatsappUrl = ref('')
 const mobileEmailUrl = ref('')
 const mobileGmailUrl = ref('')
@@ -1098,46 +1118,57 @@ const mobileGmailUrl = ref('')
 const todayStr = new Date().toISOString().split('T')[0]
 const minDate = ref(todayStr)
 
-const submitMobileForm = () => {
-  mobileSubmittedInfo.value = { ...mobileForm.value }
+const submitMobileForm = async () => {
+  if (isMobileSubmitting.value) return
+  isMobileSubmitting.value = true
+
+  const snapshot = { ...mobileForm.value }
+  mobileSubmittedInfo.value = snapshot
+
+  const plainSummary =
+    `Hi Sunny Skies Daycare! Tour Request:\n` +
+    `Parent: ${snapshot.parentName}\n` +
+    `Phone: ${snapshot.phone}\n` +
+    (snapshot.email ? `Email: ${snapshot.email}\n` : '') +
+    `Child: ${snapshot.childDetails}\n` +
+    `Program: ${snapshot.program || 'General Inquiry'}\n` +
+    `Date: ${snapshot.preferredDate || 'Flexible'} | Time: ${snapshot.preferredTime || 'Flexible'}`
 
   const waText = `*Sunny Skies Daycare Tour Booking Request*\n\n` +
-    `👤 *Parent Name:* ${mobileForm.value.parentName}\n` +
-    `📞 *Phone:* ${mobileForm.value.phone}\n` +
-    (mobileForm.value.email ? `✉️ *Email:* ${mobileForm.value.email}\n` : '') +
-    `👶 *Child:* ${mobileForm.value.childDetails}\n` +
-    `🎒 *Program:* ${mobileForm.value.program || 'Not specified'}\n` +
-    `📅 *Preferred Date:* ${mobileForm.value.preferredDate || 'Flexible'}\n` +
-    `⏰ *Preferred Time:* ${mobileForm.value.preferredTime || 'Flexible'}`
+    `👤 *Parent Name:* ${snapshot.parentName}\n` +
+    `📞 *Phone:* ${snapshot.phone}\n` +
+    (snapshot.email ? `✉️ *Email:* ${snapshot.email}\n` : '') +
+    `👶 *Child:* ${snapshot.childDetails}\n` +
+    `🎒 *Program:* ${snapshot.program || 'Not specified'}\n` +
+    `📅 *Preferred Date:* ${snapshot.preferredDate || 'Flexible'}\n` +
+    `⏰ *Preferred Time:* ${snapshot.preferredTime || 'Flexible'}`
 
-  mobileWhatsappUrl.value = `https://wa.me/17036061557?text=${encodeURIComponent(waText)}`
+  mobileSmsUrl.value = buildSmsUrl(plainSummary)
+  mobileWhatsappUrl.value = buildWhatsAppUrl(waText)
 
-  const mailSubject = `Mobile Tour Booking: ${mobileForm.value.childDetails} (${mobileForm.value.preferredDate || 'Date TBD'})`
-  const mailBody = `Parent Name: ${mobileForm.value.parentName}\nPhone: ${mobileForm.value.phone}\nEmail: ${mobileForm.value.email || 'N/A'}\nChild Details: ${mobileForm.value.childDetails}\nProgram: ${mobileForm.value.program}\nPreferred Date: ${mobileForm.value.preferredDate}\nPreferred Time: ${mobileForm.value.preferredTime}\n\nSubmitted via Sunny Skies Daycare Mobile Hero Form`
+  const mailSubject = `Mobile Tour Booking: ${snapshot.childDetails} (${snapshot.preferredDate || 'Date TBD'})`
+  const mailBody = `${plainSummary}\n\nSubmitted via Sunny Skies Daycare Mobile Hero Form`
 
-  mobileEmailUrl.value = `mailto:sunnyskiescare@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`
-  mobileGmailUrl.value = `https://mail.google.com/mail/?view=cm&fs=1&to=sunnyskiescare@gmail.com&su=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`
+  mobileEmailUrl.value = buildMailtoUrl(mailSubject, mailBody)
+  mobileGmailUrl.value = buildGmailUrl(mailSubject, mailBody)
 
-  try {
-    fetch('https://formsubmit.co/ajax/sunnyskiescare@gmail.com', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
-      },
-      body: JSON.stringify({
-        _subject: `New Daycare Tour Request (Mobile): ${mobileSubmittedInfo.value.childDetails}`,
-        "Parent Name": mobileSubmittedInfo.value.parentName,
-        "Phone": mobileSubmittedInfo.value.phone,
-        "Email": mobileSubmittedInfo.value.email || 'Not provided',
-        "Child Details": mobileSubmittedInfo.value.childDetails,
-        "Program": mobileSubmittedInfo.value.program || 'General Inquiry',
-        "Preferred Date": mobileSubmittedInfo.value.preferredDate || 'Flexible',
-        "Preferred Time": mobileSubmittedInfo.value.preferredTime || 'Flexible',
-        _template: 'table'
-      })
-    }).catch(() => {})
-  } catch (err) {}
+  const result = await submitLead({
+    formName: 'Home Mobile Hero Tour Form',
+    subject: `New Daycare Tour Request (Mobile): ${snapshot.childDetails}`,
+    replyTo: snapshot.email,
+    fields: {
+      'Parent Name': snapshot.parentName,
+      'Phone': snapshot.phone,
+      'Email': snapshot.email || 'Not provided',
+      'Child Details': snapshot.childDetails,
+      'Program': snapshot.program || 'General Inquiry',
+      'Preferred Date': snapshot.preferredDate || 'Flexible',
+      'Preferred Time': snapshot.preferredTime || 'Flexible'
+    }
+  })
+
+  mobileDeliveryOk.value = result.ok
+  isMobileSubmitting.value = false
 
   mobileForm.value = {
     parentName: '',

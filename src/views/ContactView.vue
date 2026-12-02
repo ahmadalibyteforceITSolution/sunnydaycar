@@ -152,10 +152,9 @@
               </div>
 
               <div>
-                <label class="block text-xs font-bold text-[#0A3366] uppercase mb-1.5">Email Address *</label>
+                <label class="block text-xs font-bold text-[#0A3366] uppercase mb-1.5">Email Address <span class="text-gray-400 font-normal">(optional)</span></label>
                 <input 
                   type="email" 
-                  required 
                   v-model="contactForm.email"
                   placeholder="name@example.com"
                   class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/30 focus:border-[#00BDE0] text-sm text-[#0A3366]"
@@ -185,9 +184,10 @@
 
               <button 
                 type="submit"
-                class="w-full py-3.5 rounded-full text-sm font-bold text-white bg-[#00BDE0] hover:bg-[#00A1BE] shadow-md shadow-[#00BDE0]/25 transition-all flex items-center justify-center gap-2 cursor-pointer transform hover:-translate-y-0.5"
+                :disabled="isSending"
+                class="w-full py-3.5 rounded-full text-sm font-bold text-white bg-[#00BDE0] hover:bg-[#00A1BE] disabled:opacity-60 shadow-md shadow-[#00BDE0]/25 transition-all flex items-center justify-center gap-2 cursor-pointer transform hover:-translate-y-0.5"
               >
-                <span>Send Message</span>
+                <span>{{ isSending ? 'Sending Message...' : 'Send Message' }}</span>
                 <Send class="w-4 h-4 text-white" />
               </button>
 
@@ -197,39 +197,53 @@
                 enter-from-class="opacity-0 translate-y-2"
                 enter-to-class="opacity-100 translate-y-0"
               >
-                <div v-if="sentSuccess" class="p-6 bg-[#FCFDFF] border-2 border-emerald-500/40 rounded-2xl shadow-md space-y-4">
-                  <div class="flex items-center gap-2 text-emerald-700 font-bold text-sm">
-                    <Check class="w-5 h-5 text-emerald-600 shrink-0" />
-                    <span>Inquiry Sent & Forwarded to Gmail!</span>
+                <div v-if="sentSuccess" class="p-6 bg-[#FCFDFF] border-2 rounded-2xl shadow-md space-y-4" :class="deliveryOk ? 'border-emerald-500/40' : 'border-amber-400'">
+                  <div class="flex items-center gap-2 font-bold text-sm" :class="deliveryOk ? 'text-emerald-700' : 'text-amber-800'">
+                    <Check class="w-5 h-5 shrink-0" :class="deliveryOk ? 'text-emerald-600' : 'text-amber-600'" />
+                    <span>{{ deliveryOk ? 'Inquiry Sent to Our Director!' : 'Tap Below to Send Your Message Instantly!' }}</span>
                   </div>
-                  <p class="text-xs text-[#566593] leading-relaxed">
-                    Thank you <strong class="text-[#0A3366]">{{ lastSentInfo?.name }}</strong>! Your inquiry has been forwarded to <strong class="text-[#0A3366]">sunnyskiescare@gmail.com</strong>. You can also open Gmail directly below or chat with us on WhatsApp.
+                  <p v-if="deliveryOk" class="text-xs text-[#566593] leading-relaxed">
+                    Thank you <strong class="text-[#0A3366]">{{ lastSentInfo?.name }}</strong>! Your inquiry has been delivered to <strong class="text-[#0A3366]">sunnyskiescare@gmail.com</strong>. For an even faster reply, text or call us directly below.
+                  </p>
+                  <p v-else class="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3 leading-relaxed">
+                    Our email relay is temporarily busy — tap <strong>Send via Text (SMS)</strong>, <strong>Open in Gmail</strong>, or <strong>Call (703) 606-1557</strong> below so we receive your inquiry immediately!
                   </p>
                   
                   <div class="pt-2 space-y-2.5">
-                    <!-- Primary: Open Directly in Gmail -->
+                    <!-- Primary: Text / SMS -->
+                    <a 
+                      :href="smsUrl"
+                      @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'contact_confirm' })"
+                      class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#0A3366] hover:bg-[#031B4E] shadow-lg transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
+                    >
+                      <MessageSquare class="w-5 h-5 text-amber-300 shrink-0" />
+                      <span>Send via Text / SMS (+1 703 606-1557)</span>
+                    </a>
+
+                    <!-- Secondary: Open Directly in Gmail -->
                     <a 
                       :href="gmailUrl" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#EA4335] hover:bg-[#d93025] shadow-lg shadow-red-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
+                      class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-white bg-[#EA4335] hover:bg-[#d93025] shadow-md shadow-red-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
                     >
                       <Mail class="w-5 h-5 text-white shrink-0" />
                       <span>Open in Gmail (sunnyskiescare@gmail.com)</span>
                     </a>
 
-                    <!-- Secondary: WhatsApp -->
+                    <!-- Tertiary: WhatsApp -->
                     <a 
                       :href="whatsappUrl" 
                       target="_blank" 
                       rel="noopener noreferrer"
+                      @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'contact_confirm' })"
                       class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-md shadow-emerald-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
                     >
                       <IconWhatsApp class="w-4 h-4 fill-current shrink-0" />
                       <span>Chat on WhatsApp (+1 703 606-1557)</span>
                     </a>
 
-                    <!-- Tertiary: Default Mail App -->
+                    <!-- Default Mail App -->
                     <a 
                       :href="mailtoUrl"
                       class="w-full py-2.5 px-6 rounded-2xl font-semibold text-xs text-[#0A3366] bg-[#ECF5FB] hover:bg-[#CCF2F9] border border-[#00BDE0]/30 shadow-sm transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
@@ -385,13 +399,24 @@
 
 <script setup>
 import { ref } from 'vue'
-import { Phone, Mail, MapPin, Clock, Send, ArrowRight, Check, Instagram, Facebook, Youtube } from 'lucide-vue-next'
+import { Phone, Mail, MapPin, Clock, Send, ArrowRight, Check, Instagram, Facebook, Youtube, MessageSquare } from 'lucide-vue-next'
 import IconWhatsApp from '../components/icons/IconWhatsApp.vue'
 import IconTikTok from '../components/icons/IconTikTok.vue'
+import {
+  submitLead,
+  buildSmsUrl,
+  buildWhatsAppUrl,
+  buildGmailUrl,
+  buildMailtoUrl,
+  trackLeadEvent
+} from '../utils/leadSubmit.js'
 
 const sentSuccess = ref(false)
+const isSending = ref(false)
+const deliveryOk = ref(true)
 const openFaq = ref(0)
 const lastSentInfo = ref(null)
+const smsUrl = ref('')
 const whatsappUrl = ref('')
 const mailtoUrl = ref('')
 const gmailUrl = ref('')
@@ -404,7 +429,10 @@ const contactForm = ref({
   message: ''
 })
 
-const sendMessage = () => {
+const sendMessage = async () => {
+  if (isSending.value) return
+  isSending.value = true
+
   const name = contactForm.value.name.trim()
   const phone = contactForm.value.phone.trim()
   const email = contactForm.value.email.trim()
@@ -414,46 +442,48 @@ const sendMessage = () => {
   // Save submitted details for confirmation display
   lastSentInfo.value = { name, phone, email, subject, message }
 
+  const plainSummary =
+    `Hi Sunny Skies Daycare! Inquiry from ${name}\n` +
+    `Phone: ${phone}\n` +
+    (email ? `Email: ${email}\n` : '') +
+    `Subject: ${subject}\n` +
+    `Message: ${message}`
+
   // Build formatted text for WhatsApp
   const waText = `*Sunny Skies Daycare Inquiry*\n\n` +
     `👤 *Parent Name:* ${name}\n` +
     `📞 *Phone:* ${phone}\n` +
-    `✉️ *Email:* ${email}\n` +
+    (email ? `✉️ *Email:* ${email}\n` : '') +
     `📋 *Subject:* ${subject}\n\n` +
     `💬 *Message:*\n${message}`
 
-  whatsappUrl.value = `https://wa.me/17036061557?text=${encodeURIComponent(waText)}`
+  smsUrl.value = buildSmsUrl(plainSummary)
+  whatsappUrl.value = buildWhatsAppUrl(waText)
 
   // Build email links to sunnyskiescare@gmail.com
   const emailSubject = `Daycare Inquiry from ${name}: ${subject}`
-  const emailBody = `Parent Name: ${name}\nPhone: ${phone}\nEmail: ${email}\nSubject: ${subject}\n\nMessage:\n${message}\n\n---\nSent via Sunny Skies Daycare Website`
-  mailtoUrl.value = `mailto:sunnyskiescare@gmail.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`
-  gmailUrl.value = `https://mail.google.com/mail/?view=cm&fs=1&to=sunnyskiescare@gmail.com&su=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`
+  const emailBody = `Parent Name: ${name}\nPhone: ${phone}\nEmail: ${email || 'Not provided'}\nSubject: ${subject}\n\nMessage:\n${message}\n\n---\nSent via Sunny Skies Daycare Website`
+  mailtoUrl.value = buildMailtoUrl(emailSubject, emailBody)
+  gmailUrl.value = buildGmailUrl(emailSubject, emailBody)
 
-  // Dispatch background notification directly to sunnyskiescare@gmail.com inbox
-  try {
-    fetch('https://formsubmit.co/ajax/sunnyskiescare@gmail.com', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
-      },
-      body: JSON.stringify({
-        _subject: `Daycare Inquiry from ${name}: ${subject}`,
-        "Parent Name": name,
-        "Phone": phone,
-        "Email": email,
-        "Subject": subject,
-        "Message": message,
-        _template: 'table'
-      })
-    }).catch(() => {})
-  } catch (err) {}
+  const result = await submitLead({
+    formName: 'Contact Page Inquiry Form',
+    subject: emailSubject,
+    replyTo: email,
+    fields: {
+      'Parent Name': name,
+      'Phone': phone,
+      'Email': email || 'Not provided',
+      'Subject': subject,
+      'Message': message
+    }
+  })
 
-  // Set sent success flag
+  deliveryOk.value = result.ok
+  isSending.value = false
   sentSuccess.value = true
 
-  // Empty all form fields ("after send messgae filed is empty")
+  // Empty all form fields
   contactForm.value = {
     name: '',
     phone: '',

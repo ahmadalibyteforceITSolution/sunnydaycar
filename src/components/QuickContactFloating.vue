@@ -28,6 +28,7 @@
         href="https://wa.me/17036061557?text=Hello%20Sunny%20Skies%20Daycare!%20I%20would%20like%20to%20inquire%20about%20childcare%20enrollment."
         target="_blank"
         rel="noopener noreferrer"
+        @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'floating_desktop' })"
         class="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20ba5a] text-white px-4 py-2.5 rounded-full shadow-lg transition-all duration-300 transform hover:-translate-y-0.5 border border-white text-xs font-bold"
         title="Chat on WhatsApp: +1 (703) 606-1557"
         aria-label="WhatsApp"
@@ -39,6 +40,7 @@
       <!-- Direct Phone Call Button -->
       <a 
         href="tel:+17036061557"
+        @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'floating_desktop' })"
         class="group flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#031B4E] to-[#0A3366] hover:from-[#0A3366] hover:to-[#00BDE0] text-white px-4 py-2.5 rounded-full shadow-lg border border-[#00BDE0]/30 transition-all duration-300 transform hover:-translate-y-0.5 text-xs font-bold"
         title="Call Sunny Skies Daycare: +1 (703) 606-1557"
         aria-label="Direct Call to Sunny Skies Daycare"
@@ -48,7 +50,7 @@
       </a>
     </div>
 
-    <!-- MOBILE PERSISTENT CALL, WHATSAPP & TOUR BAR (100% Fully Responsive on All Phones) -->
+    <!-- MOBILE PERSISTENT CALL, TEXT (SMS) & TOUR BAR (100% Fully Responsive on All Phones) -->
     <div 
       class="sm:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/98 backdrop-blur-md border-t border-gray-200 px-2.5 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] shadow-[0_-4px_20px_rgba(0,0,0,0.08)]"
     >
@@ -56,6 +58,7 @@
         <!-- 1. Direct Phone Call (One-Touch) -->
         <a 
           href="tel:+17036061557"
+          @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'floating_mobile' })"
           class="min-w-0 flex items-center justify-center gap-1.5 bg-[#0A3366] active:bg-[#031B4E] text-white py-2.5 px-1 rounded-xl font-bold text-xs shadow-sm border border-[#00BDE0]/30 transition-transform active:scale-95"
           title="Call Sunny Skies Daycare: (703) 606-1557"
           aria-label="Direct Call to Daycare Provider"
@@ -64,17 +67,16 @@
           <span class="truncate">Call Now</span>
         </a>
 
-        <!-- 2. WhatsApp Instant Chat -->
+        <!-- 2. Instant Text / SMS (Preferred by US Parents) -->
         <a 
-          href="https://wa.me/17036061557?text=Hello%20Sunny%20Skies%20Daycare!%20I%20would%20like%20to%20inquire%20about%20childcare%20enrollment."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="min-w-0 flex items-center justify-center gap-1.5 bg-[#25D366] active:bg-[#20ba5a] text-white py-2.5 px-1 rounded-xl font-bold text-xs shadow-sm transition-transform active:scale-95"
-          title="Chat with us on WhatsApp"
-          aria-label="WhatsApp"
+          href="sms:+17036061557?&body=Hi%20Sunny%20Skies%20Daycare!%20I%20would%20like%20to%20inquire%20about%20childcare%20openings%20and%20book%20a%20tour."
+          @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'floating_mobile' })"
+          class="min-w-0 flex items-center justify-center gap-1.5 bg-emerald-600 active:bg-emerald-700 text-white py-2.5 px-1 rounded-xl font-bold text-xs shadow-sm transition-transform active:scale-95"
+          title="Text Sunny Skies Daycare: (703) 606-1557"
+          aria-label="Text SMS"
         >
-          <IconWhatsApp class="w-3.5 h-3.5 fill-current shrink-0" />
-          <span class="truncate">WhatsApp</span>
+          <MessageSquare class="w-3.5 h-3.5 text-white shrink-0" />
+          <span class="truncate">Text Us</span>
         </a>
 
         <!-- 3. Book In-Person Tour -->
@@ -100,9 +102,10 @@
 
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
-import { Phone, ArrowUp, Calendar } from 'lucide-vue-next'
+import { Phone, ArrowUp, Calendar, MessageSquare } from 'lucide-vue-next'
 import IconWhatsApp from './icons/IconWhatsApp.vue'
 import AppointmentModal from './AppointmentModal.vue'
+import { trackLeadEvent } from '../utils/leadSubmit.js'
 
 const showScrollTop = ref(false)
 const isModalOpen = ref(false)

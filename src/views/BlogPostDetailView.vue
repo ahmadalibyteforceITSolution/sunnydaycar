@@ -443,34 +443,60 @@
           <Sun class="w-8 h-8 text-[#00BDE0]" />
         </div>
         <h3 class="text-2xl font-bold font-heading text-brand-navy">
-          Tour Inquiry Received!
+          {{ deliveryOk ? 'Tour Inquiry Received!' : 'One Quick Tap to Confirm!' }}
         </h3>
-        <p class="text-sm text-brand-slate leading-relaxed">
-          Thank you, <strong class="text-brand-navy">{{ submittedInfo?.parentName }}</strong>! We have received your inquiry for <strong class="text-brand-navy">{{ submittedInfo?.childDetails }}</strong>.
+        <p v-if="deliveryOk" class="text-sm text-brand-slate leading-relaxed">
+          Thank you, <strong class="text-brand-navy">{{ submittedInfo?.parentName }}</strong>! Your inquiry for <strong class="text-brand-navy">{{ submittedInfo?.childDetails }}</strong> has been sent to our director.
         </p>
-        <p class="text-xs text-gray-500">
+        <p v-else class="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3 leading-relaxed">
+          Our email relay is temporarily busy — tap <strong>Send via Text (SMS)</strong> or <strong>Call Now</strong> below so we receive your inquiry immediately!
+        </p>
+        <p v-if="deliveryOk" class="text-xs text-gray-500">
           Our CDA Certified provider will contact you shortly at <strong>{{ submittedInfo?.phone }}</strong> to confirm tour availability.
         </p>
 
         <div class="pt-4 space-y-3 max-w-md mx-auto">
-          <!-- Primary: WhatsApp Confirmation -->
+          <!-- Primary: Text / SMS Confirmation -->
           <a 
-            :href="whatsappUrl" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-lg shadow-emerald-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
+            :href="smsUrl"
+            @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'blog_confirm' })"
+            class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#0A3366] hover:bg-[#031B4E] shadow-lg transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
           >
-            <IconWhatsApp class="w-5 h-5 fill-current shrink-0" />
-            <span>Confirm on WhatsApp (+1 703 606-1557)</span>
+            <MessageSquare class="w-5 h-5 text-amber-300 shrink-0" />
+            <span>Send via Text / SMS (+1 703 606-1557)</span>
           </a>
 
           <!-- Direct Call -->
           <a 
             href="tel:+17036061557"
+            @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'blog_confirm' })"
             class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-brand-navy bg-[#ECF5FB] hover:bg-[#CCF2F9] border border-[#00BDE0]/30 shadow-sm transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
           >
             <Phone class="w-4 h-4 text-[#00BDE0] shrink-0" />
-            <span>Call Miss Ali: +1 (703) 606-1557</span>
+            <span>Call Now: +1 (703) 606-1557</span>
+          </a>
+
+          <!-- WhatsApp Confirmation -->
+          <a 
+            :href="whatsappUrl" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'blog_confirm' })"
+            class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-md shadow-emerald-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
+          >
+            <IconWhatsApp class="w-5 h-5 fill-current shrink-0" />
+            <span>Chat on WhatsApp</span>
+          </a>
+
+          <!-- Gmail Confirmation -->
+          <a 
+            :href="gmailUrl" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="w-full py-2.5 px-6 rounded-2xl font-semibold text-xs text-[#EA4335] bg-red-50 hover:bg-red-100 border border-red-200 flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <Mail class="w-4 h-4 text-[#EA4335] shrink-0" />
+            <span>Open in Gmail (sunnyskiescare@gmail.com)</span>
           </a>
 
           <!-- Close Button -->
@@ -526,8 +552,18 @@ import {
   Utensils,
   Building,
   ShieldCheck,
-  Lightbulb
+  Lightbulb,
+  Sun,
+  MessageSquare,
+  Mail
 } from 'lucide-vue-next'
+import {
+  submitLead,
+  buildSmsUrl,
+  buildWhatsAppUrl,
+  buildGmailUrl,
+  trackLeadEvent
+} from '../utils/leadSubmit.js'
 
 const route = useRoute()
 const router = useRouter()
@@ -536,8 +572,12 @@ const relatedBlogs = computed(() => getRelatedBlogs(route.params.slug, 3))
 
 // Form State
 const isSubmitted = ref(false)
+const isSubmitting = ref(false)
+const deliveryOk = ref(true)
 const submittedInfo = ref(null)
+const smsUrl = ref('')
 const whatsappUrl = ref('')
+const gmailUrl = ref('')
 
 const minDate = computed(() => {
   const today = new Date()
@@ -565,44 +605,94 @@ function getDirectWhatsAppLink() {
   return `https://wa.me/17036061557?text=${encodeURIComponent(text)}`
 }
 
-function submitSidebarForm() {
-  submittedInfo.value = { ...sidebarForm.value }
-  
-  const waText = `*Sunny Skies Daycare Tour Inquiry from Blog*\n\n` +
-    `👤 *Parent Name:* ${sidebarForm.value.parentName}\n` +
-    `📞 *Phone:* ${sidebarForm.value.phone}\n` +
-    `👶 *Child Age:* ${sidebarForm.value.childDetails}\n` +
-    `🎒 *Program:* ${sidebarForm.value.program || 'General Daycare Inquiry'}\n` +
-    `📄 *Source Article:* ${blog.value?.title || 'Childcare Guide'}`
+async function submitSidebarForm() {
+  if (isSubmitting.value) return
+  isSubmitting.value = true
 
-  whatsappUrl.value = `https://wa.me/17036061557?text=${encodeURIComponent(waText)}`
-  
+  const snapshot = { ...sidebarForm.value }
+  submittedInfo.value = snapshot
+  const articleTitle = blog.value?.title || 'Childcare Guide'
+
+  const plainSummary =
+    `Hi Sunny Skies Daycare! Blog Inquiry:\n` +
+    `Parent: ${snapshot.parentName}\n` +
+    `Phone: ${snapshot.phone}\n` +
+    `Child Age: ${snapshot.childDetails}\n` +
+    `Program: ${snapshot.program || 'General Daycare Inquiry'}\n` +
+    `Article: ${articleTitle}`
+
+  const waText = `*Sunny Skies Daycare Tour Inquiry from Blog*\n\n` +
+    `👤 *Parent Name:* ${snapshot.parentName}\n` +
+    `📞 *Phone:* ${snapshot.phone}\n` +
+    `👶 *Child Age:* ${snapshot.childDetails}\n` +
+    `🎒 *Program:* ${snapshot.program || 'General Daycare Inquiry'}\n` +
+    `📄 *Source Article:* ${articleTitle}`
+
+  smsUrl.value = buildSmsUrl(plainSummary)
+  whatsappUrl.value = buildWhatsAppUrl(waText)
+  gmailUrl.value = buildGmailUrl(`Blog Tour Inquiry: ${snapshot.childDetails}`, plainSummary)
+
+  const result = await submitLead({
+    formName: 'Blog Sidebar Tour Form',
+    subject: `New Blog Tour Inquiry: ${snapshot.childDetails} (${snapshot.parentName})`,
+    fields: {
+      'Parent Name': snapshot.parentName,
+      'Phone': snapshot.phone,
+      'Child Details': snapshot.childDetails,
+      'Program': snapshot.program || 'General Daycare Inquiry',
+      'Source Article': articleTitle
+    }
+  })
+
+  deliveryOk.value = result.ok
+  isSubmitting.value = false
   sidebarForm.value = { parentName: '', phone: '', childDetails: '', program: '' }
   isSubmitted.value = true
-
-  if (typeof window !== 'undefined') {
-    window.open(whatsappUrl.value, '_blank')
-  }
 }
 
-function submitInArticleForm() {
-  submittedInfo.value = { ...quickForm.value }
+async function submitInArticleForm() {
+  if (isSubmitting.value) return
+  isSubmitting.value = true
+
+  const snapshot = { ...quickForm.value }
+  submittedInfo.value = snapshot
+  const articleTitle = blog.value?.title || 'Childcare Guide'
+
+  const plainSummary =
+    `Hi Sunny Skies Daycare! Blog Tour Request:\n` +
+    `Parent: ${snapshot.parentName}\n` +
+    `Phone: ${snapshot.phone}\n` +
+    `Child: ${snapshot.childDetails}\n` +
+    `Preferred Date: ${snapshot.preferredDate || 'Flexible'}\n` +
+    `Article: ${articleTitle}`
 
   const waText = `*Sunny Skies Daycare Tour Request from Blog*\n\n` +
-    `👤 *Parent Name:* ${quickForm.value.parentName}\n` +
-    `📞 *Phone:* ${quickForm.value.phone}\n` +
-    `👶 *Child Details:* ${quickForm.value.childDetails}\n` +
-    `📅 *Preferred Date:* ${quickForm.value.preferredDate || 'Flexible'}\n` +
-    `📄 *Source Article:* ${blog.value?.title || 'Childcare Guide'}`
+    `👤 *Parent Name:* ${snapshot.parentName}\n` +
+    `📞 *Phone:* ${snapshot.phone}\n` +
+    `👶 *Child Details:* ${snapshot.childDetails}\n` +
+    `📅 *Preferred Date:* ${snapshot.preferredDate || 'Flexible'}\n` +
+    `📄 *Source Article:* ${articleTitle}`
 
-  whatsappUrl.value = `https://wa.me/17036061557?text=${encodeURIComponent(waText)}`
+  smsUrl.value = buildSmsUrl(plainSummary)
+  whatsappUrl.value = buildWhatsAppUrl(waText)
+  gmailUrl.value = buildGmailUrl(`Blog Tour Request: ${snapshot.childDetails}`, plainSummary)
 
+  const result = await submitLead({
+    formName: 'Blog In-Article Tour Form',
+    subject: `New Blog Tour Request: ${snapshot.childDetails} (${snapshot.parentName})`,
+    fields: {
+      'Parent Name': snapshot.parentName,
+      'Phone': snapshot.phone,
+      'Child Details': snapshot.childDetails,
+      'Preferred Date': snapshot.preferredDate || 'Flexible',
+      'Source Article': articleTitle
+    }
+  })
+
+  deliveryOk.value = result.ok
+  isSubmitting.value = false
   quickForm.value = { parentName: '', phone: '', childDetails: '', preferredDate: '' }
   isSubmitted.value = true
-
-  if (typeof window !== 'undefined') {
-    window.open(whatsappUrl.value, '_blank')
-  }
 }
 
 const relatedGuidesFour = computed(() => getRelatedBlogs(route.params.slug, 4))
