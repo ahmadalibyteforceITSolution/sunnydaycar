@@ -1,35 +1,31 @@
-# Sunny Skies Daycare - Lorton, VA
+# Sunny Skies Daycare Center
 
-> A warm, nurturing, CDA Certified home-based daycare in Lorton, Virginia, dedicated to infant care, toddler discovery, preschool preparation, and school-age care (Newborn to 15 years).
+> Licensed, Child Development Associate (CDA) certified family home daycare in Lorton, Virginia (Fairfax County, 22079), serving families with infant care, toddler discovery, Pre-K readiness, before and after school care (ages newborn to 15), complimentary USDA CACFP meals, Virginia Child Care Subsidy, and Military MCCYN fee assistance.
 
-## Core Information
-- Name: Sunny Skies Daycare
-- Website: https://www.sunnyskiesydaycarecenter.com/
-- Phone: +1 (703) 606-1557
-- Email: sunnyskiescare@gmail.com
-- Location: Lorton, Fairfax County, Virginia 22079, United States
-- Hours: Monday - Friday, 6:00 AM - 6:00 PM
-- Age Range: Newborn to 15 Years Old
+Sunny Skies Daycare Center operates Monday through Friday from 6:00 AM to 6:00 PM in Lorton, VA 22079. Direct phone, SMS, and WhatsApp: +1 (703) 606-1557. Email: sunnyskiescare@gmail.com.
 
-## Accreditation & Certifications
-- CDA (Child Development Associate) Certified Provider
-- Pediatric CPR, AED & First Aid Certified
-- Virginia State Licensed / Compliant Home Childcare
-- Active USDA CACFP & WIC Approved Food Program
-- Military Fee Assistance (Child Care Aware / MCCYN) Accepted
+## Core Pages
 
-## Programs Offered
-- Infant & Newborn Loving Care (0–12 Months): Individualized sleep and bottle logs, gentle holding, tummy time, sensory tracking.
-- Toddler Exploration (1–3 Years): Montessori-style wooden tangram puzzles, building blocks, fine motor sensory crafts, gentle potty training support.
-- Preschool & Kindergarten Readiness (3–5 Years): Alphabet tracing, early phonics, numbers 1–100, calendar and weather forecasting, cutting & painting.
-- School-Age & Homework Club (5–15 Years): Supervised before and after-school care, quiet homework tutoring, board games (UNO, chess), constructive toys.
-- Wholesome Nutrition: Homemade breakfasts, warm balanced lunches, and fresh daily fruits (bananas, apples, grapes).
-- Outdoor Play: Safe, fenced yard with active games, gross motor fun, and neighborhood nature walks.
+- [Home](https://www.sunnyskiesydaycarecenter.com/): Overview of Sunny Skies Daycare Center, CDA credentials, operating hours, and instant parent message form.
+- [Programs & Services](https://www.sunnyskiesydaycarecenter.com/services): Age-grouped childcare programs from newborn to 15 years, daily timetable, and weekly USDA CACFP menu explorer.
+- [About Our Educator](https://www.sunnyskiesydaycarecenter.com/about): Credentials, Virginia Department of Education licensing, Pediatric CPR/AED & First Aid certification, and home care philosophy.
+- [Book a Tour](https://www.sunnyskiesydaycarecenter.com/appointment): Schedule an in-person tour of our infant nursery, playrooms, and fenced outdoor yard in Lorton, VA.
+- [Contact Us](https://www.sunnyskiesydaycarecenter.com/contact): Direct phone, SMS, WhatsApp, email, service area map, and enrollment inquiry form.
+- [Accreditations & Regulatory Citations](https://www.sunnyskiesydaycarecenter.com/citations): Official Virginia licensing, CDA Council, AAP safe sleep, and USDA CACFP references.
 
-## Online Presence & Inquiries
-- Website: https://www.sunnyskiesydaycarecenter.com/
-- Schedule a Tour: https://www.sunnyskiesydaycarecenter.com/appointment
-- Privacy Policy: https://www.sunnyskiesydaycarecenter.com/privacy-policy
-- Instagram: https://www.instagram.com/sunnyskiesdaycare_/
-- TikTok: https://www.tiktok.com/@sunnyskiesdaycare
-- Facebook: https://www.facebook.com/share/1DrwMMXzaZ/
+## Parenting & Childcare Guides
+
+- [All Parenting & Childcare Guides](https://www.sunnyskiesydaycarecenter.com/blog): Complete library of 50 evidence-based early childhood and Northern Virginia parenting guides.
+- [Choosing Licensed Daycare in Lorton, VA](https://www.sunnyskiesydaycarecenter.com/blog/choosing-licensed-daycare-lorton-va): Parent checklist for evaluating licensed family day homes and caregiver ratios in Fairfax County.
+- [Infant Safe Sleep Guidelines](https://www.sunnyskiesydaycarecenter.com/blog/safe-sleep-guidelines-infants-daycare): American Academy of Pediatrics (AAP) compliant crib and nap safety protocols.
+- [USDA CACFP Nutrition Program Benefits](https://www.sunnyskiesydaycarecenter.com/blog/cacfp-usda-food-program-benefits): How complimentary whole-grain breakfasts, hot lunches, and fresh fruit snacks support early growth.
+- [Fairfax County Child Care Subsidy Guide](https://www.sunnyskiesydaycarecenter.com/blog/fairfax-county-child-care-subsidy-application-guide): Step-by-step guide to applying for Virginia Child Care Subsidy in Fairfax County.
+- [Military MCCYN Child Care Assistance](https://www.sunnyskiesydaycarecenter.com/blog/military-childcare-subsidies-mccyn-northern-va): Off-base military fee assistance guide for Fort Belvoir and Northern Virginia families.
+- [Fairfax County Kindergarten Readiness](https://www.sunnyskiesydaycarecenter.com/blog/kindergarten-readiness-skills-fairfax-county): Essential phonics, math, and social-emotional Pre-K skills for FCPS readiness.
+
+## Optional
+
+- [Privacy Policy](https://www.sunnyskiesydaycarecenter.com/privacy-policy): Family data protection, COPPA compliance, and website privacy standards.
+- [Terms of Service](https://www.sunnyskiesydaycarecenter.com/terms-of-service): Website terms of use and service disclaimers.
+- [XML Sitemap](https://www.sunnyskiesydaycarecenter.com/sitemap.xml): Machine-readable index of all published pages and parenting guides.
+- [Agentic Resource Discovery Manifest](https://www.sunnyskiesydaycarecenter.com/.well-known/ard.json): JSON-LD ARD manifest for AI agent resource discovery.

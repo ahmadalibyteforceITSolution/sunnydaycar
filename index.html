@@ -13,22 +13,44 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="google-site-verification" content="BOjT0kGR_McCIO-QuLElMXZwW_IegjbjcA0pxgTt6BI" />
     <meta name="google-adsense-account" content="ca-pub-1888138480311828" />
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1888138480311828" crossorigin="anonymous"></script>
 
-    <!-- Google Tag Manager -->
+    <!-- Preload LCP Hero Background for Instant Discovery -->
+    <link rel="preload" as="image" href="/images/hero-classy-bg.jpg" fetchpriority="high" />
+
+    <!-- Deferred Google Tag Manager & AdSense (Loads after interaction or idle so FCP/LCP/TBT stay fast) -->
     <script>
-      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-      })(window,document,'script','dataLayer','GTM-PSTC3SX4');
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      (function() {
+        var loaded = false;
+        function loadThirdParty() {
+          if (loaded) return;
+          loaded = true;
+          // 1. Google Tag Manager
+          window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+          var gtm = document.createElement('script');
+          gtm.async = true;
+          gtm.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PSTC3SX4';
+          document.head.appendChild(gtm);
+          // 2. Google AdSense
+          var ads = document.createElement('script');
+          ads.async = true;
+          ads.crossOrigin = 'anonymous';
+          ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1888138480311828';
+          document.head.appendChild(ads);
+        }
+        ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function(evt) {
+          window.addEventListener(evt, loadThirdParty, { once: true, passive: true });
+        });
+        window.addEventListener('load', function() {
+          setTimeout(loadThirdParty, 3500);
+        });
+      })();
     </script>
-    <!-- End Google Tag Manager -->
 
     <link rel="canonical" href="https://www.sunnyskiesydaycarecenter.com/" />
+    <link rel="ard" href="https://www.sunnyskiesydaycarecenter.com/.well-known/ard.json" type="application/json" />
     <meta name="theme-color" content="#00BDE0" />
 
     <!-- Google Search & Universal High-Resolution Favicons (Exact Logo, 48px Multiple Square) -->

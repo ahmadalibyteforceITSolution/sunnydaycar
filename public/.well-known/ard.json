@@ -1,0 +1,61 @@
+{
+  "@context": [
+    "https://schema.org",
+    "https://agenticresourcediscovery.org/ns/v0.91"
+  ],
+  "@type": "ArdManifest",
+  "entries": [
+    {
+      "@type": "AgenticResource",
+      "identifier": "urn:air:sunnyskiesydaycarecenter.com:site:llms-directory",
+      "displayName": "Sunny Skies Daycare Documentation & Directory",
+      "type": "llms-txt",
+      "description": "Structured Markdown directory of Sunny Skies Daycare Center programs, Virginia licensing credentials, USDA CACFP nutrition, Fairfax County subsidy guides, and contact details in Lorton, VA.",
+      "url": "https://www.sunnyskiesydaycarecenter.com/llms.txt",
+      "representativeQueries": [
+        "Find licensed home daycare programs in Lorton VA",
+        "Check hours, age groups, and CACFP meals at Sunny Skies Daycare",
+        "Does Sunny Skies Daycare accept Virginia Child Care Subsidy or Military MCCYN?"
+      ]
+    },
+    {
+      "@type": "AgenticResource",
+      "identifier": "urn:air:sunnyskiesydaycarecenter.com:booking:tour-appointment",
+      "displayName": "Schedule an In-Person Daycare Tour",
+      "type": "web",
+      "description": "Online tour scheduling and enrollment availability inquiry page for Sunny Skies Daycare Center in Lorton, Virginia (22079).",
+      "url": "https://www.sunnyskiesydaycarecenter.com/appointment",
+      "representativeQueries": [
+        "Book a daycare tour at Sunny Skies Daycare in Lorton VA",
+        "Check infant or toddler childcare openings in 22079",
+        "Schedule a visit with a CDA certified provider near Fort Belvoir"
+      ]
+    },
+    {
+      "@type": "AgenticResource",
+      "identifier": "urn:air:sunnyskiesydaycarecenter.com:programs:childcare-services",
+      "displayName": "Childcare Programs, Daily Schedule & CACFP Menu",
+      "type": "web",
+      "description": "Detailed breakdown of Infant Care (0-12m), Toddler Discovery (1-3y), Pre-K Readiness (3-5y), Before & After School Care (5-15y), interactive program estimator, and weekly USDA CACFP menu.",
+      "url": "https://www.sunnyskiesydaycarecenter.com/services",
+      "representativeQueries": [
+        "What age groups and programs does Sunny Skies Daycare offer?",
+        "View the weekly USDA CACFP daycare meal menu in Lorton VA",
+        "Compare infant, toddler, preschool, and after-school daily schedules"
+      ]
+    },
+    {
+      "@type": "AgenticResource",
+      "identifier": "urn:air:sunnyskiesydaycarecenter.com:resources:parenting-guides",
+      "displayName": "Northern Virginia Parenting & Early Childhood Guides",
+      "type": "web",
+      "description": "Library of 50 CDA-reviewed early childhood guides covering AAP safe sleep, CACFP nutrition, Fairfax County childcare subsidies, Military MCCYN, and kindergarten readiness.",
+      "url": "https://www.sunnyskiesydaycarecenter.com/blog",
+      "representativeQueries": [
+        "Read Fairfax County child care subsidy application guide",
+        "Learn about AAP safe sleep standards and infant milestones",
+        "Read Military MCCYN childcare guide near Fort Belvoir VA"
+      ]
+    }
+  ]
+}

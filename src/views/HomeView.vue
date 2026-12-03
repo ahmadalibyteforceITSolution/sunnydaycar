@@ -144,7 +144,7 @@
                 <div class="relative aspect-[4/5] rounded-2xl overflow-hidden bg-gray-100">
                   <img 
                     v-if="activeHeroTab === 'flyer'"
-                    src="/flyer.png" 
+                    src="/images/hero-flyer.jpg" 
                     alt="Sunny Skies Daycare Program Flyer" 
                     title="Sunny Skies Daycare Program Flyer - Ages Newborn to 15 Years"
                     width="400"
