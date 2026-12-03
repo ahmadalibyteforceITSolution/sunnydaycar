@@ -1140,8 +1140,7 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
-import gsap from 'gsap'
+import { ref } from 'vue'
 import { 
   Clock, 
   Users, 
@@ -1172,7 +1171,7 @@ import SocialIcons from '../components/SocialIcons.vue'
 import ShowcaseGallery from '../components/ShowcaseGallery.vue'
 import CitationsAccreditationSection from '../components/CitationsAccreditationSection.vue'
 import TopSeoKeywords from '../components/TopSeoKeywords.vue'
-import { blogs } from '../data/blogs.js'
+import { featuredBlogs } from '../data/featuredBlogs.js'
 import {
   submitLead,
   buildSmsUrl,
@@ -1183,7 +1182,6 @@ import {
 } from '../utils/leadSubmit.js'
 
 const activeHeroTab = ref('flyer')
-const featuredBlogs = blogs.slice(0, 3)
 
 // Hero Quick Message Form State (Desktop & Mobile)
 const mobileForm = ref({
@@ -1266,14 +1264,4 @@ const submitMobileForm = async () => {
   }
   isMobileSubmitted.value = true
 }
-
-onMounted(() => {
-  const tl = gsap.timeline({ defaults: { ease: 'power2.out' } })
-  tl.from('.hero-badge', { opacity: 0, y: -15, duration: 0.5 })
-    .from('.hero-title', { opacity: 0, y: 25, duration: 0.7 }, '-=0.3')
-    .from('.hero-subtitle', { opacity: 0, y: 20, duration: 0.6 }, '-=0.4')
-    .from('.hero-specs', { opacity: 0, y: 15, duration: 0.5 }, '-=0.3')
-    .from('.hero-cta', { opacity: 0, y: 15, duration: 0.5 }, '-=0.2')
-    .from('.hero-visual', { opacity: 0, scale: 0.95, duration: 0.8 }, '-=0.6')
-})
 </script>

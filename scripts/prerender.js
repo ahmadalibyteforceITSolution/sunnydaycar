@@ -696,8 +696,12 @@ for (const route of staticRoutes) {
     html = html.replace('</head>', `${schemaTag}</head>`)
   }
 
-  // 8. Inject Pre-rendered Body into #app
-  html = html.replace(/<div id="app"[^>]*>.*?<\/div>/s, `<div id="app" class="min-h-screen flex flex-col">${route.body}</div>`)
+  // 8. Keep #app clean for instant Vue mount (zero flash of unstyled fallback HTML)
+  // while providing full semantic fallback inside <noscript> for non-JS crawlers
+  html = html.replace(
+    /<div id="app"[^>]*>.*?<\/div>/s,
+    `<div id="app" class="min-h-screen flex flex-col"></div>\n    <noscript>${route.body}</noscript>`
+  )
 
   // 9. Determine target file locations
   if (route.path === '/') {
