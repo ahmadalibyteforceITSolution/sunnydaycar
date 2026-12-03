@@ -7,7 +7,7 @@ const routes = [
     name: 'Home',
     component: HomeView,
     meta: {
-      title: 'Sunny Skies Daycare Center | Licensed Home Daycare in Lorton, VA',
+      title: 'Sunny Skies Daycare Center - Licensed Home Daycare in Lorton, VA',
       description: 'Licensed, CDA-certified family home daycare in Lorton, VA. Infant care, toddler discovery, Pre-K readiness, before & after school care, and USDA CACFP meals. Call (703) 606-1557.',
       keywords: 'Sunny Skies Daycare Center, Licensed Home Daycare Lorton VA, CDA Certified Childcare, Infant Care Lorton VA, Toddler Care Lorton VA, Pre-K Readiness Lorton VA, USDA CACFP Meals, Fairfax County Childcare'
     }
@@ -17,14 +17,14 @@ const routes = [
     name: 'About',
     component: () => import('../views/AboutView.vue'),
     meta: {
-      title: 'About Us | CDA Certified Home Daycare in Lorton, VA',
+      title: 'About Us - CDA Certified Home Daycare in Lorton, VA',
       description: 'Meet our CDA-certified childcare provider in Lorton, VA. Virginia state licensed, Pediatric CPR certified, low caregiver ratios, and nurturing home-based care.',
       keywords: 'About Sunny Skies Daycare, CDA Certified Provider Lorton VA, Licensed Home Daycare Virginia, Fairfax County Childcare Provider, Pediatric CPR Certified Daycare, Fort Belvoir Childcare',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'AboutPage',
         'url': 'https://www.sunnyskiesydaycarecenter.com/about',
-        'name': 'About Us | CDA Certified Home Daycare in Lorton, VA',
+        'name': 'About Us - CDA Certified Home Daycare in Lorton, VA',
         'keywords': 'About Sunny Skies Daycare, CDA Certified Provider Lorton VA, Licensed Home Daycare Virginia, Fairfax County Childcare'
       }
     }
@@ -34,14 +34,14 @@ const routes = [
     name: 'Services',
     component: () => import('../views/ServicesView.vue'),
     meta: {
-      title: 'Programs & Services | Infant, Toddler & Pre-K Daycare in Lorton, VA',
+      title: 'Programs & Services - Infant, Toddler & Pre-K Daycare in Lorton, VA',
       description: 'Age-appropriate childcare programs in Lorton, VA for newborns through 15 years: infant nursery, toddler sensory discovery, Pre-K readiness, after-school homework club, and CACFP meals.',
       keywords: 'Childcare Programs Lorton VA, Infant Care Lorton VA, Toddler Discovery Lorton VA, Preschool Pre-K Readiness Lorton VA, Before and After School Care Lorton VA, USDA CACFP Nutrition',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'ItemPage',
         'url': 'https://www.sunnyskiesydaycarecenter.com/services',
-        'name': 'Programs & Services | Infant, Toddler & Pre-K Daycare in Lorton, VA',
+        'name': 'Programs & Services - Infant, Toddler & Pre-K Daycare in Lorton, VA',
         'keywords': 'Childcare Programs Lorton VA, Infant Care, Toddler Care, Pre-K Readiness, Before and After School Care, USDA CACFP Meals'
       }
     }
@@ -51,14 +51,14 @@ const routes = [
     name: 'Appointment',
     component: () => import('../views/AppointmentView.vue'),
     meta: {
-      title: 'Book a Daycare Tour | Sunny Skies Daycare Lorton, VA',
+      title: 'Book a Daycare Tour - Sunny Skies Daycare Lorton, VA',
       description: 'Schedule an in-person tour of our cozy, sanitized home daycare in Lorton, VA. Meet our CDA-certified provider and view our infant, toddler, and learning rooms.',
       keywords: 'Book Daycare Tour Lorton VA, Schedule Childcare Visit 22079, Licensed Home Daycare Enrollment Lorton VA, Infant Childcare Openings Fairfax County',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'ContactPage',
         'url': 'https://www.sunnyskiesydaycarecenter.com/appointment',
-        'name': 'Book a Daycare Tour | Sunny Skies Daycare Lorton, VA',
+        'name': 'Book a Daycare Tour - Sunny Skies Daycare Lorton, VA',
         'keywords': 'Book Daycare Tour Lorton VA, Schedule Childcare Visit, Daycare Enrollment Lorton VA'
       }
     }
@@ -68,14 +68,14 @@ const routes = [
     name: 'Contact',
     component: () => import('../views/ContactView.vue'),
     meta: {
-      title: 'Contact Sunny Skies Daycare | Lorton, VA | (703) 606-1557',
+      title: 'Contact Sunny Skies Daycare - Lorton, VA - (703) 606-1557',
       description: 'Contact Sunny Skies Daycare in Lorton, VA. Call or text +1 (703) 606-1557 for enrollment availability, subsidy questions, and private tour bookings.',
       keywords: 'Contact Sunny Skies Daycare, Daycare Phone Number Lorton VA, Childcare Inquiries Fairfax County 22079, Virginia Child Care Subsidy Provider',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'ContactPage',
         'url': 'https://www.sunnyskiesydaycarecenter.com/contact',
-        'name': 'Contact Sunny Skies Daycare | Lorton, VA',
+        'name': 'Contact Sunny Skies Daycare - Lorton, VA',
         'keywords': 'Contact Sunny Skies Daycare, Daycare Lorton VA 22079, Childcare Inquiries Fairfax County'
       }
     }
@@ -85,14 +85,14 @@ const routes = [
     name: 'Blog',
     component: () => import('../views/BlogView.vue'),
     meta: {
-      title: 'Parenting & Early Childhood Guides | Sunny Skies Daycare Lorton, VA',
+      title: 'Parenting & Early Childhood Guides - Sunny Skies Daycare Lorton, VA',
       description: 'In-depth, evidence-based childcare guides for Northern Virginia parents covering infant safe sleep, CACFP nutrition, toddler speech, Pre-K readiness, and Virginia childcare subsidies.',
       keywords: 'Early Childhood Guides Northern Virginia, Parenting Resources Lorton VA, Infant Safe Sleep Guide, USDA CACFP Childcare Nutrition, Fairfax County Childcare Subsidy Guide',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'Blog',
         'url': 'https://www.sunnyskiesydaycarecenter.com/blog',
-        'name': 'Parenting & Early Childhood Guides | Sunny Skies Daycare Lorton, VA',
+        'name': 'Parenting & Early Childhood Guides - Sunny Skies Daycare Lorton, VA',
         'keywords': 'Early Childhood Guides, Parenting Resources Lorton VA, Infant Milestones, CACFP Nutrition, Pre-K Readiness'
       }
     }
@@ -107,14 +107,14 @@ const routes = [
     name: 'PrivacyPolicy',
     component: () => import('../views/PrivacyPolicyView.vue'),
     meta: {
-      title: 'Privacy Policy | Sunny Skies Daycare Lorton VA',
+      title: 'Privacy Policy - Sunny Skies Daycare Lorton VA',
       description: 'Review our official Privacy Policy. How Sunny Skies Daycare in Lorton, VA protects parent, family, and child data and security.',
       keywords: 'daycare privacy policy, child privacy COPPA compliance, family data protection, cookie policy Sunny Skies Daycare',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
         'url': 'https://www.sunnyskiesydaycarecenter.com/privacy-policy',
-        'name': 'Privacy Policy | Sunny Skies Daycare Lorton VA'
+        'name': 'Privacy Policy - Sunny Skies Daycare Lorton VA'
       }
     }
   },
@@ -123,14 +123,14 @@ const routes = [
     name: 'Citations',
     component: () => import('../views/CitationsView.vue'),
     meta: {
-      title: 'Accreditations & Licensing | Sunny Skies Daycare Lorton',
+      title: 'Accreditations & Licensing - Sunny Skies Daycare Lorton',
       description: 'View our Virginia state license, CDA credential, USDA CACFP nutrition active status, and Military MCCYN approvals in Lorton, VA.',
       keywords: 'statutory citations childcare, CDA Council for Professional Recognition, USDA CACFP regulations 7 CFR 226, AAP safe sleep guidelines, Virginia Department of Education licensing, pediatric CPR guidelines',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'AboutPage',
         'url': 'https://www.sunnyskiesydaycarecenter.com/citations',
-        'name': 'Accreditations & Licensing | Sunny Skies Daycare Lorton'
+        'name': 'Accreditations & Licensing - Sunny Skies Daycare Lorton'
       }
     }
   },
@@ -143,14 +143,14 @@ const routes = [
     name: 'TermsOfService',
     component: () => import('../views/TermsView.vue'),
     meta: {
-      title: 'Terms of Service & Editorial Policy | Sunny Skies Daycare Lorton VA',
+      title: 'Terms of Service & Editorial Policy - Sunny Skies Daycare Lorton VA',
       description: 'Review our Terms of Service, Google AdSense disclosures, and editorial citation standards for Sunny Skies Daycare in Lorton, VA.',
       keywords: 'terms of service, editorial policy, Google AdSense publisher disclosures, childcare service agreement Lorton VA',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
         'url': 'https://www.sunnyskiesydaycarecenter.com/terms-of-service',
-        'name': 'Terms of Service & Editorial Policy | Sunny Skies Daycare Lorton VA'
+        'name': 'Terms of Service & Editorial Policy - Sunny Skies Daycare Lorton VA'
       }
     }
   },

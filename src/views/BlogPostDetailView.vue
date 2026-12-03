@@ -733,7 +733,7 @@ function updateMetadata() {
   if (!blog.value) return
 
   // 1. Title
-  document.title = `${blog.value.metaTitle} | Sunny Skies Daycare`
+  document.title = `${blog.value.metaTitle} - Sunny Skies Daycare`
 
   // 2. Meta description
   let descMeta = document.querySelector('meta[name="description"]')

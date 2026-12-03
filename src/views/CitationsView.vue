@@ -350,7 +350,7 @@ import {
 } from 'lucide-vue-next'
 
 onMounted(() => {
-  document.title = 'Accreditations, Research Sources & Standards | Sunny Skies Daycare Lorton VA'
+  document.title = 'Accreditations, Research Sources & Standards - Sunny Skies Daycare Lorton VA'
   let descMeta = document.querySelector('meta[name="description"]')
   if (descMeta) {
     descMeta.setAttribute(

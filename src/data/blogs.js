@@ -7,7 +7,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-01",
     "image": "/images/gallery/classroom-playroom.jpg",
-    "metaTitle": "Choosing a Licensed Daycare in Lorton, VA | Parent Guide",
+    "metaTitle": "Choosing a Licensed Daycare in Lorton, VA - Parent Guide",
     "metaDescription": "Looking for a licensed home daycare in Lorton, VA? Use our essential parent checklist covering CDA certification, safety ratios, CACFP meals, and tour questions.",
     "excerpt": "Selecting the ideal early learning environment for your child is one of the most important decisions you will make. Here is our checklist for evaluating home daycares in Lorton, VA.",
     "tags": [
@@ -27,7 +27,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-03",
     "image": "/images/gallery/healthy-snack-fruit-art.jpg",
-    "metaTitle": "CACFP Childcare Meals & WIC Guidelines | Sunny Skies Daycare",
+    "metaTitle": "CACFP Childcare Meals & WIC Guidelines - Sunny Skies Daycare",
     "metaDescription": "Learn why the USDA CACFP food program makes a huge difference in childcare. Healthy breakfasts, hot lunches, and fresh fruit plates included for your child.",
     "excerpt": "Proper early nutrition fuels cognitive growth and emotional stability. Learn how Sunny Skies Daycare integrates USDA CACFP standards into breakfast, hot lunch, and snacks.",
     "tags": [
@@ -47,7 +47,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-05",
     "image": "/images/gallery/sensory-crafts-highchairs.jpg",
-    "metaTitle": "Infant Milestones Newborn to 12 Months | Sunny Skies Care",
+    "metaTitle": "Infant Milestones Newborn to 12 Months - Sunny Skies Care",
     "metaDescription": "A comprehensive developmental guide for infants from 0 to 12 months. Tummy time, social smiles, sensory tracking, and gentle nursery care in Lorton, VA.",
     "excerpt": "From early neck stability and social smiles to first words and finger grasp, discover the critical milestones we nurture in our infant nursery.",
     "tags": [
@@ -67,7 +67,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-08",
     "image": "/images/gallery/shape-puzzle.jpg",
-    "metaTitle": "Gentle Potty Training Tips for Daycare & Home | Sunny Skies",
+    "metaTitle": "Gentle Potty Training Tips for Daycare & Home - Sunny Skies",
     "metaDescription": "Discover our stress-free potty training partnership between parents and daycare. Consistent timing, positive reinforcement, and accident-friendly guidance.",
     "excerpt": "Potty training shouldn't be a battle of wills. Learn our stress-free, positive reinforcement approach for toddlers aged 18 to 36 months.",
     "tags": [
@@ -87,7 +87,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-10",
     "image": "/images/gallery/classroom-reading-group.jpg",
-    "metaTitle": "Screen-Free Daycare Benefits for Brain Growth | Sunny Skies",
+    "metaTitle": "Screen-Free Daycare Benefits for Brain Growth - Sunny Skies",
     "metaDescription": "Why Sunny Skies Daycare is 100% screen-free. Hands-on puzzles, books, and outdoor active play foster deep focus and lifelong creativity.",
     "excerpt": "Why young brains thrive on hands-on sensory exploration, physical books, and face-to-face interaction rather than passive tablets and screens.",
     "tags": [
@@ -107,7 +107,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-12",
     "image": "/images/gallery/sunny-skies-official-flyer.jpg",
-    "metaTitle": "What is CDA Certified Childcare? | Provider Qualifications",
+    "metaTitle": "What is CDA Certified Childcare? - Provider Qualifications",
     "metaDescription": "Learn why the national CDA credential represents elite early childhood education standards. Professional qualifications at Sunny Skies Daycare Lorton, VA.",
     "excerpt": "Learn why a Child Development Associate (CDA) credential ensures your provider understands modern childhood psychology, health standards, and individualized curriculum.",
     "tags": [
@@ -127,7 +127,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-15",
     "image": "/images/gallery/wall-chart-learning.jpg",
-    "metaTitle": "Virginia Childcare Licensing Standards | Home Daycare Safety",
+    "metaTitle": "Virginia Childcare Licensing Standards - Home Daycare Safety",
     "metaDescription": "Understand Virginia Department of Education licensing standards for home daycares. Background checks, child ratios, fire safety, and CPR in Lorton, VA.",
     "excerpt": "Explore how Virginia Department of Education licensing protects your child through rigorous background checks, fire inspections, and CPR/First Aid certifications.",
     "tags": [
@@ -147,7 +147,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-18",
     "image": "/images/gallery/outdoor-play-yard.jpg",
-    "metaTitle": "MCCYN Military Childcare Subsidies | Fort Belvoir Childcare",
+    "metaTitle": "MCCYN Military Childcare Subsidies - Fort Belvoir Childcare",
     "metaDescription": "Serving military families near Fort Belvoir & Quantico. Learn how MCCYN childcare subsidies help pay for quality daycare at Sunny Skies in Lorton, VA.",
     "excerpt": "Serving service members near Fort Belvoir and Marine Corps Base Quantico: How the MCCYN subsidy program helps reduce your out-of-pocket childcare tuition.",
     "tags": [
@@ -167,7 +167,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-20",
     "image": "/images/gallery/number-writing-desk.jpg",
-    "metaTitle": "Kindergarten Readiness Checklist Fairfax County | Sunny Skies",
+    "metaTitle": "Kindergarten Readiness Checklist Fairfax County - Sunny Skies",
     "metaDescription": "Prepare your 4 and 5-year-old for FCPS kindergarten. Essential phonics, number counting, pencil grip, and social regulation skills taught at Sunny Skies.",
     "excerpt": "From pencil grip and letter sounds to emotional self-regulation, prepare your 4- and 5-year-old for success in local FCPS elementary classrooms.",
     "tags": [
@@ -187,7 +187,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-22",
     "image": "/images/gallery/carpet-uno-puzzles.jpg",
-    "metaTitle": "Predictable Daycare Routines for Toddlers | Sunny Skies Care",
+    "metaTitle": "Predictable Daycare Routines for Toddlers - Sunny Skies Care",
     "metaDescription": "Learn why predictable routines reduce toddler meltdowns and encourage peaceful transitions. Inside the 6:00 AM - 6:00 PM routine at Sunny Skies Daycare.",
     "excerpt": "Children flourish when their world is predictable. Discover how our structured 6:00 AM to 6:00 PM routine supports emotional safety and calm transitions.",
     "tags": [
@@ -207,7 +207,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-25",
     "image": "/images/gallery/bead-sorting-fine-motor.jpg",
-    "metaTitle": "Fine Motor Sensory Play for Toddlers | Sunny Skies Daycare",
+    "metaTitle": "Fine Motor Sensory Play for Toddlers - Sunny Skies Daycare",
     "metaDescription": "Discover how bead sorting, paper tearing, and shape puzzles develop fine motor hand strength, pincer grasp, and focus in early childhood.",
     "excerpt": "Discover why sorting colorful beads and tearing paper are not just playtime fun, but foundational neuro-muscular training for writing and problem-solving.",
     "tags": [
@@ -227,7 +227,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-28",
     "image": "/images/gallery/healthy-snack-fruit-art.jpg",
-    "metaTitle": "Healthy Toddler Finger Foods & Fruit Snacks | Sunny Skies Care",
+    "metaTitle": "Healthy Toddler Finger Foods & Fruit Snacks - Sunny Skies Care",
     "metaDescription": "Fun and healthy toddler finger food ideas. How fresh bananas, apples, and CACFP approved snacks encourage picky eaters to love nutritious food.",
     "excerpt": "How creative food presentation, banana coins, sliced apples, and colorful veggie plates encourage even picky eaters to develop lifelong healthy habits.",
     "tags": [
@@ -247,7 +247,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-03-30",
     "image": "/images/gallery/afterschool-group-learning.jpg",
-    "metaTitle": "Before & After School Care Lorton VA | Up to 15 Years Care",
+    "metaTitle": "Before & After School Care Lorton VA - Up to 15 Years Care",
     "metaDescription": "Safe, supervised before and after-school care in Lorton, VA for school-age children up to 15 years. Homework support, nutritious snacks, and outdoor sports.",
     "excerpt": "Providing older children a safe, supervised, homework-focused sanctuary after the school bell rings, combined with wholesome snacks and board games.",
     "tags": [
@@ -267,7 +267,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-02",
     "image": "/images/gallery/multilevel-circle-learning.jpg",
-    "metaTitle": "Circle Time Benefits in Daycare | Early Speech Development",
+    "metaTitle": "Circle Time Benefits in Daycare - Early Speech Development",
     "metaDescription": "Discover why morning circle time accelerates speech, social bonding, and kindergarten readiness. Daily weather charts and songs at Sunny Skies Daycare.",
     "excerpt": "Every morning at 8:45 AM, our children gather on the interactive rug for calendar reading, weather forecasting, and rhyming. Here is why this ritual is so powerful.",
     "tags": [
@@ -287,7 +287,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-05",
     "image": "/images/gallery/sensory-blocks.jpg",
-    "metaTitle": "Managing Daycare Separation Anxiety | First Week Parent Guide",
+    "metaTitle": "Managing Daycare Separation Anxiety - First Week Parent Guide",
     "metaDescription": "Expert tips for handling daycare drop-off tears and separation anxiety. How loving routines and quick goodbyes foster secure attachment and confidence.",
     "excerpt": "Drop-off tears are normal and temporary. Follow these proven provider tips to create quick, loving goodbyes that foster independence and trust.",
     "tags": [
@@ -307,7 +307,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-08",
     "image": "/images/gallery/preschool-math-table.jpg",
-    "metaTitle": "Peanut Safe Daycare & Allergy Protocols | Sunny Skies Lorton",
+    "metaTitle": "Peanut Safe Daycare & Allergy Protocols - Sunny Skies Lorton",
     "metaDescription": "How Sunny Skies Daycare keeps children with food allergies safe. Peanut-safe facility, separated preparation areas, and CACFP compliant allergen substitutes.",
     "excerpt": "How strict sanitization, separated meal prep surfaces, and clear dietary logs keep infants and toddlers with food allergies completely safe.",
     "tags": [
@@ -327,7 +327,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-10",
     "image": "/images/gallery/outdoor-nature-walk.jpg",
-    "metaTitle": "Outdoor Play & Nature Walks for Children | Sunny Skies Daycare",
+    "metaTitle": "Outdoor Play & Nature Walks for Children - Sunny Skies Daycare",
     "metaDescription": "Explore the health benefits of daily outdoor active play and nature walks in Lorton, VA. Fenced yard, gross motor basketball, and fresh air for children.",
     "excerpt": "Children need fresh air, green grass, and sunshine. Learn about our fenced play yard in Lorton and the cognitive benefits of daily outdoor discovery.",
     "tags": [
@@ -347,7 +347,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-12",
     "image": "/images/gallery/numbers-puzzle-math.jpg",
-    "metaTitle": "Tangram Puzzles & Early Math Skills | Sunny Skies Daycare",
+    "metaTitle": "Tangram Puzzles & Early Math Skills - Sunny Skies Daycare",
     "metaDescription": "How wooden tangrams and geometric shape puzzles build spatial reasoning, early STEM logic, and problem-solving skills in toddlers and preschoolers.",
     "excerpt": "How manipulating geometric shapes and fitting puzzle pieces together builds the spatial logic essential for future mathematics and engineering concepts.",
     "tags": [
@@ -367,7 +367,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-15",
     "image": "/images/gallery/sensory-crafts-highchairs.jpg",
-    "metaTitle": "Infant Safe Sleep Guidelines in Daycare | Sunny Skies Care",
+    "metaTitle": "Infant Safe Sleep Guidelines in Daycare - Sunny Skies Care",
     "metaDescription": "Our strict adherence to American Academy of Pediatrics (AAP) safe sleep guidelines. Separate cribs, bare mattresses, and visual monitoring in Lorton, VA.",
     "excerpt": "A look inside our dedicated infant nursery and the non-negotiable safe sleep protocols we follow to protect newborns and infants.",
     "tags": [
@@ -387,7 +387,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-18",
     "image": "/images/gallery/coloring-flashcards.jpg",
-    "metaTitle": "Animal Alphabet Phonics & Early Reading | Sunny Skies Daycare",
+    "metaTitle": "Animal Alphabet Phonics & Early Reading - Sunny Skies Daycare",
     "metaDescription": "How our Animal Alphabet Adventures phonics system turns letters into fun characters. Learn how preschool phonemic awareness prepares kids for reading.",
     "excerpt": "How pairing letters with memorable animals (A for Alligator, T for Toucan) turns phonetic sound recognition into an engaging, multi-sensory story.",
     "tags": [
@@ -407,7 +407,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-20",
     "image": "/images/gallery/circle-table-books.jpg",
-    "metaTitle": "Toddler Nap Transitions: 2 to 1 Nap Schedule | Daycare Sleep",
+    "metaTitle": "Toddler Nap Transitions: 2 to 1 Nap Schedule - Daycare Sleep",
     "metaDescription": "Recognize when your toddler is ready to drop their morning nap. Expert sleep guidance and how our 12:30 PM nap routine helps toddlers rest deeply.",
     "excerpt": "Recognizing the signs that your toddler is ready for a single 12:30 PM nap and how our cozy, white-noise sleep space helps them rest deeply.",
     "tags": [
@@ -427,7 +427,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-22",
     "image": "/images/gallery/multilevel-circle-learning.jpg",
-    "metaTitle": "Multi-Age Childcare Benefits | Mixed-Age Daycare Learning",
+    "metaTitle": "Multi-Age Childcare Benefits - Mixed-Age Daycare Learning",
     "metaDescription": "Discover the unique benefits of mixed-age family childcare. Older kids learn mentorship and toddlers accelerate speech in a natural sibling-like environment.",
     "excerpt": "Older children learn mentorship and empathy while toddlers accelerate language through modeling. Discover the unique charm of a family-style daycare.",
     "tags": [
@@ -447,7 +447,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-25",
     "image": "/images/gallery/lego-play.jpg",
-    "metaTitle": "Teaching Toddlers Sharing & Empathy | Social-Emotional Skills",
+    "metaTitle": "Teaching Toddlers Sharing & Empathy - Social-Emotional Skills",
     "metaDescription": "How we guide young children to share, take turns, and resolve conflicts peacefully at Sunny Skies Daycare. Positive discipline and emotional labeling in Lorton, VA.",
     "excerpt": "Young children do not instinctively know how to share. Learn our calm, emotion-labeling techniques that turn conflicts into lessons of empathy.",
     "tags": [
@@ -467,7 +467,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-04-28",
     "image": "/images/gallery/classroom-playroom.jpg",
-    "metaTitle": "Home Daycare vs Commercial Centers | Parent Comparison",
+    "metaTitle": "Home Daycare vs Commercial Centers - Parent Comparison",
     "metaDescription": "Compare home-based family daycares with commercial childcare centers in Lorton, VA. Ratios, illness rates, home-cooked food, and personal attention evaluated.",
     "excerpt": "An objective comparison of caregiver ratios, home-cooked warmth, personalized attention, illness exposure, and flexible scheduling.",
     "tags": [
@@ -487,7 +487,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-01",
     "image": "/images/gallery/sunny-skies-official-flyer.jpg",
-    "metaTitle": "Daycare Tour Checklist: 10 Questions to Ask | Sunny Skies Care",
+    "metaTitle": "Daycare Tour Checklist: 10 Questions to Ask - Sunny Skies Care",
     "metaDescription": "Make the most of your in-person daycare visit. 10 essential questions regarding credentials, CACFP meals, sanitization, and discipline to ask providers in Lorton, VA.",
     "excerpt": "Make the most of your in-person visit. From teacher credentials to sanitation schedules, here are the essential questions to bring to your tour.",
     "tags": [
@@ -507,7 +507,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-04",
     "image": "/images/gallery/sensory-balloon-counting.jpg",
-    "metaTitle": "Daycare Sanitization & Cold Prevention | Sunny Skies Daycare",
+    "metaTitle": "Daycare Sanitization & Cold Prevention - Sunny Skies Daycare",
     "metaDescription": "How Sunny Skies Daycare keeps seasonal illness at bay. Hospital-grade toy sanitization, air filtration, and handwashing habits in Lorton, VA.",
     "excerpt": "How medical-grade toy sanitization, strict handwashing rhymes, and separate cot linens keep seasonal colds and sniffles to an absolute minimum.",
     "tags": [
@@ -527,7 +527,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-07",
     "image": "/images/gallery/number-writing.jpg",
-    "metaTitle": "Pencil Grip Readiness & Handwriting Skills | Sunny Skies Care",
+    "metaTitle": "Pencil Grip Readiness & Handwriting Skills - Sunny Skies Care",
     "metaDescription": "Prepare little hands for writing! Discover fun fine motor activities that build the pincer grasp and hand muscles naturally before kindergarten.",
     "excerpt": "Pincer grasp doesn't begin with a pencil—it begins with playdough, clothespins, and bead sorting! Here is how we build hand strength naturally.",
     "tags": [
@@ -547,7 +547,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-10",
     "image": "/images/gallery/school-age-study-table.jpg",
-    "metaTitle": "Extended Hours Daycare Lorton VA 6AM to 6PM | Sunny Skies",
+    "metaTitle": "Extended Hours Daycare Lorton VA 6AM to 6PM - Sunny Skies",
     "metaDescription": "Childcare from 6:00 AM to 6:00 PM for Northern Virginia & D.C. commuters. Early drop-off, calm routines, and reliable care in Lorton, VA.",
     "excerpt": "Navigating the I-95 corridor and D.C. commutes requires reliable, flexible care. How our extended operating hours give parents peace of mind.",
     "tags": [
@@ -567,7 +567,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-12",
     "image": "/images/gallery/alphabet-bag-coloring.jpg",
-    "metaTitle": "Toddler Speech Milestones 1 to 4 Years | Language Development",
+    "metaTitle": "Toddler Speech Milestones 1 to 4 Years - Language Development",
     "metaDescription": "A guide to early speech and language milestones from 12 months to 4 years. How rich conversation, reading aloud, and songs accelerate speech in daycare.",
     "excerpt": "How narrative talk, reading aloud, and asking open-ended questions during circle time ignite a toddler's natural language explosion.",
     "tags": [
@@ -587,7 +587,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-15",
     "image": "/images/gallery/painting-preschool-art.jpg",
-    "metaTitle": "Balanced Daycare Lunches Prevent Afternoon Crashes | CACFP",
+    "metaTitle": "Balanced Daycare Lunches Prevent Afternoon Crashes - CACFP",
     "metaDescription": "The nutritional science behind balanced warm lunches. How protein, complex carbs, and fresh fruits sustain afternoon focus and happy nap wake-ups.",
     "excerpt": "Complex carbohydrates, lean proteins, and whole fruits stabilize blood sugar levels, leading to happier wake-ups from naptime and active afternoon play.",
     "tags": [
@@ -607,7 +607,7 @@ export const blogs = [
     "readTime": "5 min read",
     "date": "2026-05-18",
     "image": "/images/gallery/classroom-playroom.jpg",
-    "metaTitle": "Fairfax County Child Care Subsidy Guide | Sunny Skies Daycare",
+    "metaTitle": "Fairfax County Child Care Subsidy Guide - Sunny Skies Daycare",
     "metaDescription": "Step-by-step guide to applying for Virginia Child Care Subsidy Program in Fairfax County. Income limits, required documents, and approved providers in Lorton VA.",
     "excerpt": "Childcare expenses shouldn't strain your family budget. Learn how to qualify for the Virginia Department of Social Services Child Care Subsidy and enroll at approved centers in Lorton.",
     "tags": [
@@ -627,7 +627,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-22",
     "image": "/images/gallery/sensory-crafts-highchairs.jpg",
-    "metaTitle": "Military Childcare Near Fort Belvoir | MCCYN Approved Lorton VA",
+    "metaTitle": "Military Childcare Near Fort Belvoir - MCCYN Approved Lorton VA",
     "metaDescription": "Complete guide for military families seeking off-base childcare near Fort Belvoir. Learn how MCCYN fee assistance pays your daycare tuition at Sunny Skies Daycare.",
     "excerpt": "Military families stationed at Fort Belvoir often face long waiting lists at on-base CDCs. Discover how Military Child Care in Your Neighborhood (MCCYN) covers off-base care in Lorton.",
     "tags": [
@@ -647,7 +647,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-25",
     "image": "/images/gallery/shape-puzzle.jpg",
-    "metaTitle": "Why CDA Credentialed Childcare Matters | Sunny Skies Daycare",
+    "metaTitle": "Why CDA Credentialed Childcare Matters - Sunny Skies Daycare",
     "metaDescription": "Understand what the Child Development Associate (CDA) credential means for your child. Training standards, safety observations, and licensing in Virginia.",
     "excerpt": "Not all childcare providers are created equal. Discover why choosing a CDA Certified and Virginia-licensed provider protects your child's health, safety, and cognitive growth.",
     "tags": [
@@ -667,7 +667,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-28",
     "image": "/images/gallery/outdoor-play-yard.jpg",
-    "metaTitle": "Outdoor Play vs Screen Time for Kids | Sunny Skies Daycare",
+    "metaTitle": "Outdoor Play vs Screen Time for Kids - Sunny Skies Daycare",
     "metaDescription": "Why 100% screen-free childcare and active outdoor yard play build stronger neural pathways, motor coordination, and emotional resilience in early childhood.",
     "excerpt": "Screens might keep children quiet, but nature builds strong brains and bodies. Explore why Sunny Skies Daycare embraces 100% screen-free outdoor exploration in Lorton, VA.",
     "tags": [
@@ -688,7 +688,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-05-31",
     "image": "/images/gallery/sensory-crafts-highchairs.jpg",
-    "metaTitle": "Infant Sleep Regression Solutions | Sunny Skies Care Lorton",
+    "metaTitle": "Infant Sleep Regression Solutions - Sunny Skies Care Lorton",
     "metaDescription": "Overcoming 4-month and 8-month infant sleep regressions. How consistent daycare nap schedules and AAP safe sleep standards restore peaceful nights.",
     "excerpt": "Is your baby suddenly waking up every two hours? Learn the biological causes behind infant sleep regressions and how predictable daycare routines restore peaceful rest.",
     "tags": [
@@ -709,7 +709,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-03",
     "image": "/images/gallery/shape-puzzle.jpg",
-    "metaTitle": "Preschool STEAM & Tangram Math | Sunny Skies Daycare Lorton",
+    "metaTitle": "Preschool STEAM & Tangram Math - Sunny Skies Daycare Lorton",
     "metaDescription": "Discover how tangram puzzles, counting bears, and sensory patterns accelerate spatial reasoning, early geometry, and kindergarten math readiness in Fairfax County.",
     "excerpt": "Early math isn't about memorizing flashcards—it's about touching, manipulating, and solving geometric puzzles. Discover how STEAM concepts come alive for 2 to 5 year olds.",
     "tags": [
@@ -729,7 +729,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-06",
     "image": "/images/gallery/healthy-snack-fruit-art.jpg",
-    "metaTitle": "15 Nut-Free CACFP Daycare Snacks | Sunny Skies Care Lorton",
+    "metaTitle": "15 Nut-Free CACFP Daycare Snacks - Sunny Skies Care Lorton",
     "metaDescription": "Discover 15 wholesome, nut-free, USDA CACFP approved snack ideas served daily at Sunny Skies Daycare. Whole grains, fresh fruit art, and allergy-safe nutrition.",
     "excerpt": "Tired of processed snack bars loaded with sugar? Explore 15 delicious, peanut-free, whole-food snacks that keep toddlers and preschoolers energized all afternoon.",
     "tags": [
@@ -750,7 +750,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-09",
     "image": "/images/gallery/wall-chart-learning.jpg",
-    "metaTitle": "After-School Homework Club Lorton VA | Sunny Skies Care",
+    "metaTitle": "After-School Homework Club Lorton VA - Sunny Skies Care",
     "metaDescription": "Eliminate evening homework battles. Discover how our after-school tutoring program in Lorton VA for ages 5-15 supports school success and family harmony.",
     "excerpt": "After working all day, fighting over spelling worksheets and math problems shouldn't ruin family dinner. Learn how our after-school homework club gives you quality evenings back.",
     "tags": [
@@ -770,7 +770,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-12",
     "image": "/images/gallery/painting-preschool-art.jpg",
-    "metaTitle": "Bilingual Language Benefits in Childcare | Sunny Skies Care",
+    "metaTitle": "Bilingual Language Benefits in Childcare - Sunny Skies Care",
     "metaDescription": "How bilingual language exposure, songs, and dual-language vocabulary build executive function, neuroplasticity, and empathy in young minds in Northern Virginia.",
     "excerpt": "Young brains are uniquely wired to absorb multiple languages effortlessly. Discover how dual-language exposure in our daily circle time enhances cognitive intelligence.",
     "tags": [
@@ -791,7 +791,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-15",
     "image": "/images/gallery/sensory-crafts-highchairs.jpg",
-    "metaTitle": "Daycare Sanitization & Illness Prevention | Sunny Skies Care",
+    "metaTitle": "Daycare Sanitization & Illness Prevention - Sunny Skies Care",
     "metaDescription": "How Sunny Skies Daycare in Lorton VA keeps children healthy year-round. Medical-grade sanitization, HEPA filtration, handwashing rhymes, and illness exclusion rules.",
     "excerpt": "Worried about daycare colds and bugs? Discover the medical-grade cleaning protocols, air filtration, and hygienic routines that protect children at Sunny Skies Daycare.",
     "tags": [
@@ -832,7 +832,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-05",
     "image": "/images/gallery/sensory-crafts-highchairs.jpg",
-    "metaTitle": "Infant Daycare Near Fort Belvoir & Lorton VA | Baby Daycare 22079",
+    "metaTitle": "Infant Daycare Near Fort Belvoir & Lorton VA - Baby Daycare 22079",
     "metaDescription": "Trusted infant daycare near Fort Belvoir & Lorton VA. Safe sleep cribs, responsive feeding, tummy time, and military childcare fee assistance near ZIP 22079.",
     "excerpt": "Returning to work from maternity or paternity leave? Learn about our AAP safe sleep cribs, responsive feeding, and loving infant care near Fort Belvoir.",
     "tags": [
@@ -853,7 +853,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-10",
     "image": "/images/gallery/circle-table-books.jpg",
-    "metaTitle": "Virginia Child Care Subsidy Fairfax County Guide | Apply Online",
+    "metaTitle": "Virginia Child Care Subsidy Fairfax County Guide - Apply Online",
     "metaDescription": "Step-by-step guide to applying for Virginia Child Care Subsidy in Fairfax County via CommonHelp. Income thresholds, required documents, and approved Lorton providers.",
     "excerpt": "Learn how working parents in Fairfax County qualify for Virginia state childcare subsidies to afford licensed, accredited care in Lorton, VA.",
     "tags": [
@@ -874,7 +874,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-15",
     "image": "/images/gallery/multilevel-circle-learning.jpg",
-    "metaTitle": "Montessori & Play-Based Daycare Curriculum | Sunny Skies Lorton",
+    "metaTitle": "Montessori & Play-Based Daycare Curriculum - Sunny Skies Lorton",
     "metaDescription": "Discover why mixed-age Montessori manipulatives and play-based learning accelerate toddler speech, fine motor dexterity, and kindergarten readiness in Lorton VA.",
     "excerpt": "Why do mixed-age classrooms foster deeper empathy and faster language explosion? Discover how Montessori manipulatives empower early learning in Lorton.",
     "tags": [
@@ -895,7 +895,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-20",
     "image": "/images/gallery/school-age-study-table.jpg",
-    "metaTitle": "Before & After School Childcare Near Lorton Elementary | FCPS Care",
+    "metaTitle": "Before & After School Childcare Near Lorton Elementary - FCPS Care",
     "metaDescription": "Reliable before and after school childcare in Lorton VA for ages up to 15 years. Homework club, CACFP nutritious snacks, bus stop escort, and full-day holiday care.",
     "excerpt": "Need reliable childcare before the morning bell and after 3:30 PM dismissal? Discover our homework assistance and school-age care in Lorton, VA.",
     "tags": [
@@ -916,7 +916,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-25",
     "image": "/images/gallery/classroom-playroom.jpg",
-    "metaTitle": "Childcare Costs & Daycare Rates Fairfax County 2026 | Lorton VA",
+    "metaTitle": "Childcare Costs & Daycare Rates Fairfax County 2026 - Lorton VA",
     "metaDescription": "How much does daycare cost in Fairfax County? Compare infant, toddler, and preschool rates, CACFP meal savings, and affordable home daycare in Lorton VA.",
     "excerpt": "Navigating childcare tuition in Northern Virginia? Understand average weekly and monthly rates in Fairfax County, hidden fees, and how home daycares offer premium value.",
     "tags": [
@@ -937,7 +937,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-06-30",
     "image": "/images/gallery/wall-chart-learning.jpg",
-    "metaTitle": "25 Questions to Ask When Touring a Daycare | Parent Checklist",
+    "metaTitle": "25 Questions to Ask When Touring a Daycare - Parent Checklist",
     "metaDescription": "Essential 25-question daycare tour checklist for Northern Virginia parents. Evaluate Virginia state licensing, caregiver credentials, CPR certification, and safe sleep.",
     "excerpt": "Stepping into a daycare tour without a plan can feel overwhelming. Take this 25-question checklist to evaluate safety, licensing, teacher credentials, and hygiene.",
     "tags": [
@@ -979,7 +979,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-07-10",
     "image": "/images/gallery/carpet-uno-puzzles.jpg",
-    "metaTitle": "Benefits of a Screen-Free Daycare | Sunny Skies Lorton VA",
+    "metaTitle": "Benefits of a Screen-Free Daycare - Sunny Skies Lorton VA",
     "metaDescription": "Why Sunny Skies Daycare is 100% screen-free. Learn how zero iPads or TV during childcare dramatically enhances speech development, deep focus, and restorative naps.",
     "excerpt": "Many daycares rely on cartoons and tablets. Here is why our 100% screen-free environment produces advanced toddler vocabulary and calmer nap routines.",
     "tags": [
@@ -1000,7 +1000,7 @@ export const blogs = [
     "readTime": "4 min read",
     "date": "2026-07-15",
     "image": "/images/gallery/healthy-snack-fruit-art.jpg",
-    "metaTitle": "Sample 5-Day CACFP Daycare Menu & Nutrition Plan | Lorton VA",
+    "metaTitle": "Sample 5-Day CACFP Daycare Menu & Nutrition Plan - Lorton VA",
     "metaDescription": "Explore our complete 5-day CACFP approved daycare menu. Fresh fruit, whole milk, baked chicken, and whole grains included free at Sunny Skies Daycare Lorton.",
     "excerpt": "Wondering what healthy meals your child will actually eat at daycare? Explore a full Monday-through-Friday CACFP menu with hot lunches, breakfasts, and nutritious snacks.",
     "tags": [

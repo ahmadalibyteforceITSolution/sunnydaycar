@@ -143,7 +143,7 @@ import { onMounted } from 'vue'
 import { FileText, Clock } from 'lucide-vue-next'
 
 onMounted(() => {
-  document.title = 'Terms of Service & Editorial Policy | Sunny Skies Daycare Lorton VA'
+  document.title = 'Terms of Service & Editorial Policy - Sunny Skies Daycare Lorton VA'
   let descMeta = document.querySelector('meta[name="description"]')
   if (descMeta) {
     descMeta.setAttribute(
