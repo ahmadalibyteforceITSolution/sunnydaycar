@@ -1,12 +1,21 @@
 <template>
   <div class="overflow-hidden">
     
-    <!-- ADVANCED HERO SECTION (Warm Baby-Friendly Nursery Palette & Professional Parent Trust) -->
-    <section class="relative pt-6 pb-12 lg:pt-12 lg:pb-16 bg-gradient-to-b from-[#EFF9FE] via-[#FFFDF7] to-white">
-      <!-- Soft nursery ambient glow orbs in Sky Cyan, Warm Cream & Sunny Yellow -->
-      <div class="absolute top-0 right-0 -mr-24 -mt-24 w-[32rem] h-[32rem] rounded-full bg-[#00BDE0]/12 blur-3xl pointer-events-none"></div>
-      <div class="absolute bottom-0 left-0 -ml-24 -mb-24 w-[30rem] h-[30rem] rounded-full bg-amber-200/30 blur-3xl pointer-events-none"></div>
-      <div class="absolute top-1/2 left-1/3 w-72 h-72 rounded-full bg-rose-100/35 blur-3xl pointer-events-none"></div>
+    <!-- ADVANCED HERO SECTION (Classy Sunlit Nursery Background & Professional Parent Trust) -->
+    <section class="relative pt-6 pb-12 lg:pt-12 lg:pb-16 overflow-hidden bg-[#F8FBFE]">
+      <!-- Classy Sunlit Montessori Nursery Background Image -->
+      <div class="absolute inset-0 pointer-events-none select-none">
+        <img
+          src="/images/hero-classy-bg.jpg"
+          alt=""
+          aria-hidden="true"
+          fetchpriority="high"
+          class="w-full h-full object-cover object-center opacity-90"
+        />
+        <!-- Refined daylight readability veil (crisp left-to-right gradient + gentle bottom fade) -->
+        <div class="absolute inset-0 bg-gradient-to-r from-white/90 via-white/78 to-white/40"></div>
+        <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-white via-white/70 to-transparent"></div>
+      </div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
