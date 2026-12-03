@@ -88,18 +88,43 @@
           </div>
 
           <div class="p-6 bg-white">
-            <div class="flex items-center gap-2 mb-1">
-              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full" :class="activeLightboxItem.tagClass">
-                {{ activeLightboxItem.tag }}
-              </span>
-              <span class="text-xs text-brand-slate">Sunny Skies Daycare • Lorton, VA</span>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-2 mb-1">
+                  <span class="text-xs font-bold px-2.5 py-0.5 rounded-full" :class="activeLightboxItem.tagClass">
+                    {{ activeLightboxItem.tag }}
+                  </span>
+                  <span class="text-xs text-brand-slate">Sunny Skies Daycare • Lorton, VA</span>
+                </div>
+                <h3 class="text-xl font-bold font-heading text-brand-navy">
+                  {{ activeLightboxItem.title }}
+                </h3>
+                <p class="text-sm text-brand-slate mt-1">
+                  {{ activeLightboxItem.description }}
+                </p>
+              </div>
+
+              <div class="flex flex-wrap sm:flex-col items-stretch gap-2 shrink-0">
+                <a
+                  :href="getWhatsAppLink(activeLightboxItem)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'gallery_lightbox' })"
+                  class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[#117A37] hover:bg-[#0D622C] text-white text-xs sm:text-sm font-bold shadow-md transition-colors whitespace-nowrap"
+                >
+                  <IconWhatsApp class="w-4 h-4 fill-current shrink-0" />
+                  <span>WhatsApp Us</span>
+                </a>
+                <a
+                  href="tel:+17036061557"
+                  @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'gallery_lightbox' })"
+                  class="inline-flex items-center justify-center gap-2 px-5 py-2 rounded-full bg-[#ECF5FB] hover:bg-[#CCF2F9] text-[#0A3366] text-xs font-bold border border-[#00BDE0]/30 transition-colors whitespace-nowrap"
+                >
+                  <Phone class="w-3.5 h-3.5 text-[#00BDE0] shrink-0" />
+                  <span>Call (703) 606-1557</span>
+                </a>
+              </div>
             </div>
-            <h3 class="text-xl font-bold font-heading text-brand-navy">
-              {{ activeLightboxItem.title }}
-            </h3>
-            <p class="text-sm text-brand-slate mt-1">
-              {{ activeLightboxItem.description }}
-            </p>
           </div>
         </div>
       </div>
@@ -109,7 +134,14 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import { ZoomIn, X, Sparkles, BookOpen, Palette, Puzzle, Apple } from 'lucide-vue-next'
+import { ZoomIn, X, Sparkles, BookOpen, Palette, Puzzle, Apple, Phone } from 'lucide-vue-next'
+import IconWhatsApp from './icons/IconWhatsApp.vue'
+import { buildWhatsAppUrl, trackLeadEvent } from '../utils/leadSubmit.js'
+
+const getWhatsAppLink = (item) => {
+  const msg = `Hi Sunny Skies Daycare! I saw "${item.title}" on your website and would like to inquire about openings and booking a tour.`
+  return buildWhatsAppUrl(msg)
+}
 
 const categories = [
   { id: 'all', label: 'All Activities', icon: Sparkles },
