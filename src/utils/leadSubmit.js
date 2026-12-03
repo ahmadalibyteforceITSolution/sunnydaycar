@@ -4,12 +4,37 @@ export const LEAD_EMAIL = 'sunnyskiescare@gmail.com'
 const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${LEAD_EMAIL}`
 
 /**
- * Push a structured conversion event to GTM / GA4 dataLayer.
+ * Read Google Ads / UTM attribution parameters from URL or sessionStorage
+ * so Sponsored ad clicks & organic traffic are dynamically attributed to leads.
+ */
+function getCampaignAttribution() {
+  if (typeof window === 'undefined') return {}
+  try {
+    const params = new URLSearchParams(window.location.search)
+    const keys = ['gclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term']
+    const found = {}
+    keys.forEach((k) => {
+      const val = params.get(k) || sessionStorage.getItem(`ss_${k}`)
+      if (val) {
+        sessionStorage.setItem(`ss_${k}`, val)
+        found[k] = val
+      }
+    })
+    return found
+  } catch {
+    return {}
+  }
+}
+
+/**
+ * Push a structured conversion event to GTM / GA4 / Google Ads dataLayer.
  */
 export function trackLeadEvent(eventName, params = {}) {
   if (typeof window !== 'undefined' && Array.isArray(window.dataLayer)) {
+    const attribution = getCampaignAttribution()
     window.dataLayer.push({
       event: eventName,
+      ...attribution,
       ...params
     })
   }
@@ -48,11 +73,17 @@ export function buildMailtoUrl(subject, body) {
  * verifying the actual HTTP & JSON response instead of silently swallowing errors.
  */
 export async function submitLead({ formName, subject, replyTo = '', fields = {} }) {
+  const attribution = getCampaignAttribution()
   const payload = {
     _subject: subject,
     _captcha: 'false',
     _template: 'table',
     'Form Source': formName,
+    'Traffic Channel': attribution.gclid
+      ? 'Google Sponsored Ad (GCLID)'
+      : attribution.utm_source || 'Organic / Direct',
+    ...(attribution.utm_campaign ? { 'Ad Campaign': attribution.utm_campaign } : {}),
+    ...(attribution.utm_term ? { 'Search Keyword': attribution.utm_term } : {}),
     'Page URL': typeof window !== 'undefined' ? window.location.href : 'https://www.sunnyskiesydaycarecenter.com',
     'Submitted At': new Date().toLocaleString('en-US', { timeZone: 'America/New_York' }),
     ...fields
