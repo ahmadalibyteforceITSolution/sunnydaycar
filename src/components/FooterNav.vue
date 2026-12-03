@@ -102,7 +102,7 @@
             <li>
               <router-link to="/blog" class="hover:text-[#00BDE0] transition-colors flex items-center gap-2 group">
                 <ChevronRight class="w-3.5 h-3.5 text-[#00BDE0] group-hover:translate-x-0.5 transition-transform" />
-                <span>Childcare Guides & Blog (30 Posts)</span>
+                <span>Parenting & Childcare Guides</span>
               </router-link>
             </li>
             <li>
@@ -208,37 +208,21 @@
 
       </div>
 
-      <!-- Top Google Searches & Childcare Specialties in Lorton VA -->
-      <div class="py-6 border-b border-gray-800 text-[11px] text-gray-400">
-        <span class="text-white font-bold block mb-2">Popular Childcare Searches & Programs in Lorton, VA:</span>
-        <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 leading-relaxed">
-          <router-link to="/" class="hover:text-[#00BDE0] transition-colors">Daycare in Lorton VA</router-link>
+      <!-- Featured Editorial Parenting Guides -->
+      <div class="py-6 border-b border-gray-800 text-xs text-gray-400">
+        <span class="text-white font-bold block mb-2">Featured Parent Resources & Guides:</span>
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 leading-relaxed">
+          <router-link to="/blog/choosing-licensed-daycare-lorton-va" class="hover:text-[#00BDE0] transition-colors">Choosing Licensed Daycare</router-link>
           <span>•</span>
-          <router-link to="/services" class="hover:text-[#00BDE0] transition-colors">Infants Care in Lorton VA</router-link>
+          <router-link to="/blog/safe-sleep-guidelines-infants-daycare" class="hover:text-[#00BDE0] transition-colors">Infant Safe Sleep Standards</router-link>
           <span>•</span>
-          <router-link to="/services" class="hover:text-[#00BDE0] transition-colors">Toddlers Care in Lorton VA</router-link>
+          <router-link to="/blog/cacfp-usda-food-program-benefits" class="hover:text-[#00BDE0] transition-colors">USDA CACFP Nutrition</router-link>
           <span>•</span>
-          <router-link to="/services" class="hover:text-[#00BDE0] transition-colors">Early Preschool & Pre-K</router-link>
+          <router-link to="/blog/kindergarten-readiness-skills-fairfax-county" class="hover:text-[#00BDE0] transition-colors">Fairfax Pre-K Readiness</router-link>
           <span>•</span>
-          <router-link to="/blog/before-after-school-care-lorton-elementary" class="hover:text-[#00BDE0] transition-colors">Before and After School in Lorton VA</router-link>
+          <router-link to="/blog/fairfax-county-child-care-subsidy-application-guide" class="hover:text-[#00BDE0] transition-colors">Fairfax Child Care Subsidy</router-link>
           <span>•</span>
-          <router-link to="/contact" class="hover:text-[#00BDE0] transition-colors">Drop in Daycare Care in Lorton VA</router-link>
-          <span>•</span>
-          <router-link to="/about" class="hover:text-[#00BDE0] transition-colors">Home Daycare in Lorton</router-link>
-          <span>•</span>
-          <router-link to="/appointment" class="hover:text-[#00BDE0] transition-colors">Daycare Near Me Now</router-link>
-          <span>•</span>
-          <router-link to="/blog/fairfax-county-child-care-subsidy-application-guide" class="hover:text-[#00BDE0] transition-colors">Fairfax County Child Care Assistance</router-link>
-          <span>•</span>
-          <router-link to="/blog/virginia-child-care-subsidy-fairfax-application" class="hover:text-[#00BDE0] transition-colors">VA Daycare Assistance</router-link>
-          <span>•</span>
-          <router-link to="/blog/healthy-peanut-free-daycare-snacks-cacfp-approved" class="hover:text-[#00BDE0] transition-colors">Healthy Snack Policy (CACFP)</router-link>
-          <span>•</span>
-          <router-link to="/blog/outdoor-nature-play-vs-screen-time-early-childhood" class="hover:text-[#00BDE0] transition-colors">Screen Time vs Outdoor Time</router-link>
-          <span>•</span>
-          <router-link to="/blog/bilingual-language-exposure-in-early-childhood-daycare" class="hover:text-[#00BDE0] transition-colors">Bilingual Language Exposure</router-link>
-          <span>•</span>
-          <router-link to="/blog/infant-sleep-regression-solutions-consistent-daycare-naps" class="hover:text-[#00BDE0] transition-colors">Infant Sleep Regressions Solutions</router-link>
+          <router-link to="/blog/military-childcare-subsidies-mccyn-northern-va" class="hover:text-[#00BDE0] transition-colors">Military MCCYN Assistance</router-link>
         </div>
       </div>
 

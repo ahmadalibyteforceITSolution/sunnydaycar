@@ -132,6 +132,27 @@
             </div>
           </div>
 
+          <!-- Verified Author Bio Box (Google AdSense E-E-A-T) -->
+          <div class="bg-white border border-gray-200 rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center gap-4 shadow-2xs">
+            <div class="w-14 h-14 rounded-2xl overflow-hidden border-2 border-[#00BDE0]/40 shrink-0 bg-[#ECF5FB]">
+              <img src="/logo.png" alt="Sunny Skies Daycare CDA Certified Lead Educator" class="w-full h-full object-cover" />
+            </div>
+            <div class="space-y-1 flex-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <h4 class="text-sm font-bold text-[#0A3366]">Written &amp; Reviewed by Sunny Skies Early Childhood Educator</h4>
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">CDA Credentialed</span>
+              </div>
+              <p class="text-xs text-[#566593] leading-relaxed">
+                Virginia state-licensed family home daycare director in Lorton, VA (Fairfax County, 22079) with over 15 years of hands-on infant, toddler, and Pre-K teaching experience, Pediatric CPR/AED &amp; First Aid certification, and active USDA CACFP nutrition participation.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-1 text-[11px] font-semibold">
+                <router-link to="/about" class="text-[#00BDE0] hover:underline">Meet Our Educator &rarr;</router-link>
+                <span class="text-gray-300">•</span>
+                <router-link to="/appointment" class="text-[#0A3366] hover:text-[#00BDE0] hover:underline">Schedule a Tour</router-link>
+              </div>
+            </div>
+          </div>
+
           <!-- Authoritative Sources & Citations Box (For Google AdSense E-E-A-T & Academic Rigor) -->
           <div class="bg-[#FCFDFF] border border-[#00BDE0]/30 rounded-2xl p-5 space-y-3 shadow-xs">
             <div class="flex items-center justify-between">
