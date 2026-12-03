@@ -7,9 +7,12 @@
       <div class="absolute inset-0 pointer-events-none select-none">
         <img
           src="/images/hero-classy-bg.jpg"
+          srcset="/images/hero-classy-bg-mobile.jpg 720w, /images/hero-classy-bg.jpg 1440w"
+          sizes="100vw"
           alt=""
           aria-hidden="true"
           fetchpriority="high"
+          decoding="async"
           class="w-full h-full object-cover object-center opacity-90"
         />
         <!-- Refined daylight readability veil (crisp left-to-right gradient + gentle bottom fade) -->

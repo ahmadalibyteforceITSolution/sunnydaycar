@@ -127,7 +127,7 @@
         <!-- Left: Logo & Title (Strict Single-Line) -->
         <router-link to="/" class="flex items-center gap-2 sm:gap-3 shrink-0 group min-w-0">
           <div class="relative w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden shadow-md ring-1 ring-amber-400/50 bg-white group-hover:scale-105 transition-transform duration-300 shrink-0">
-            <img src="/logo.png" alt="Sunny Skies Daycare" title="Sunny Skies Daycare Official Logo Lorton VA" class="w-full h-full object-cover" />
+            <img src="/favicon-96x96.png" width="48" height="48" alt="Sunny Skies Daycare" title="Sunny Skies Daycare Official Logo Lorton VA" class="w-full h-full object-cover" />
           </div>
           <div class="flex flex-col whitespace-nowrap min-w-0">
             <div class="flex items-center gap-1.5 sm:gap-2">
