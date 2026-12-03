@@ -1,11 +1,12 @@
 <template>
   <div class="overflow-hidden">
     
-    <!-- ADVANCED HERO SECTION (GSAP Animated, Interactive Showcase, Ambient Glow) -->
-    <section class="relative pt-6 pb-16 lg:pt-14 lg:pb-24 bg-gradient-to-b from-[#ECF5FB] via-[#F8FBFE] to-white">
-      <!-- Ambient decorative gradient orbs in Sky Cyan & Sunny Yellow -->
-      <div class="absolute top-0 right-0 -mr-24 -mt-24 w-[32rem] h-[32rem] rounded-full bg-[#00BDE0]/15 blur-3xl pointer-events-none"></div>
-      <div class="absolute bottom-0 left-0 -ml-24 -mb-24 w-[30rem] h-[30rem] rounded-full bg-brand-yellow/20 blur-3xl pointer-events-none"></div>
+    <!-- ADVANCED HERO SECTION (Warm Baby-Friendly Nursery Palette & Professional Parent Trust) -->
+    <section class="relative pt-6 pb-12 lg:pt-12 lg:pb-16 bg-gradient-to-b from-[#EFF9FE] via-[#FFFDF7] to-white">
+      <!-- Soft nursery ambient glow orbs in Sky Cyan, Warm Cream & Sunny Yellow -->
+      <div class="absolute top-0 right-0 -mr-24 -mt-24 w-[32rem] h-[32rem] rounded-full bg-[#00BDE0]/12 blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-0 left-0 -ml-24 -mb-24 w-[30rem] h-[30rem] rounded-full bg-amber-200/30 blur-3xl pointer-events-none"></div>
+      <div class="absolute top-1/2 left-1/3 w-72 h-72 rounded-full bg-rose-100/35 blur-3xl pointer-events-none"></div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -217,20 +218,16 @@
 
                 <!-- Form Header -->
                 <div class="mb-4 text-left">
-                  <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#CCF2F9] text-[#0A3366] text-xs font-bold border border-[#00BDE0]/30 mb-2">
-                    <Calendar class="w-3.5 h-3.5 text-[#00BDE0]" />
-                    <span>Schedule In-Person Daycare Visit</span>
+                  <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-[#0A3366] text-xs font-bold border border-amber-200/80 mb-2">
+                    <Baby class="w-3.5 h-3.5 text-[#00BDE0]" />
+                    <span>Quick Parent Message • Reply in Minutes</span>
                   </div>
                   <h2 class="text-xl sm:text-2xl font-extrabold font-heading text-[#0A3366] leading-snug">
-                    Book Your Free Tour Now
+                    Send Us a Quick Message or Book a Tour
                   </h2>
                   <p class="text-xs text-[#566593] mt-1 leading-relaxed">
-                    Ages Newborn – 15 Yrs • Mon – Fri 6:00 AM – 6:00 PM • Active CACFP / WIC Meals.
+                    Newborn – 15 Yrs • Warm Safe-Sleep Nursery • Mon – Fri 6 AM – 6 PM • Free CACFP Meals.
                   </p>
-                  <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-[11px] font-bold border border-emerald-200 mt-2">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span>🎁 Limited Spots: Claim $50 Tour Tuition Credit!</span>
-                  </div>
                 </div>
 
                 <!-- Submitted Success Screen -->
@@ -302,26 +299,25 @@
                   </div>
                 </div>
 
-                <!-- Easy Touch-Optimized Form -->
-                <form v-else @submit.prevent="submitMobileForm" class="space-y-3.5 text-left">
+                <!-- Super Easy 4-Field Quick Parent Message Form -->
+                <form v-else @submit.prevent="submitMobileForm" class="space-y-3 text-left">
                   
-                  <!-- Parent Name -->
-                  <div>
-                    <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
-                      Parent / Guardian Name <span class="text-[#00BDE0]">*</span>
-                    </label>
-                    <input 
-                      type="text" 
-                      required 
-                      v-model="mobileForm.parentName"
-                      autocomplete="name"
-                      placeholder="e.g. Sarah Johnson"
-                      class="w-full px-3.5 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
-                    />
-                  </div>
-
-                  <!-- Phone Number & Email -->
+                  <!-- Parent Name & Phone -->
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                      <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
+                        Parent Name <span class="text-[#00BDE0]">*</span>
+                      </label>
+                      <input 
+                        type="text" 
+                        required 
+                        v-model="mobileForm.parentName"
+                        autocomplete="name"
+                        placeholder="e.g. Sarah Johnson"
+                        class="w-full px-3.5 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
+                      />
+                    </div>
+
                     <div>
                       <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
                         Phone Number <span class="text-[#00BDE0]">*</span>
@@ -332,99 +328,48 @@
                         v-model="mobileForm.phone"
                         inputmode="tel"
                         autocomplete="tel"
-                        placeholder="e.g. (703) 606-1557"
-                        class="w-full px-3.5 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
-                      />
-                    </div>
-
-                    <div>
-                      <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
-                        Email Address <span class="text-gray-400 font-normal">(optional)</span>
-                      </label>
-                      <input 
-                        type="email" 
-                        v-model="mobileForm.email"
-                        inputmode="email"
-                        autocomplete="email"
-                        placeholder="e.g. sarah@example.com"
+                        placeholder="e.g. (703) 555-0192"
                         class="w-full px-3.5 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
                       />
                     </div>
                   </div>
 
-                  <!-- Child Age & Program of Interest -->
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <div>
-                      <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
-                        Child's Age & Name <span class="text-[#00BDE0]">*</span>
-                      </label>
-                      <input 
-                        type="text" 
-                        required 
-                        v-model="mobileForm.childDetails"
-                        placeholder="e.g. Liam (18 months)"
-                        class="w-full px-3.5 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
-                      />
-                    </div>
-
-                    <div>
-                      <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
-                        Program of Interest <span class="text-gray-400 font-normal">(optional)</span>
-                      </label>
-                      <select 
-                        v-model="mobileForm.program"
-                        class="w-full px-3 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-xs sm:text-sm text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
-                      >
-                        <option value="">Select Daycare Program (Optional)</option>
-                        <option value="Infants Care in Lorton VA (Newborn - 16 Mo)">Infants Care (Newborn – 16 Months)</option>
-                        <option value="Toddlers Care in Lorton VA (16 Mo - 3 Yrs)">Toddlers Care (16 Mo – 3 Years)</option>
-                        <option value="Pre-K & Preschool in Lorton VA (3 - 5 Yrs)">Pre-K & Preschool (3 – 5 Years)</option>
-                        <option value="Before & After School in Lorton VA (Up to 15 Yrs)">Before & After School Care</option>
-                        <option value="Drop In Daycare Care in Lorton VA">Drop In & Flexible Care</option>
-                      </select>
-                    </div>
+                  <!-- Child's Age -->
+                  <div>
+                    <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
+                      Child's Age <span class="text-[#00BDE0]">*</span>
+                    </label>
+                    <input 
+                      type="text" 
+                      required 
+                      v-model="mobileForm.childDetails"
+                      placeholder="e.g. 6 months old, or 2 years old"
+                      class="w-full px-3.5 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
+                    />
                   </div>
 
-                  <!-- Tour Date & Time -->
-                  <div class="grid grid-cols-2 gap-2.5">
-                    <div>
-                      <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
-                        Preferred Date
-                      </label>
-                      <input 
-                        type="date" 
-                        :min="minDate"
-                        v-model="mobileForm.preferredDate"
-                        class="w-full px-3 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-xs text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
-                      />
-                    </div>
-
-                    <div>
-                      <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
-                        Preferred Time
-                      </label>
-                      <select 
-                        v-model="mobileForm.preferredTime"
-                        class="w-full px-2.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-xs text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
-                      >
-                        <option value="">Any Time (6 AM - 6 PM)</option>
-                        <option value="Morning (9:00 AM - 11:00 AM)">Morning (9 AM - 11 AM)</option>
-                        <option value="Midday (11:00 AM - 1:00 PM)">Midday (11 AM - 1 PM)</option>
-                        <option value="Afternoon (2:00 PM - 4:00 PM)">Afternoon (2 PM - 4 PM)</option>
-                        <option value="Late Afternoon (4:00 PM - 5:30 PM)">Late (4 PM - 5:30 PM)</option>
-                      </select>
-                    </div>
+                  <!-- Quick Message (Optional) -->
+                  <div>
+                    <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">
+                      Your Message or Tour Question <span class="text-gray-400 font-normal">(optional)</span>
+                    </label>
+                    <textarea 
+                      rows="2"
+                      v-model="mobileForm.message"
+                      placeholder="e.g. Looking for infant care starting next month, or would love to book a tour..."
+                      class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/50 focus:bg-white transition-all"
+                    ></textarea>
                   </div>
 
                   <!-- Submit CTA Button -->
-                  <div class="pt-1.5">
+                  <div class="pt-1">
                     <button 
                       type="submit"
                       :disabled="isMobileSubmitting"
-                      class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#00BDE0] hover:bg-[#00A1BE] disabled:opacity-60 shadow-lg shadow-[#00BDE0]/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer transform active:scale-95"
+                      class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-gradient-to-r from-[#00BDE0] to-[#0284C7] hover:from-[#00A1BE] hover:to-[#0369A1] disabled:opacity-60 shadow-lg shadow-[#00BDE0]/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer transform active:scale-95"
                     >
-                      <Calendar class="w-4 h-4 text-white" />
-                      <span>{{ isMobileSubmitting ? 'Sending Request...' : 'Confirm & Request Daycare Tour' }}</span>
+                      <MessageSquare class="w-4 h-4 text-white" />
+                      <span>{{ isMobileSubmitting ? 'Sending Message...' : 'Send Quick Message' }}</span>
                       <ArrowRight v-if="!isMobileSubmitting" class="w-4 h-4 text-white" />
                     </button>
                   </div>
@@ -432,12 +377,14 @@
                   <!-- Quick One-Tap Contact Pills -->
                   <div class="grid grid-cols-2 gap-2 pt-1 text-center">
                     <a 
-                      href="sms:+17036061557?&body=Hi%20Sunny%20Skies%20Daycare%2C%20I%20would%20like%20to%20inquire%20about%20daycare%20openings%20and%20a%20tour."
-                      @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'mobile_hero_form' })"
+                      href="https://wa.me/17036061557?text=Hi%20Sunny%20Skies%20Daycare!%20I%20would%20like%20to%20inquire%20about%20daycare%20openings%20and%20book%20a%20tour."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'mobile_hero_form' })"
                       class="py-2.5 px-3 rounded-xl bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200 flex items-center justify-center gap-1.5 hover:bg-emerald-100 transition-colors"
                     >
-                      <MessageSquare class="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                      <span>Text Us (SMS)</span>
+                      <IconWhatsApp class="w-3.5 h-3.5 fill-current shrink-0" />
+                      <span>WhatsApp Us</span>
                     </a>
                     <a 
                       href="tel:+17036061557"
@@ -456,6 +403,134 @@
           </div>
 
         </div>
+
+        <!-- DESKTOP INSTANT QUICK MESSAGE BAR (Parents can message in 10 seconds right from Home) -->
+        <div class="hidden lg:block mt-12">
+          <div class="bg-white rounded-3xl p-6 shadow-xl border-2 border-[#00BDE0]/25 ring-1 ring-amber-200/40 relative overflow-hidden">
+            <div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-amber-100/50 blur-2xl pointer-events-none"></div>
+            <div class="relative z-10">
+              <div class="flex items-center justify-between gap-4 mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#CCF2F9] to-amber-100 flex items-center justify-center border border-[#00BDE0]/30 shrink-0">
+                    <Baby class="w-6 h-6 text-[#0A3366]" />
+                  </div>
+                  <div>
+                    <h2 class="text-lg font-extrabold font-heading text-[#0A3366] leading-tight">
+                      Send Us a Quick Message — Fast Reply for Lorton &amp; Fairfax Parents
+                    </h2>
+                    <p class="text-xs text-[#566593]">
+                      Ask about newborn/infant openings, tuition, subsidies, or schedule a private tour in seconds.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0 text-xs font-bold">
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>Accepting New Babies &amp; Kids</span>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Desktop Success State -->
+              <div v-if="isMobileSubmitted" class="bg-[#F8FBFE] border border-emerald-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                    <Check class="w-5 h-5" />
+                  </div>
+                  <div class="text-left">
+                    <p class="text-sm font-bold text-[#0A3366]">
+                      {{ mobileDeliveryOk ? 'Message Sent to Our Director!' : 'One Quick Tap to Confirm Your Message!' }}
+                    </p>
+                    <p class="text-xs text-[#566593]">
+                      Thank you, <strong>{{ mobileSubmittedInfo?.parentName }}</strong> — we will reach out shortly at <strong>{{ mobileSubmittedInfo?.phone }}</strong>.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <a 
+                    :href="mobileWhatsappUrl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="px-4 py-2 rounded-full bg-[#117A37] hover:bg-[#0D622C] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
+                  >
+                    <IconWhatsApp class="w-3.5 h-3.5 fill-current" />
+                    <span>WhatsApp Us</span>
+                  </a>
+                  <a 
+                    :href="mobileGmailUrl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="px-4 py-2 rounded-full bg-[#EA4335] hover:bg-[#d93025] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
+                  >
+                    <Mail class="w-3.5 h-3.5" />
+                    <span>Open Gmail</span>
+                  </a>
+                  <button 
+                    type="button"
+                    @click="isMobileSubmitted = false"
+                    class="px-3 py-2 text-xs text-gray-500 hover:text-[#0A3366] underline cursor-pointer"
+                  >
+                    Send Another
+                  </button>
+                </div>
+              </div>
+
+              <!-- Desktop 1-Row Quick Message Form -->
+              <form v-else @submit.prevent="submitMobileForm" class="grid grid-cols-12 gap-3 items-end">
+                <div class="col-span-3">
+                  <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Parent Name *</label>
+                  <input 
+                    type="text" 
+                    required 
+                    v-model="mobileForm.parentName"
+                    placeholder="Your name"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
+                  />
+                </div>
+                <div class="col-span-2">
+                  <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Phone Number *</label>
+                  <input 
+                    type="tel" 
+                    required 
+                    v-model="mobileForm.phone"
+                    placeholder="(703) 555-0192"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
+                  />
+                </div>
+                <div class="col-span-2">
+                  <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Child's Age *</label>
+                  <input 
+                    type="text" 
+                    required 
+                    v-model="mobileForm.childDetails"
+                    placeholder="e.g. 8 months"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
+                  />
+                </div>
+                <div class="col-span-3">
+                  <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Quick Message (Optional)</label>
+                  <input 
+                    type="text" 
+                    v-model="mobileForm.message"
+                    placeholder="Tour date, start month, or question..."
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
+                  />
+                </div>
+                <div class="col-span-2">
+                  <button 
+                    type="submit"
+                    :disabled="isMobileSubmitting"
+                    class="w-full py-2.5 px-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-[#00BDE0] to-[#0284C7] hover:from-[#00A1BE] hover:to-[#0369A1] disabled:opacity-60 shadow-md shadow-[#00BDE0]/25 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <MessageSquare class="w-4 h-4 shrink-0" />
+                    <span>{{ isMobileSubmitting ? 'Sending...' : 'Send' }}</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -480,6 +555,7 @@
             <div class="text-xs text-gray-300 mt-0.5">Free Balanced Meals & Fresh Fruits</div>
           </div>
         </div>
+
       </div>
     </section>
 
@@ -519,6 +595,7 @@
             <span class="text-xs font-bold leading-tight">Military Child Care (MCCYN)</span>
           </div>
         </div>
+
       </div>
     </section>
 
@@ -638,6 +715,7 @@
           </div>
 
         </div>
+
       </div>
     </section>
 
@@ -892,6 +970,7 @@
             </div>
           </div>
         </div>
+
       </div>
     </section>
 
@@ -1044,6 +1123,7 @@
             <span>Call for Immediate Spot: (703) 606-1557</span>
           </a>
         </div>
+
       </div>
     </section>
 
@@ -1096,12 +1176,13 @@ import {
 const activeHeroTab = ref('flyer')
 const featuredBlogs = blogs.slice(0, 3)
 
-// Mobile Hero Tour Form State
+// Hero Quick Message Form State (Desktop & Mobile)
 const mobileForm = ref({
   parentName: '',
   phone: '',
   email: '',
   childDetails: '',
+  message: '',
   program: '',
   preferredDate: '',
   preferredTime: ''
@@ -1126,44 +1207,38 @@ const submitMobileForm = async () => {
   mobileSubmittedInfo.value = snapshot
 
   const plainSummary =
-    `Hi Sunny Skies Daycare! Tour Request:\n` +
+    `Hi Sunny Skies Daycare! Quick Parent Message:\n` +
     `Parent: ${snapshot.parentName}\n` +
     `Phone: ${snapshot.phone}\n` +
     (snapshot.email ? `Email: ${snapshot.email}\n` : '') +
-    `Child: ${snapshot.childDetails}\n` +
-    `Program: ${snapshot.program || 'General Inquiry'}\n` +
-    `Date: ${snapshot.preferredDate || 'Flexible'} | Time: ${snapshot.preferredTime || 'Flexible'}`
+    `Child's Age: ${snapshot.childDetails}\n` +
+    (snapshot.message ? `Message: ${snapshot.message}\n` : '') +
+    (snapshot.program ? `Program: ${snapshot.program}\n` : '')
 
-  const waText = `*Sunny Skies Daycare Tour Booking Request*\n\n` +
+  const waText = `*Sunny Skies Daycare Parent Message*\n\n` +
     `👤 *Parent Name:* ${snapshot.parentName}\n` +
     `📞 *Phone:* ${snapshot.phone}\n` +
-    (snapshot.email ? `✉️ *Email:* ${snapshot.email}\n` : '') +
-    `👶 *Child:* ${snapshot.childDetails}\n` +
-    `🎒 *Program:* ${snapshot.program || 'Not specified'}\n` +
-    `📅 *Preferred Date:* ${snapshot.preferredDate || 'Flexible'}\n` +
-    `⏰ *Preferred Time:* ${snapshot.preferredTime || 'Flexible'}`
+    `👶 *Child's Age:* ${snapshot.childDetails}\n` +
+    (snapshot.message ? `💬 *Message:* ${snapshot.message}\n` : '')
 
   mobileSmsUrl.value = buildSmsUrl(plainSummary)
   mobileWhatsappUrl.value = buildWhatsAppUrl(waText)
 
-  const mailSubject = `Mobile Tour Booking: ${snapshot.childDetails} (${snapshot.preferredDate || 'Date TBD'})`
-  const mailBody = `${plainSummary}\n\nSubmitted via Sunny Skies Daycare Mobile Hero Form`
+  const mailSubject = `Quick Parent Message: ${snapshot.parentName} (Child: ${snapshot.childDetails})`
+  const mailBody = `${plainSummary}\nSubmitted via Sunny Skies Daycare Home Quick Message Form`
 
   mobileEmailUrl.value = buildMailtoUrl(mailSubject, mailBody)
   mobileGmailUrl.value = buildGmailUrl(mailSubject, mailBody)
 
   const result = await submitLead({
-    formName: 'Home Mobile Hero Tour Form',
-    subject: `New Daycare Tour Request (Mobile): ${snapshot.childDetails}`,
+    formName: 'Home Quick Parent Message Form',
+    subject: mailSubject,
     replyTo: snapshot.email,
     fields: {
       'Parent Name': snapshot.parentName,
       'Phone': snapshot.phone,
-      'Email': snapshot.email || 'Not provided',
       'Child Details': snapshot.childDetails,
-      'Program': snapshot.program || 'General Inquiry',
-      'Preferred Date': snapshot.preferredDate || 'Flexible',
-      'Preferred Time': snapshot.preferredTime || 'Flexible'
+      'Message': snapshot.message || 'Requested callback / tour availability'
     }
   })
 
@@ -1175,6 +1250,7 @@ const submitMobileForm = async () => {
     phone: '',
     email: '',
     childDetails: '',
+    message: '',
     program: '',
     preferredDate: '',
     preferredTime: ''
