@@ -1143,7 +1143,7 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { ref, defineAsyncComponent } from 'vue'
 import { 
   Clock, 
   Users, 
@@ -1171,10 +1171,10 @@ import {
 } from 'lucide-vue-next'
 import IconWhatsApp from '../components/icons/IconWhatsApp.vue'
 import SocialIcons from '../components/SocialIcons.vue'
-import ShowcaseGallery from '../components/ShowcaseGallery.vue'
-import CitationsAccreditationSection from '../components/CitationsAccreditationSection.vue'
-import TopSeoKeywords from '../components/TopSeoKeywords.vue'
 import { featuredBlogs } from '../data/featuredBlogs.js'
+const ShowcaseGallery = defineAsyncComponent(() => import('../components/ShowcaseGallery.vue'))
+const CitationsAccreditationSection = defineAsyncComponent(() => import('../components/CitationsAccreditationSection.vue'))
+const TopSeoKeywords = defineAsyncComponent(() => import('../components/TopSeoKeywords.vue'))
 import {
   submitLead,
   buildSmsUrl,

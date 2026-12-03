@@ -104,11 +104,11 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, onMounted, onUnmounted, defineAsyncComponent } from 'vue'
 import { Phone, ArrowUp, Calendar, CalendarCheck } from 'lucide-vue-next'
 import IconWhatsApp from './icons/IconWhatsApp.vue'
-import AppointmentModal from './AppointmentModal.vue'
 import { trackLeadEvent } from '../utils/leadSubmit.js'
+const AppointmentModal = defineAsyncComponent(() => import('./AppointmentModal.vue'))
 
 const showScrollTop = ref(false)
 const isModalOpen = ref(false)
