@@ -50,44 +50,47 @@
       </a>
     </div>
 
-    <!-- MOBILE PERSISTENT CALL, TEXT (SMS) & TOUR BAR (100% Fully Responsive on All Phones) -->
+    <!-- MOBILE PERSISTENT BOTTOM BAR: Call | WhatsApp us | Book -->
     <div 
-      class="sm:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/98 backdrop-blur-md border-t border-gray-200 px-2.5 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] shadow-[0_-4px_20px_rgba(0,0,0,0.08)]"
+      class="sm:hidden fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-gray-200 shadow-[0_-4px_16px_rgba(0,0,0,0.08)]"
     >
-      <div class="grid grid-cols-3 gap-2 w-full max-w-md mx-auto">
-        <!-- 1. Direct Phone Call (One-Touch) -->
+      <div class="grid grid-cols-[1fr_2fr_1fr] w-full">
+        <!-- 1. Direct Phone Call -->
         <a 
           href="tel:+17036061557"
           @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'floating_mobile' })"
-          class="min-w-0 flex items-center justify-center gap-1.5 bg-[#0A3366] active:bg-[#031B4E] text-white py-2.5 px-1 rounded-xl font-bold text-xs shadow-sm border border-[#00BDE0]/30 transition-transform active:scale-95"
+          class="flex flex-col items-center justify-center gap-1 bg-white active:bg-gray-100 text-[#0F2A2A] pt-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] transition-colors"
           title="Call Sunny Skies Daycare: (703) 606-1557"
-          aria-label="Direct Call to Daycare Provider"
+          aria-label="Call"
         >
-          <Phone class="w-3.5 h-3.5 text-amber-400 animate-pulse shrink-0" />
-          <span class="truncate">Call Now</span>
+          <Phone class="w-5 h-5 fill-current shrink-0" />
+          <span class="text-xs font-semibold leading-none tracking-tight">Call</span>
         </a>
 
-        <!-- 2. Instant Text / SMS (Preferred by US Parents) -->
+        <!-- 2. WhatsApp us (Prominent Center Green Block) -->
         <a 
-          href="sms:+17036061557?&body=Hi%20Sunny%20Skies%20Daycare!%20I%20would%20like%20to%20inquire%20about%20childcare%20openings%20and%20book%20a%20tour."
-          @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'floating_mobile' })"
-          class="min-w-0 flex items-center justify-center gap-1.5 bg-emerald-600 active:bg-emerald-700 text-white py-2.5 px-1 rounded-xl font-bold text-xs shadow-sm transition-transform active:scale-95"
-          title="Text Sunny Skies Daycare: (703) 606-1557"
-          aria-label="Text SMS"
+          href="https://wa.me/17036061557?text=Hello%20Sunny%20Skies%20Daycare!%20I%20would%20like%20to%20inquire%20about%20childcare%20enrollment."
+          target="_blank"
+          rel="noopener noreferrer"
+          @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'floating_mobile' })"
+          class="flex flex-col items-center justify-center gap-1 bg-[#117A37] active:bg-[#0D622C] text-white pt-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] transition-colors"
+          title="WhatsApp Sunny Skies Daycare: (703) 606-1557"
+          aria-label="WhatsApp us"
         >
-          <MessageSquare class="w-3.5 h-3.5 text-white shrink-0" />
-          <span class="truncate">Text Us</span>
+          <IconWhatsApp class="w-5 h-5 fill-current shrink-0" />
+          <span class="text-xs font-semibold leading-none tracking-tight">WhatsApp us</span>
         </a>
 
-        <!-- 3. Book In-Person Tour -->
+        <!-- 3. Book Tour -->
         <button 
+          type="button"
           @click="isModalOpen = true"
-          class="min-w-0 flex items-center justify-center gap-1.5 bg-[#ECF5FB] active:bg-[#CCF2F9] text-[#0A3366] py-2.5 px-1 rounded-xl font-bold text-xs shadow-2xs border border-[#00BDE0]/40 cursor-pointer transition-transform active:scale-95"
+          class="flex flex-col items-center justify-center gap-1 bg-white active:bg-gray-100 text-[#0F2A2A] pt-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] cursor-pointer transition-colors"
           title="Book an In-Person Daycare Tour"
-          aria-label="Book a Tour"
+          aria-label="Book"
         >
-          <Calendar class="w-3.5 h-3.5 text-[#00BDE0] shrink-0" />
-          <span class="truncate">Book Tour</span>
+          <CalendarCheck class="w-5 h-5 shrink-0" />
+          <span class="text-xs font-semibold leading-none tracking-tight">Book</span>
         </button>
       </div>
     </div>
@@ -102,7 +105,7 @@
 
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
-import { Phone, ArrowUp, Calendar, MessageSquare } from 'lucide-vue-next'
+import { Phone, ArrowUp, Calendar, CalendarCheck } from 'lucide-vue-next'
 import IconWhatsApp from './icons/IconWhatsApp.vue'
 import AppointmentModal from './AppointmentModal.vue'
 import { trackLeadEvent } from '../utils/leadSubmit.js'
