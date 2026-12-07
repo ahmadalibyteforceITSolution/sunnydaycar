@@ -203,13 +203,13 @@
                     <span>{{ deliveryOk ? 'Inquiry Sent to Our Director!' : 'Tap Below to Send Your Message Instantly!' }}</span>
                   </div>
                   <p v-if="deliveryOk" class="text-xs text-[#566593] leading-relaxed">
-                    Thank you <strong class="text-[#0A3366]">{{ lastSentInfo?.name }}</strong>! Your inquiry has been delivered to <strong class="text-[#0A3366]">sunnyskiescare@gmail.com</strong>. For an even faster reply, text or call us directly below.
+                    Thank you <strong class="text-[#0A3366]">{{ lastSentInfo?.name }}</strong>! Your inquiry has been delivered to <strong class="text-[#0A3366]">sunnyskiescare@gmail.com</strong>. We will get back to you promptly within 24 hours.
                   </p>
                   <p v-else class="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3 leading-relaxed">
                     Our email relay is temporarily busy — tap <strong>Send via Text (SMS)</strong>, <strong>Open in Gmail</strong>, or <strong>Call (703) 606-1557</strong> below so we receive your inquiry immediately!
                   </p>
                   
-                  <div class="pt-2 space-y-2.5">
+                  <div v-if="!deliveryOk" class="pt-2 space-y-2.5">
                     <!-- Primary: Text / SMS -->
                     <a 
                       :href="smsUrl"

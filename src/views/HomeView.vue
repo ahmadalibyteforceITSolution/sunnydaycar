@@ -258,53 +258,57 @@
                   </p>
 
                   <div class="space-y-2.5 pt-2">
-                    <!-- Instant Text (SMS) Direct Confirm -->
-                    <a 
-                      :href="mobileSmsUrl"
-                      @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'mobile_hero_confirm' })"
-                      class="w-full py-3.5 px-5 rounded-2xl font-bold text-xs sm:text-sm text-white bg-[#0A3366] hover:bg-[#031B4E] shadow-md flex items-center justify-center gap-2.5 transition-all"
-                    >
-                      <MessageSquare class="w-4 h-4 text-amber-300 shrink-0" />
-                      <span>Send via Text / SMS (+1 703 606-1557)</span>
-                    </a>
+                    <!-- Fallback Manual Send Buttons (only shown if automatic email delivery fails) -->
+                    <template v-if="!mobileDeliveryOk">
+                      <!-- Instant Text (SMS) Direct Confirm -->
+                      <a 
+                        :href="mobileSmsUrl"
+                        @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'mobile_hero_confirm' })"
+                        class="w-full py-3.5 px-5 rounded-2xl font-bold text-xs sm:text-sm text-white bg-[#0A3366] hover:bg-[#031B4E] shadow-md flex items-center justify-center gap-2.5 transition-all"
+                      >
+                        <MessageSquare class="w-4 h-4 text-amber-300 shrink-0" />
+                        <span>Send via Text / SMS (+1 703 606-1557)</span>
+                      </a>
 
-                    <!-- Direct Call -->
-                    <a 
-                      href="tel:+17036061557"
-                      @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'mobile_hero_confirm' })"
-                      class="w-full py-3 px-5 rounded-2xl font-bold text-xs text-[#0A3366] bg-[#ECF5FB] hover:bg-[#CCF2F9] border border-[#00BDE0]/30 flex items-center justify-center gap-2 transition-all"
-                    >
-                      <Phone class="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                      <span>Call Director: (703) 606-1557</span>
-                    </a>
+                      <!-- Direct Call -->
+                      <a 
+                        href="tel:+17036061557"
+                        @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'mobile_hero_confirm' })"
+                        class="w-full py-3 px-5 rounded-2xl font-bold text-xs text-[#0A3366] bg-[#ECF5FB] hover:bg-[#CCF2F9] border border-[#00BDE0]/30 flex items-center justify-center gap-2 transition-all"
+                      >
+                        <Phone class="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                        <span>Call Director: (703) 606-1557</span>
+                      </a>
 
-                    <!-- WhatsApp Direct Confirm -->
-                    <a 
-                      :href="mobileWhatsappUrl"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'mobile_hero_confirm' })"
-                      class="w-full py-3 px-5 rounded-2xl font-bold text-xs sm:text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-md flex items-center justify-center gap-2.5 transition-all"
-                    >
-                      <IconWhatsApp class="w-4 h-4 fill-current shrink-0" />
-                      <span>Chat on WhatsApp</span>
-                    </a>
+                      <!-- WhatsApp Direct Confirm -->
+                      <a 
+                        :href="mobileWhatsappUrl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'mobile_hero_confirm' })"
+                        class="w-full py-3 px-5 rounded-2xl font-bold text-xs sm:text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-md flex items-center justify-center gap-2.5 transition-all"
+                      >
+                        <IconWhatsApp class="w-4 h-4 fill-current shrink-0" />
+                        <span>Chat on WhatsApp</span>
+                      </a>
 
-                    <!-- Gmail Direct Confirm -->
-                    <a 
-                      :href="mobileGmailUrl"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="w-full py-2.5 px-5 rounded-2xl font-bold text-xs text-[#EA4335] bg-red-50 hover:bg-red-100 border border-red-200 flex items-center justify-center gap-2 transition-all"
-                    >
-                      <Mail class="w-3.5 h-3.5 text-[#EA4335] shrink-0" />
-                      <span>Open in Gmail (sunnyskiescare@gmail.com)</span>
-                    </a>
+                      <!-- Gmail Direct Confirm -->
+                      <a 
+                        :href="mobileGmailUrl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-full py-2.5 px-5 rounded-2xl font-bold text-xs text-[#EA4335] bg-red-50 hover:bg-red-100 border border-red-200 flex items-center justify-center gap-2 transition-all"
+                      >
+                        <Mail class="w-3.5 h-3.5 text-[#EA4335] shrink-0" />
+                        <span>Open in Gmail (sunnyskiescare@gmail.com)</span>
+                      </a>
+                    </template>
 
                     <button 
                       type="button" 
                       @click="isMobileSubmitted = false"
-                      class="text-xs text-gray-500 hover:text-brand-navy underline pt-2 cursor-pointer"
+                      class="w-full py-2.5 px-5 rounded-full text-xs font-bold transition-colors cursor-pointer"
+                      :class="mobileDeliveryOk ? 'text-white bg-[#00BDE0] hover:bg-[#00A1BE] shadow-sm' : 'text-gray-500 hover:text-brand-navy underline pt-2'"
                     >
                       Book Another Tour or Edit Details
                     </button>
@@ -459,28 +463,31 @@
                   </div>
                 </div>
                 <div class="flex items-center gap-2.5">
-                  <a 
-                    :href="mobileWhatsappUrl"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="px-4 py-2 rounded-full bg-[#117A37] hover:bg-[#0D622C] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
-                  >
-                    <IconWhatsApp class="w-3.5 h-3.5 fill-current" />
-                    <span>WhatsApp Us</span>
-                  </a>
-                  <a 
-                    :href="mobileGmailUrl"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="px-4 py-2 rounded-full bg-[#EA4335] hover:bg-[#d93025] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
-                  >
-                    <Mail class="w-3.5 h-3.5" />
-                    <span>Open Gmail</span>
-                  </a>
+                  <template v-if="!mobileDeliveryOk">
+                    <a 
+                      :href="mobileWhatsappUrl"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="px-4 py-2 rounded-full bg-[#117A37] hover:bg-[#0D622C] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
+                    >
+                      <IconWhatsApp class="w-3.5 h-3.5 fill-current" />
+                      <span>WhatsApp Us</span>
+                    </a>
+                    <a 
+                      :href="mobileGmailUrl"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="px-4 py-2 rounded-full bg-[#EA4335] hover:bg-[#d93025] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
+                    >
+                      <Mail class="w-3.5 h-3.5" />
+                      <span>Open Gmail</span>
+                    </a>
+                  </template>
                   <button 
                     type="button"
                     @click="isMobileSubmitted = false"
-                    class="px-3 py-2 text-xs text-gray-500 hover:text-[#0A3366] underline cursor-pointer"
+                    class="px-4 py-2 rounded-full text-xs font-bold transition-colors cursor-pointer"
+                    :class="mobileDeliveryOk ? 'bg-[#00BDE0] hover:bg-[#00A1BE] text-white' : 'text-gray-500 hover:text-[#0A3366] underline'"
                   >
                     Send Another
                   </button>

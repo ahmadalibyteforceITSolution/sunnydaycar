@@ -477,57 +477,61 @@
         </p>
 
         <div class="pt-4 space-y-3 max-w-md mx-auto">
-          <!-- Primary: Text / SMS Confirmation -->
-          <a 
-            :href="smsUrl"
-            @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'blog_confirm' })"
-            class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#0A3366] hover:bg-[#031B4E] shadow-lg transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
-          >
-            <MessageSquare class="w-5 h-5 text-amber-300 shrink-0" />
-            <span>Send via Text / SMS (+1 703 606-1557)</span>
-          </a>
+          <!-- Fallback Manual Send Buttons (only shown if automatic email delivery fails) -->
+          <template v-if="!deliveryOk">
+            <!-- Primary: Text / SMS Confirmation -->
+            <a 
+              :href="smsUrl"
+              @click="trackLeadEvent('contact_click', { channel: 'sms', location: 'blog_confirm' })"
+              class="w-full py-3.5 px-6 rounded-2xl font-bold text-sm text-white bg-[#0A3366] hover:bg-[#031B4E] shadow-lg transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
+            >
+              <MessageSquare class="w-5 h-5 text-amber-300 shrink-0" />
+              <span>Send via Text / SMS (+1 703 606-1557)</span>
+            </a>
 
-          <!-- Direct Call -->
-          <a 
-            href="tel:+17036061557"
-            @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'blog_confirm' })"
-            class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-brand-navy bg-[#ECF5FB] hover:bg-[#CCF2F9] border border-[#00BDE0]/30 shadow-sm transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
-          >
-            <Phone class="w-4 h-4 text-[#00BDE0] shrink-0" />
-            <span>Call Now: +1 (703) 606-1557</span>
-          </a>
+            <!-- Direct Call -->
+            <a 
+              href="tel:+17036061557"
+              @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'blog_confirm' })"
+              class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-brand-navy bg-[#ECF5FB] hover:bg-[#CCF2F9] border border-[#00BDE0]/30 shadow-sm transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <Phone class="w-4 h-4 text-[#00BDE0] shrink-0" />
+              <span>Call Now: +1 (703) 606-1557</span>
+            </a>
 
-          <!-- WhatsApp Confirmation -->
-          <a 
-            :href="whatsappUrl" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'blog_confirm' })"
-            class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-md shadow-emerald-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
-          >
-            <IconWhatsApp class="w-5 h-5 fill-current shrink-0" />
-            <span>Chat on WhatsApp</span>
-          </a>
+            <!-- WhatsApp Confirmation -->
+            <a 
+              :href="whatsappUrl" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              @click="trackLeadEvent('contact_click', { channel: 'whatsapp', location: 'blog_confirm' })"
+              class="w-full py-3 px-6 rounded-2xl font-bold text-sm text-white bg-[#25D366] hover:bg-[#20ba5a] shadow-md shadow-emerald-500/20 transition-all duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer"
+            >
+              <IconWhatsApp class="w-5 h-5 fill-current shrink-0" />
+              <span>Chat on WhatsApp</span>
+            </a>
 
-          <!-- Gmail Confirmation -->
-          <a 
-            :href="gmailUrl" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            class="w-full py-2.5 px-6 rounded-2xl font-semibold text-xs text-[#EA4335] bg-red-50 hover:bg-red-100 border border-red-200 flex items-center justify-center gap-2 cursor-pointer"
-          >
-            <Mail class="w-4 h-4 text-[#EA4335] shrink-0" />
-            <span>Open in Gmail (sunnyskiescare@gmail.com)</span>
-          </a>
+            <!-- Gmail Confirmation -->
+            <a 
+              :href="gmailUrl" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="w-full py-2.5 px-6 rounded-2xl font-semibold text-xs text-[#EA4335] bg-red-50 hover:bg-red-100 border border-red-200 flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <Mail class="w-4 h-4 text-[#EA4335] shrink-0" />
+              <span>Open in Gmail (sunnyskiescare@gmail.com)</span>
+            </a>
+          </template>
 
           <!-- Close Button -->
           <button 
             @click="isSubmitted = false"
-            class="w-full py-2.5 px-6 rounded-xl font-semibold text-xs text-slate-500 hover:text-brand-navy hover:bg-gray-100 transition-colors cursor-pointer"
+            class="w-full py-3 px-6 rounded-full font-bold text-sm transition-colors cursor-pointer"
+            :class="deliveryOk ? 'text-white bg-[#00BDE0] hover:bg-[#00A1BE] shadow-md shadow-[#00BDE0]/25' : 'text-slate-500 hover:text-brand-navy hover:bg-gray-100'"
           >
             Done & Close
           </button>
-                </div>
+        </div>
       </div>
     </div>
   </div>
