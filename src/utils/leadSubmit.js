@@ -1,6 +1,7 @@
 export const LEAD_PHONE_E164 = '+17036061557'
 export const LEAD_PHONE_DISPLAY = '(703) 606-1557'
 export const LEAD_EMAIL = 'sunnyskiescare@gmail.com'
+const PRIMARY_API_ENDPOINT = '/api/lead'
 const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${LEAD_EMAIL}`
 
 /**
@@ -96,8 +97,9 @@ export async function submitLead({ formName, subject, replyTo = '', fields = {} 
   let ok = false
   let message = ''
 
+  // 1. Primary: Direct Vercel Serverless Gmail SMTP API (/api/lead)
   try {
-    const response = await fetch(FORMSUBMIT_ENDPOINT, {
+    const apiRes = await fetch(PRIMARY_API_ENDPOINT, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -106,24 +108,54 @@ export async function submitLead({ formName, subject, replyTo = '', fields = {} 
       body: JSON.stringify(payload)
     })
 
-    let data = null
+    let apiData = null
     try {
-      data = await response.json()
+      apiData = await apiRes.json()
     } catch {
-      data = null
+      apiData = null
     }
 
-    const isSuccessFlag = data && (data.success === true || data.success === 'true')
-    if (response.ok && isSuccessFlag) {
+    if (apiRes.ok && apiData && (apiData.ok === true || apiData.success === true)) {
       ok = true
-      message = data.message || 'Lead delivered successfully.'
+      message = apiData.message || 'Lead delivered successfully.'
     } else {
-      ok = false
-      message = data?.message || `Email relay returned status ${response.status}.`
+      message = apiData?.message || `Primary API returned status ${apiRes.status}.`
     }
   } catch (err) {
-    ok = false
-    message = err?.message || 'Network error while sending form.'
+    message = err?.message || 'Primary API unreachable.'
+  }
+
+  // 2. Secondary backup: FormSubmit AJAX (only tried if primary /api/lead didn't succeed)
+  if (!ok) {
+    try {
+      const response = await fetch(FORMSUBMIT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      })
+
+      let data = null
+      try {
+        data = await response.json()
+      } catch {
+        data = null
+      }
+
+      const isSuccessFlag = data && (data.success === true || data.success === 'true')
+      if (response.ok && isSuccessFlag) {
+        ok = true
+        message = data.message || 'Lead delivered successfully.'
+      } else {
+        ok = false
+        message = data?.message || `Email relay returned status ${response.status}.`
+      }
+    } catch (err) {
+      ok = false
+      message = err?.message || 'Network error while sending form.'
+    }
   }
 
   trackLeadEvent('generate_lead', {
