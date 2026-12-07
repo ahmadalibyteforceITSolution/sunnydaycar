@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
+import { localPages } from '../data/localPages'
 
 const routes = [
   {
@@ -162,6 +163,36 @@ const routes = [
     path: '/privacy',
     redirect: '/privacy-policy'
   },
+  ...localPages.map((lp) => ({
+    path: `/${lp.slug}`,
+    name: `Local_${lp.slug}`,
+    component: () => import('../views/LocalLandingView.vue'),
+    meta: {
+      localSlug: lp.slug,
+      title: lp.metaTitle,
+      description: lp.metaDescription,
+      keywords: lp.keywords,
+      schema: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'WebPage',
+            url: `https://www.sunnyskiesydaycarecenter.com/${lp.slug}`,
+            name: lp.metaTitle,
+            description: lp.metaDescription
+          },
+          {
+            '@type': 'FAQPage',
+            mainEntity: lp.faqs.map((f) => ({
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: { '@type': 'Answer', text: f.a }
+            }))
+          }
+        ]
+      }
+    }
+  })),
   {
     path: '/:pathMatch(.*)*',
     redirect: '/'

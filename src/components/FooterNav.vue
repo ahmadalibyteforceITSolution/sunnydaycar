@@ -139,21 +139,29 @@
             Programs & Care
           </h4>
           <ul class="space-y-3 text-xs sm:text-sm">
-            <li class="flex items-center gap-2 text-gray-300 hover:text-[#00BDE0] transition-colors">
-              <Check class="w-4 h-4 text-[#00BDE0] shrink-0" />
-              <span>Infant & Newborn Care (0–12 Mo)</span>
+            <li>
+              <router-link to="/infant-care-lorton-va" class="flex items-center gap-2 text-gray-300 hover:text-[#00BDE0] transition-colors">
+                <Check class="w-4 h-4 text-[#00BDE0] shrink-0" />
+                <span>Infant & Newborn Care (0–12 Mo)</span>
+              </router-link>
             </li>
-            <li class="flex items-center gap-2 text-gray-300 hover:text-[#00BDE0] transition-colors">
-              <Check class="w-4 h-4 text-brand-yellow shrink-0" />
-              <span>Toddler Discovery & Puzzles (1–3 Yr)</span>
+            <li>
+              <router-link to="/toddler-preschool-lorton-va" class="flex items-center gap-2 text-gray-300 hover:text-[#00BDE0] transition-colors">
+                <Check class="w-4 h-4 text-brand-yellow shrink-0" />
+                <span>Toddler Discovery & Puzzles (1–3 Yr)</span>
+              </router-link>
             </li>
-            <li class="flex items-center gap-2 text-gray-300 hover:text-[#00BDE0] transition-colors">
-              <Check class="w-4 h-4 text-[#00BDE0] shrink-0" />
-              <span>Preschool & Pre-K Readiness (3–5 Yr)</span>
+            <li>
+              <router-link to="/toddler-preschool-lorton-va" class="flex items-center gap-2 text-gray-300 hover:text-[#00BDE0] transition-colors">
+                <Check class="w-4 h-4 text-[#00BDE0] shrink-0" />
+                <span>Preschool & Pre-K Readiness (3–5 Yr)</span>
+              </router-link>
             </li>
-            <li class="flex items-center gap-2 text-gray-300 hover:text-[#00BDE0] transition-colors">
-              <Check class="w-4 h-4 text-amber-300 shrink-0" />
-              <span>After-School Care & Tutoring (5–15 Yr)</span>
+            <li>
+              <router-link to="/after-school-care-lorton-va" class="flex items-center gap-2 text-gray-300 hover:text-[#00BDE0] transition-colors">
+                <Check class="w-4 h-4 text-amber-300 shrink-0" />
+                <span>After-School Care & Tutoring (5–15 Yr)</span>
+              </router-link>
             </li>
             <li class="flex items-center gap-2 text-gray-300 hover:text-brand-yellow transition-colors">
               <Check class="w-4 h-4 text-amber-400 shrink-0" />
@@ -206,6 +214,28 @@
           </ul>
         </div>
 
+      </div>
+
+      <!-- Northern Virginia Service Areas & Programs (Local SEO & AI Discovery Hub) -->
+      <div class="py-6 border-b border-gray-800 text-xs text-gray-400">
+        <span class="text-white font-bold block mb-2">Northern Virginia Service Areas &amp; Programs:</span>
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 leading-relaxed">
+          <router-link to="/daycare-lorton-va" class="hover:text-[#00BDE0] transition-colors">Daycare in Lorton, VA</router-link>
+          <span>•</span>
+          <router-link to="/daycare-fort-belvoir-va" class="hover:text-[#00BDE0] transition-colors">Fort Belvoir MCCYN Daycare</router-link>
+          <span>•</span>
+          <router-link to="/daycare-springfield-va" class="hover:text-[#00BDE0] transition-colors">Daycare Near Springfield, VA</router-link>
+          <span>•</span>
+          <router-link to="/daycare-woodbridge-va" class="hover:text-[#00BDE0] transition-colors">Daycare Near Woodbridge, VA</router-link>
+          <span>•</span>
+          <router-link to="/daycare-burke-va" class="hover:text-[#00BDE0] transition-colors">Daycare Near Burke &amp; Fairfax Station</router-link>
+          <span>•</span>
+          <router-link to="/infant-care-lorton-va" class="hover:text-[#00BDE0] transition-colors">Infant Care Lorton VA</router-link>
+          <span>•</span>
+          <router-link to="/toddler-preschool-lorton-va" class="hover:text-[#00BDE0] transition-colors">Early Preschool Lorton VA</router-link>
+          <span>•</span>
+          <router-link to="/after-school-care-lorton-va" class="hover:text-[#00BDE0] transition-colors">After-School Care Lorton VA</router-link>
+        </div>
       </div>
 
       <!-- Featured Editorial Parenting Guides -->

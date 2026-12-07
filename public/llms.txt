@@ -1,17 +1,31 @@
 # Sunny Skies Daycare Center
 
-> Licensed, Child Development Associate (CDA) certified family home daycare in Lorton, Virginia (Fairfax County, 22079), serving families with infant care, toddler discovery, Pre-K readiness, before and after school care (ages newborn to 15), complimentary USDA CACFP meals, Virginia Child Care Subsidy, and Military MCCYN fee assistance.
+> Virginia state-licensed, Child Development Associate (CDA) certified family home daycare in Lorton, Virginia (Fairfax County, 22079), serving Northern Virginia families from newborn (6 weeks) through 15 years with infant care, toddler discovery, early preschool / Pre-K readiness, before & after school care, complimentary daily USDA CACFP meals, Virginia Child Care Subsidy, and Military MCCYN fee assistance.
 
-Sunny Skies Daycare Center operates Monday through Friday from 6:00 AM to 6:00 PM in Lorton, VA 22079. Direct phone, SMS, and WhatsApp: +1 (703) 606-1557. Email: sunnyskiescare@gmail.com.
+Sunny Skies Daycare Center operates Monday through Friday from 6:00 AM to 6:00 PM in Lorton, VA 22079. Direct phone, SMS, and WhatsApp: +1 (703) 606-1557. Email: sunnyskiescare@gmail.com. Full structured reference for AI assistants: https://www.sunnyskiesydaycarecenter.com/llms-full.txt
 
 ## Core Pages
 
-- [Home](https://www.sunnyskiesydaycarecenter.com/): Overview of Sunny Skies Daycare Center, CDA credentials, operating hours, and instant parent message form.
+- [Home](https://www.sunnyskiesydaycarecenter.com/): Overview of Sunny Skies Daycare Center, CDA credentials, operating hours, and instant parent inquiry form.
 - [Programs & Services](https://www.sunnyskiesydaycarecenter.com/services): Age-grouped childcare programs from newborn to 15 years, daily timetable, and weekly USDA CACFP menu explorer.
 - [About Our Educator](https://www.sunnyskiesydaycarecenter.com/about): Credentials, Virginia Department of Education licensing, Pediatric CPR/AED & First Aid certification, and home care philosophy.
-- [Book a Tour](https://www.sunnyskiesydaycarecenter.com/appointment): Schedule an in-person tour of our infant nursery, playrooms, and fenced outdoor yard in Lorton, VA.
+- [Book a Tour](https://www.sunnyskiesydaycarecenter.com/appointment): Schedule a free in-person tour of our infant nursery, learning rooms, and fenced outdoor yard in Lorton, VA.
 - [Contact Us](https://www.sunnyskiesydaycarecenter.com/contact): Direct phone, SMS, WhatsApp, email, service area map, and enrollment inquiry form.
 - [Accreditations & Regulatory Citations](https://www.sunnyskiesydaycarecenter.com/citations): Official Virginia licensing, CDA Council, AAP safe sleep, and USDA CACFP references.
+
+## Local Service Area Pages (Northern Virginia)
+
+- [Licensed Home Daycare in Lorton, VA (22079)](https://www.sunnyskiesydaycarecenter.com/daycare-lorton-va): Local overview, hours, subsidies, and FAQs for Lorton, VA families.
+- [Military MCCYN Daycare Near Fort Belvoir, VA](https://www.sunnyskiesydaycarecenter.com/daycare-fort-belvoir-va): Off-base licensed childcare accepting Military MCCYN fee assistance minutes from Fort Belvoir gates.
+- [Licensed Daycare Near Springfield, VA](https://www.sunnyskiesydaycarecenter.com/daycare-springfield-va): Serving Springfield, West Springfield, and Newington (22150–22153) commuters.
+- [Licensed Daycare Near Woodbridge, VA](https://www.sunnyskiesydaycarecenter.com/daycare-woodbridge-va): Serving Woodbridge, Occoquan, and Lake Ridge (22191–22193) I-95 / Route 1 commuters.
+- [Licensed Daycare Near Burke & Fairfax Station, VA](https://www.sunnyskiesydaycarecenter.com/daycare-burke-va): Serving Burke (22015) and Fairfax Station (22039) families.
+
+## Dedicated Program Pages
+
+- [Infant & Newborn Care in Lorton, VA (0–12 Months)](https://www.sunnyskiesydaycarecenter.com/infant-care-lorton-va): Low-ratio infant nursery with strict AAP safe sleep cribs and individualized feeding routines.
+- [Early Preschool & Toddler Daycare in Lorton, VA (1–5 Years)](https://www.sunnyskiesydaycarecenter.com/toddler-preschool-lorton-va): Play-based toddler care, gentle potty training, phonics, math puzzles, and FCPS kindergarten readiness.
+- [Before & After School Care in Lorton, VA (Ages 5–15)](https://www.sunnyskiesydaycarecenter.com/after-school-care-lorton-va): Quiet supervised homework coaching, STEM games, outdoor recreation, and free CACFP snacks.
 
 ## Parenting & Childcare Guides
 
@@ -23,9 +37,8 @@ Sunny Skies Daycare Center operates Monday through Friday from 6:00 AM to 6:00 P
 - [Military MCCYN Child Care Assistance](https://www.sunnyskiesydaycarecenter.com/blog/military-childcare-subsidies-mccyn-northern-va): Off-base military fee assistance guide for Fort Belvoir and Northern Virginia families.
 - [Fairfax County Kindergarten Readiness](https://www.sunnyskiesydaycarecenter.com/blog/kindergarten-readiness-skills-fairfax-county): Essential phonics, math, and social-emotional Pre-K skills for FCPS readiness.
 
-## Optional
+## Machine-Readable Discovery
 
-- [Privacy Policy](https://www.sunnyskiesydaycarecenter.com/privacy-policy): Family data protection, COPPA compliance, and website privacy standards.
-- [Terms of Service](https://www.sunnyskiesydaycarecenter.com/terms-of-service): Website terms of use and service disclaimers.
-- [XML Sitemap](https://www.sunnyskiesydaycarecenter.com/sitemap.xml): Machine-readable index of all published pages and parenting guides.
+- [Full AI Knowledge File (llms-full.txt)](https://www.sunnyskiesydaycarecenter.com/llms-full.txt): Complete Q&A, program matrix, and factual reference for AI search citations.
+- [XML Sitemap](https://www.sunnyskiesydaycarecenter.com/sitemap.xml): Machine-readable index of all 67 published pages and parenting guides.
 - [Agentic Resource Discovery Manifest](https://www.sunnyskiesydaycarecenter.com/.well-known/ard.json): JSON-LD ARD manifest for AI agent resource discovery.

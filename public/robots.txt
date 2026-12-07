@@ -1,42 +1,65 @@
 # ========================================================
-# Robots.txt for Sunny Skies Daycare & Early Learning Center
+# Robots.txt for Sunny Skies Daycare Center
 # Location: Lorton, VA 22079 | CDA Certified | Active CACFP
 # Official Website: https://www.sunnyskiesydaycarecenter.com/
 # ========================================================
 
-# Default rule for all web crawlers
+# Default rule for all web & AI crawlers
 User-agent: *
 Allow: /
+Disallow: /api/
 
-# Google Search Crawlers
+# Google Search, AI Overviews & Gemini Crawlers
 User-agent: Googlebot
 Allow: /
 
 User-agent: Googlebot-Image
 Allow: /
 
-# Google AdSense Crawler (Unrestricted for Ad Approval & Monetization)
+User-agent: Google-Extended
+Allow: /
+
 User-agent: Mediapartners-Google
 Allow: /
 
-# Bing & MSN Crawlers
+# OpenAI / ChatGPT Search & Citation Crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity AI Search Crawler
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic / Claude Crawlers
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Bing, DuckDuckGo, Yahoo & Apple Intelligence Crawlers
 User-agent: Bingbot
 Allow: /
 
-User-agent: msnbot
-Allow: /
-
-# Yahoo Crawler
-User-agent: Slurp
-Allow: /
-
-# DuckDuckGo Crawler
 User-agent: DuckDuckBot
 Allow: /
 
-# Apple Search Crawler (Spotlight & Siri Suggestions)
+User-agent: Slurp
+Allow: /
+
 User-agent: Applebot
 Allow: /
 
-# Canonical XML Sitemap
+User-agent: Applebot-Extended
+Allow: /
+
+# Canonical XML Sitemap & AI Discovery Files
 Sitemap: https://www.sunnyskiesydaycarecenter.com/sitemap.xml
+# LLMs.txt: https://www.sunnyskiesydaycarecenter.com/llms.txt
+# LLMs-Full.txt: https://www.sunnyskiesydaycarecenter.com/llms-full.txt

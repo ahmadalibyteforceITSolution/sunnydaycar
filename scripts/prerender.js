@@ -2,6 +2,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { blogs, getRelatedBlogs, topicPillars } from '../src/data/blogs.js'
+import { localPages } from '../src/data/localPages.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -580,6 +581,67 @@ blogs.forEach(blog => {
           <a href="/appointment" class="bg-[#00BDE0] text-white font-bold px-6 py-3 rounded-full inline-block">Book an In-Person Tour</a>
         </div>
       </article>
+    `
+  })
+})
+
+// Add dedicated Local & Program SEO / AI-Citation Landing Pages
+localPages.forEach((lp) => {
+  const pageUrl = `${siteUrl}/${lp.slug}`
+  staticRoutes.push({
+    path: `/${lp.slug}`,
+    title: lp.metaTitle,
+    description: lp.metaDescription,
+    keywords: lp.keywords,
+    image: `${siteUrl}${lp.heroImage}`,
+    schema: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": `${pageUrl}#webpage`,
+          "url": pageUrl,
+          "name": lp.metaTitle,
+          "description": lp.metaDescription,
+          "inLanguage": "en-US",
+          "isPartOf": { "@id": `${siteUrl}/#website` },
+          "about": { "@id": `${siteUrl}/#childcare` }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": `${pageUrl}#faq`,
+          "mainEntity": lp.faqs.map((f) => ({
+            "@type": "Question",
+            "name": f.q,
+            "acceptedAnswer": { "@type": "Answer", "text": f.a }
+          }))
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${siteUrl}/` },
+            { "@type": "ListItem", "position": 2, "name": "Programs & Areas", "item": `${siteUrl}/services` },
+            { "@type": "ListItem", "position": 3, "name": lp.h1, "item": pageUrl }
+          ]
+        }
+      ]
+    },
+    body: `
+      <main class="max-w-5xl mx-auto px-4 py-12 space-y-8">
+        <nav aria-label="Breadcrumb"><a href="/">Home</a> &gt; <a href="/services">Programs &amp; Areas</a> &gt; <span>${lp.h1}</span></nav>
+        <h1>${lp.h1}</h1>
+        <p>${lp.directAnswer}</p>
+        <p>${lp.commuteNote}</p>
+        <h2>At-a-Glance Childcare Facts</h2>
+        <ul>
+          ${lp.quickFacts.map((f) => `<li><strong>${f.label}:</strong> ${f.value}</li>`).join('')}
+        </ul>
+        <h2>Why Local Families Trust Sunny Skies Daycare</h2>
+        ${lp.highlights.map((h) => `<h3>${h.title}</h3><p>${h.text}</p>`).join('')}
+        <h2>Frequently Asked Questions</h2>
+        ${lp.faqs.map((f) => `<h3>${f.q}</h3><p>${f.a}</p>`).join('')}
+        <p><a href="/appointment">Book a Free Daycare Tour</a> | <a href="tel:+17036061557">Call +1 (703) 606-1557</a></p>
+      </main>
     `
   })
 })
