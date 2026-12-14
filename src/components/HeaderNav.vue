@@ -1,74 +1,6 @@
 <template>
   <header class="sticky top-0 z-50 w-full shadow-sm bg-white overflow-x-hidden">
-    <!-- 1. Smooth Continuous Moving Announcement Ticker (Left to Right / Continuous Marquee) -->
-    <div class="hidden md:block ticker-wrap bg-gradient-to-r from-[#ECF5FB] via-white to-[#E0F7FA] text-[#0A3366] text-[11px] py-2 border-b border-[#00BDE0]/20 select-none shadow-sm">
-      <div class="animate-marquee whitespace-nowrap flex items-center">
-        <!-- Sequence Repeated for Seamless Infinite Loop -->
-        <div v-for="i in 2" :key="i" class="flex items-center gap-8 px-4 font-medium text-[#0A3366]">
-          <span class="flex items-center gap-1.5 text-amber-600 font-extrabold tracking-wide">
-            <Sun class="w-3.5 h-3.5 text-amber-500 shrink-0 inline" />
-            <span>Welcome to Sunny Skies Daycare in Lorton, VA!</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="bg-[#00BDE0] text-white font-extrabold px-2.5 py-0.5 rounded-full inline-flex items-center gap-1 shadow-sm">
-            <span>NOW ACCEPTING SUMMER & FALL ENROLLMENT!</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="bg-emerald-600 text-white font-extrabold px-2.5 py-0.5 rounded-full inline-flex items-center gap-1 shadow-sm">
-            <Check class="w-3.5 h-3.5" />
-            <span>Child Care Subsidy Programs Accepted!</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="bg-indigo-700 text-white font-extrabold px-2.5 py-0.5 rounded-full inline-flex items-center gap-1 shadow-sm">
-            <ShieldCheck class="w-3.5 h-3.5" />
-            <span>Military Child Care in Your Neighborhood (MCCYN) Approved Provider!</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="bg-[#CCF2F9] text-[#0A3366] border border-[#00BDE0]/30 font-bold px-2.5 py-0.5 rounded-full inline-flex items-center gap-1">
-            <Baby class="w-3.5 h-3.5 text-[#0A3366]" />
-            <span>Ages: Newborn – 15 Years Welcomed</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="bg-amber-100 text-amber-900 border border-amber-300 font-bold px-2.5 py-0.5 rounded-full inline-flex items-center gap-1">
-            <Utensils class="w-3.5 h-3.5 text-amber-800" />
-            <span>Active CACFP / WIC Food Program Participant</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="text-[#0A3366] font-semibold flex items-center gap-1">
-            <Award class="w-3.5 h-3.5 text-amber-500 inline" />
-            <span>CDA Certified & CPR / First Aid Provider</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="bg-[#CCF2F9] text-[#0A3366] border border-[#00BDE0]/30 font-bold px-2.5 py-0.5 rounded-full flex items-center gap-1">
-            <Clock class="w-3.5 h-3.5 inline text-[#00BDE0]" />
-            <span>Hours: Monday – Friday 6:00 AM – 6:00 PM</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <a href="tel:+17036061557" class="text-[#00BDE0] hover:text-[#00A1BE] font-extrabold flex items-center gap-1">
-            <Phone class="w-3 h-3 inline text-[#00BDE0]" />
-            <span>Direct Call: +1 (703) 606-1557</span>
-          </a>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="text-[#566593] font-semibold inline-flex items-center gap-1">
-            <Apple class="w-3.5 h-3.5 text-emerald-600 inline" />
-            <span>Nutritious Homemade Meals & Daily Fresh Fruits (CACFP / WIC)</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="text-[#0A3366] font-semibold inline-flex items-center gap-1">
-            <Trees class="w-3.5 h-3.5 text-emerald-600 inline" />
-            <span>Safe Fenced Outdoor Play Yard & Story Time</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-          <span class="text-[#566593] font-semibold inline-flex items-center gap-1">
-            <Camera class="w-3.5 h-3.5 text-[#00BDE0] inline" />
-            <span>Follow us on YouTube @sunnyskiescare, Instagram & TikTok!</span>
-          </span>
-          <span class="text-[#00BDE0] font-bold">•</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 2. Clean Top Contact & Social Bar in One Crisp Line (Midnight Dark Navy #031B4E) -->
+    <!-- 1. Clean Top Contact & Social Bar in One Crisp Line (Midnight Dark Navy #031B4E) -->
     <div class="bg-[#031B4E] text-white text-xs py-1.5 sm:py-2 px-3 sm:px-6 lg:px-8 border-b border-[#0A3366] w-full overflow-hidden">
       <div class="max-w-7xl mx-auto flex items-center justify-between gap-2 sm:gap-4">
         
@@ -356,7 +288,7 @@
 <script setup>
 import { ref } from 'vue'
 import { 
-  Phone, Mail, MapPin, Clock, Calendar, Menu, X, Award, Sun, Baby, Utensils, Apple, Trees, Camera, Check, ShieldCheck 
+  Phone, Mail, MapPin, Clock, Calendar, Menu, X, Award, Utensils, Check, ShieldCheck 
 } from 'lucide-vue-next'
 import SocialIcons from './SocialIcons.vue'
 import AppointmentModal from './AppointmentModal.vue'
