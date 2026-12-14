@@ -98,6 +98,134 @@
               <SocialIcons />
             </div>
 
+            <!-- DESKTOP INSTANT QUICK MESSAGE BAR (Placed directly below hero content) -->
+            <div class="hidden lg:block pt-2 text-left">
+              <div class="bg-white rounded-3xl p-5 shadow-xl border-2 border-[#00BDE0]/25 ring-1 ring-amber-200/40 relative overflow-hidden">
+                <div class="absolute -right-12 -top-12 w-40 h-40 rounded-full bg-amber-100/50 blur-2xl pointer-events-none"></div>
+                <div class="relative z-10">
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-3.5">
+                    <div class="flex items-center gap-2.5">
+                      <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-[#CCF2F9] to-amber-100 flex items-center justify-center border border-[#00BDE0]/30 shrink-0">
+                        <Baby class="w-5 h-5 text-[#0A3366]" />
+                      </div>
+                      <div>
+                        <h2 class="text-base font-extrabold font-heading text-[#0A3366] leading-tight">
+                          Send Us a Quick Message — Fast Reply for Lorton &amp; Fairfax Parents
+                        </h2>
+                        <p class="text-[11px] text-[#566593]">
+                          Ask about newborn/infant openings, tuition, subsidies, or schedule a private tour in seconds.
+                        </p>
+                      </div>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold shrink-0">
+                      <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                      <span>Accepting New Babies &amp; Kids</span>
+                    </span>
+                  </div>
+
+                  <!-- Desktop Success State -->
+                  <div v-if="isMobileSubmitted" class="bg-[#F8FBFE] border border-emerald-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                        <Check class="w-5 h-5" />
+                      </div>
+                      <div class="text-left">
+                        <p class="text-sm font-bold text-[#0A3366]">
+                          {{ mobileDeliveryOk ? 'Message Sent to Our Director!' : 'One Quick Tap to Confirm Your Message!' }}
+                        </p>
+                        <p class="text-xs text-[#566593]">
+                          Thank you, <strong>{{ mobileSubmittedInfo?.parentName }}</strong> — we will reach out shortly at <strong>{{ mobileSubmittedInfo?.phone }}</strong>.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <template v-if="!mobileDeliveryOk">
+                        <a 
+                          :href="mobileWhatsappUrl"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="px-3.5 py-2 rounded-full bg-[#117A37] hover:bg-[#0D622C] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
+                        >
+                          <IconWhatsApp class="w-3.5 h-3.5 fill-current" />
+                          <span>WhatsApp Us</span>
+                        </a>
+                        <a 
+                          :href="mobileGmailUrl"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="px-3.5 py-2 rounded-full bg-[#EA4335] hover:bg-[#d93025] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
+                        >
+                          <Mail class="w-3.5 h-3.5" />
+                          <span>Open Gmail</span>
+                        </a>
+                      </template>
+                      <button 
+                        type="button"
+                        @click="isMobileSubmitted = false"
+                        class="px-3.5 py-2 rounded-full text-xs font-bold transition-colors cursor-pointer"
+                        :class="mobileDeliveryOk ? 'bg-[#00BDE0] hover:bg-[#00A1BE] text-white' : 'text-gray-500 hover:text-[#0A3366] underline'"
+                      >
+                        Send Another
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Desktop Compact 2-Row Quick Message Form -->
+                  <form v-else @submit.prevent="submitMobileForm" class="grid grid-cols-12 gap-2.5 items-end">
+                    <div class="col-span-4">
+                      <label class="block text-[10px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Parent Name *</label>
+                      <input 
+                        type="text" 
+                        required 
+                        v-model="mobileForm.parentName"
+                        placeholder="Your name"
+                        class="w-full px-3 py-2 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
+                      />
+                    </div>
+                    <div class="col-span-4">
+                      <label class="block text-[10px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Phone Number *</label>
+                      <input 
+                        type="tel" 
+                        required 
+                        v-model="mobileForm.phone"
+                        placeholder="(703) 555-0192"
+                        class="w-full px-3 py-2 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
+                      />
+                    </div>
+                    <div class="col-span-4">
+                      <label class="block text-[10px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Child's Age *</label>
+                      <input 
+                        type="text" 
+                        required 
+                        v-model="mobileForm.childDetails"
+                        placeholder="e.g. 8 months"
+                        class="w-full px-3 py-2 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
+                      />
+                    </div>
+                    <div class="col-span-8">
+                      <label class="block text-[10px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Quick Message (Optional)</label>
+                      <input 
+                        type="text" 
+                        v-model="mobileForm.message"
+                        placeholder="Tour date, start month, or question..."
+                        class="w-full px-3 py-2 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
+                      />
+                    </div>
+                    <div class="col-span-4">
+                      <button 
+                        type="submit"
+                        :disabled="isMobileSubmitting"
+                        class="w-full py-2 px-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-[#00BDE0] to-[#0284C7] hover:from-[#00A1BE] hover:to-[#0369A1] disabled:opacity-60 shadow-md shadow-[#00BDE0]/25 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+                      >
+                        <MessageSquare class="w-4 h-4 shrink-0" />
+                        <span>{{ isMobileSubmitting ? 'Sending...' : 'Send' }}</span>
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+
           </div>
 
           <!-- Advanced Hero Visual (Interactive Showcase Slider & Floating Badges) - DESKTOP ONLY -->
@@ -410,136 +538,6 @@
             </div>
           </div>
 
-        </div>
-
-        <!-- DESKTOP INSTANT QUICK MESSAGE BAR (Parents can message in 10 seconds right from Home) -->
-        <div class="hidden lg:block mt-12">
-          <div class="bg-white rounded-3xl p-6 shadow-xl border-2 border-[#00BDE0]/25 ring-1 ring-amber-200/40 relative overflow-hidden">
-            <div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-amber-100/50 blur-2xl pointer-events-none"></div>
-            <div class="relative z-10">
-              <div class="flex items-center justify-between gap-4 mb-4">
-                <div class="flex items-center gap-3">
-                  <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#CCF2F9] to-amber-100 flex items-center justify-center border border-[#00BDE0]/30 shrink-0">
-                    <Baby class="w-6 h-6 text-[#0A3366]" />
-                  </div>
-                  <div>
-                    <h2 class="text-lg font-extrabold font-heading text-[#0A3366] leading-tight">
-                      Send Us a Quick Message — Fast Reply for Lorton &amp; Fairfax Parents
-                    </h2>
-                    <p class="text-xs text-[#566593]">
-                      Ask about newborn/infant openings, tuition, subsidies, or schedule a private tour in seconds.
-                    </p>
-                  </div>
-                </div>
-                <div class="flex items-center gap-2 shrink-0 text-xs font-bold">
-                  <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span>Accepting New Babies &amp; Kids</span>
-                  </span>
-                </div>
-              </div>
-
-              <!-- Desktop Success State -->
-              <div v-if="isMobileSubmitted" class="bg-[#F8FBFE] border border-emerald-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4">
-                <div class="flex items-center gap-3">
-                  <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-                    <Check class="w-5 h-5" />
-                  </div>
-                  <div class="text-left">
-                    <p class="text-sm font-bold text-[#0A3366]">
-                      {{ mobileDeliveryOk ? 'Message Sent to Our Director!' : 'One Quick Tap to Confirm Your Message!' }}
-                    </p>
-                    <p class="text-xs text-[#566593]">
-                      Thank you, <strong>{{ mobileSubmittedInfo?.parentName }}</strong> — we will reach out shortly at <strong>{{ mobileSubmittedInfo?.phone }}</strong>.
-                    </p>
-                  </div>
-                </div>
-                <div class="flex items-center gap-2.5">
-                  <template v-if="!mobileDeliveryOk">
-                    <a 
-                      :href="mobileWhatsappUrl"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="px-4 py-2 rounded-full bg-[#117A37] hover:bg-[#0D622C] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
-                    >
-                      <IconWhatsApp class="w-3.5 h-3.5 fill-current" />
-                      <span>WhatsApp Us</span>
-                    </a>
-                    <a 
-                      :href="mobileGmailUrl"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="px-4 py-2 rounded-full bg-[#EA4335] hover:bg-[#d93025] text-white text-xs font-bold flex items-center gap-1.5 transition-colors"
-                    >
-                      <Mail class="w-3.5 h-3.5" />
-                      <span>Open Gmail</span>
-                    </a>
-                  </template>
-                  <button 
-                    type="button"
-                    @click="isMobileSubmitted = false"
-                    class="px-4 py-2 rounded-full text-xs font-bold transition-colors cursor-pointer"
-                    :class="mobileDeliveryOk ? 'bg-[#00BDE0] hover:bg-[#00A1BE] text-white' : 'text-gray-500 hover:text-[#0A3366] underline'"
-                  >
-                    Send Another
-                  </button>
-                </div>
-              </div>
-
-              <!-- Desktop 1-Row Quick Message Form -->
-              <form v-else @submit.prevent="submitMobileForm" class="grid grid-cols-12 gap-3 items-end">
-                <div class="col-span-3">
-                  <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Parent Name *</label>
-                  <input 
-                    type="text" 
-                    required 
-                    v-model="mobileForm.parentName"
-                    placeholder="Your name"
-                    class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
-                  />
-                </div>
-                <div class="col-span-2">
-                  <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Phone Number *</label>
-                  <input 
-                    type="tel" 
-                    required 
-                    v-model="mobileForm.phone"
-                    placeholder="(703) 555-0192"
-                    class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
-                  />
-                </div>
-                <div class="col-span-2">
-                  <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Child's Age *</label>
-                  <input 
-                    type="text" 
-                    required 
-                    v-model="mobileForm.childDetails"
-                    placeholder="e.g. 8 months"
-                    class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
-                  />
-                </div>
-                <div class="col-span-3">
-                  <label class="block text-[11px] font-bold text-[#0A3366] uppercase tracking-wider mb-1">Quick Message (Optional)</label>
-                  <input 
-                    type="text" 
-                    v-model="mobileForm.message"
-                    placeholder="Tour date, start month, or question..."
-                    class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#00BDE0]/40 focus:border-[#00BDE0] text-sm text-[#0A3366] bg-gray-50/60 focus:bg-white"
-                  />
-                </div>
-                <div class="col-span-2">
-                  <button 
-                    type="submit"
-                    :disabled="isMobileSubmitting"
-                    class="w-full py-2.5 px-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-[#00BDE0] to-[#0284C7] hover:from-[#00A1BE] hover:to-[#0369A1] disabled:opacity-60 shadow-md shadow-[#00BDE0]/25 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
-                  >
-                    <MessageSquare class="w-4 h-4 shrink-0" />
-                    <span>{{ isMobileSubmitting ? 'Sending...' : 'Send' }}</span>
-                  </button>
-                </div>
-              </form>
-            </div>
-          </div>
         </div>
 
       </div>
