@@ -79,16 +79,8 @@
               </div>
             </div>
 
-            <!-- Action CTAs -->
+            <!-- Action CTA -->
             <div class="hero-cta pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-4">
-              <router-link 
-                to="/appointment"
-                class="px-7 py-3.5 rounded-full text-sm sm:text-base font-bold text-white bg-[#00BDE0] hover:bg-[#00A1BE] shadow-lg shadow-[#00BDE0]/25 transition-all duration-300 transform hover:-translate-y-1 flex items-center gap-2"
-              >
-                <span>Book a Tour / Appointment</span>
-                <ArrowRight class="w-4 h-4 text-white" />
-              </router-link>
-
               <a 
                 href="tel:+17036061557"
                 class="px-6 py-3.5 rounded-full text-sm sm:text-base font-extrabold text-[#0A3366] bg-white hover:bg-[#ECF5FB] border-2 border-emerald-500/40 hover:border-emerald-500 shadow-md transition-all duration-300 flex items-center gap-2.5 group transform hover:-translate-y-0.5"
