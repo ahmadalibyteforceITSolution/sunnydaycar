@@ -46,58 +46,6 @@
               Welcome to <router-link to="/" class="font-bold text-[#0A3366] hover:text-[#00BDE0] transition-colors underline decoration-[#00BDE0]/30 hover:decoration-[#00BDE0]">Sunny Skies Daycare</router-link> in Lorton, VA! Our experienced <router-link to="/about" class="font-bold text-[#0A3366] hover:text-[#00BDE0] transition-colors underline decoration-[#00BDE0]/30 hover:decoration-[#00BDE0]">CDA certified provider</router-link> provides specialized <router-link to="/services" class="text-[#0A3366] font-semibold hover:text-[#00BDE0] transition-colors underline decoration-[#00BDE0]/30 hover:decoration-[#00BDE0]">infant care and early learning</router-link> with an <router-link to="/blog/cacfp-usda-food-program-benefits" class="font-bold text-[#00BDE0] hover:text-[#0A3366] transition-colors underline decoration-[#00BDE0]/40">active CACFP WIC food program</router-link>, daily fresh fruits, and loving care for <router-link to="/services" class="text-[#566593] font-medium hover:text-[#00BDE0] transition-colors underline decoration-[#00BDE0]/30">newborns up to 15 years</router-link>.
             </p>
 
-            <!-- Key Spec Highlights Grid (Single line on larger screens) -->
-            <div class="hero-specs grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 max-w-xl mx-auto lg:mx-0">
-              <div class="bg-white p-3 rounded-2xl border border-blue-100 shadow-sm flex items-center gap-3">
-                <div class="w-9 h-9 rounded-xl bg-amber-50 text-brand-yellow flex items-center justify-center shrink-0">
-                  <Clock class="w-4 h-4 text-amber-500" />
-                </div>
-                <div class="text-left">
-                  <span class="block text-[10px] text-gray-400 uppercase font-bold">Hours</span>
-                  <span class="block text-xs font-bold text-[#0A3366]">6:00 AM – 6:00 PM</span>
-                </div>
-              </div>
-
-              <div class="bg-white p-3 rounded-2xl border border-sky-100 shadow-sm flex items-center gap-3">
-                <div class="w-9 h-9 rounded-xl bg-[#CCF2F9] text-[#0A3366] flex items-center justify-center shrink-0">
-                  <Users class="w-4 h-4 text-[#00BDE0]" />
-                </div>
-                <div class="text-left">
-                  <span class="block text-[10px] text-gray-400 uppercase font-bold">Ages</span>
-                  <span class="block text-xs font-bold text-[#0A3366]">Newborn – 15 Yrs</span>
-                </div>
-              </div>
-
-              <div class="bg-white p-3 rounded-2xl border border-amber-100 shadow-sm flex items-center gap-3 col-span-2 sm:col-span-1">
-                <div class="w-9 h-9 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center shrink-0">
-                  <Utensils class="w-4 h-4 text-amber-500" />
-                </div>
-                <div class="text-left">
-                  <span class="block text-[10px] text-amber-500 uppercase font-bold">Food Program</span>
-                  <span class="block text-xs font-bold text-[#0A3366]">Active CACFP / WIC</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Action CTA -->
-            <div class="hero-cta pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-4">
-              <a 
-                href="tel:+17036061557"
-                class="px-6 py-3.5 rounded-full text-sm sm:text-base font-extrabold text-[#0A3366] bg-white hover:bg-[#ECF5FB] border-2 border-emerald-500/40 hover:border-emerald-500 shadow-md transition-all duration-300 flex items-center gap-2.5 group transform hover:-translate-y-0.5"
-                title="Call our Lorton daycare director directly"
-              >
-                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
-                <Phone class="w-4 h-4 text-emerald-600 group-hover:scale-110 transition-transform" />
-                <span>Call Now: (703) 606-1557</span>
-              </a>
-            </div>
-
-            <!-- Social badges -->
-            <div class="pt-2 flex items-center justify-center lg:justify-start gap-3">
-              <span class="text-xs text-brand-slate font-medium">Follow our adventures:</span>
-              <SocialIcons />
-            </div>
-
             <!-- DESKTOP INSTANT QUICK MESSAGE BAR (Placed directly below hero content) -->
             <div class="hidden lg:block pt-2 text-left">
               <div class="bg-white rounded-3xl p-5 shadow-xl border-2 border-[#00BDE0]/25 ring-1 ring-amber-200/40 relative overflow-hidden">
@@ -1167,7 +1115,6 @@ import {
   MessageSquare
 } from 'lucide-vue-next'
 import IconWhatsApp from '../components/icons/IconWhatsApp.vue'
-import SocialIcons from '../components/SocialIcons.vue'
 import { featuredBlogs } from '../data/featuredBlogs.js'
 const ShowcaseGallery = defineAsyncComponent(() => import('../components/ShowcaseGallery.vue'))
 const CitationsAccreditationSection = defineAsyncComponent(() => import('../components/CitationsAccreditationSection.vue'))
