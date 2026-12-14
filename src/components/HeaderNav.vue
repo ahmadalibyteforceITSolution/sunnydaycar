@@ -1,7 +1,7 @@
 <template>
   <header class="sticky top-0 z-50 w-full shadow-sm bg-white overflow-x-hidden">
     <!-- 1. Smooth Continuous Moving Announcement Ticker (Left to Right / Continuous Marquee) -->
-    <div class="ticker-wrap bg-gradient-to-r from-[#ECF5FB] via-white to-[#E0F7FA] text-[#0A3366] text-[11px] py-2 border-b border-[#00BDE0]/20 select-none shadow-sm">
+    <div class="hidden md:block ticker-wrap bg-gradient-to-r from-[#ECF5FB] via-white to-[#E0F7FA] text-[#0A3366] text-[11px] py-2 border-b border-[#00BDE0]/20 select-none shadow-sm">
       <div class="animate-marquee whitespace-nowrap flex items-center">
         <!-- Sequence Repeated for Seamless Infinite Loop -->
         <div v-for="i in 2" :key="i" class="flex items-center gap-8 px-4 font-medium text-[#0A3366]">
