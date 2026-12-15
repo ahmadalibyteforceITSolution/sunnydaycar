@@ -201,7 +201,7 @@
 
       <!-- Bottom Copyright -->
       <div class="pt-7 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
-        <p>© {{ new Date().getFullYear() }} Sunny Skies Daycare Center · Lorton, VA. All Rights Reserved.</p>
+        <p>© 2014 – {{ new Date().getFullYear() }} Sunny Skies Daycare Center · Lorton, VA. All Rights Reserved.</p>
         <div class="flex flex-wrap items-center gap-3 sm:gap-4">
           <router-link to="/citations" class="hover:text-white transition-colors">Accreditations</router-link>
           <span>·</span>

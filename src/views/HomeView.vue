@@ -273,8 +273,8 @@
     <!-- 2. CREDENTIALS & TRUST STRIP -->
     <section class="bg-white border-b border-[#E8E2D6] py-8">
       <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
-          <div class="flex items-start gap-3">
+        <div class="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div class="flex flex-col items-center text-center lg:flex-row lg:items-start lg:text-left gap-2.5 sm:gap-3 p-4 lg:p-0 rounded-2xl bg-[#FAF8F4] lg:bg-transparent border border-[#E8E2D6] lg:border-0">
             <div class="w-10 h-10 rounded-xl bg-[#FEF7E6] text-[#D97706] flex items-center justify-center shrink-0">
               <Award class="w-5 h-5" />
             </div>
@@ -284,7 +284,7 @@
             </div>
           </div>
 
-          <div class="flex items-start gap-3">
+          <div class="flex flex-col items-center text-center lg:flex-row lg:items-start lg:text-left gap-2.5 sm:gap-3 p-4 lg:p-0 rounded-2xl bg-[#FAF8F4] lg:bg-transparent border border-[#E8E2D6] lg:border-0">
             <div class="w-10 h-10 rounded-xl bg-[#EEF7F1] text-[#15803D] flex items-center justify-center shrink-0">
               <Utensils class="w-5 h-5" />
             </div>
@@ -294,7 +294,7 @@
             </div>
           </div>
 
-          <div class="flex items-start gap-3">
+          <div class="flex flex-col items-center text-center lg:flex-row lg:items-start lg:text-left gap-2.5 sm:gap-3 p-4 lg:p-0 rounded-2xl bg-[#FAF8F4] lg:bg-transparent border border-[#E8E2D6] lg:border-0">
             <div class="w-10 h-10 rounded-xl bg-[#E6F4F7] text-[#0E7490] flex items-center justify-center shrink-0">
               <ShieldCheck class="w-5 h-5" />
             </div>
@@ -304,7 +304,7 @@
             </div>
           </div>
 
-          <div class="flex items-start gap-3">
+          <div class="flex flex-col items-center text-center lg:flex-row lg:items-start lg:text-left gap-2.5 sm:gap-3 p-4 lg:p-0 rounded-2xl bg-[#FAF8F4] lg:bg-transparent border border-[#E8E2D6] lg:border-0">
             <div class="w-10 h-10 rounded-xl bg-[#F4EFE6] text-[#122B4A] flex items-center justify-center shrink-0">
               <Clock class="w-5 h-5 text-[#0E7490]" />
             </div>
@@ -336,7 +336,7 @@
           </router-link>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-center md:text-left">
           <!-- Infant -->
           <div class="bg-white rounded-3xl overflow-hidden border border-[#E8E2D6] shadow-soft hover:shadow-card transition-all flex flex-col">
             <div class="aspect-[4/3] overflow-hidden bg-[#F4EFE6]">
@@ -378,7 +378,7 @@
           </div>
 
           <!-- Preschool -->
-          <div class="bg-white rounded-3xl overflow-hidden border border-[#E8E2D6] shadow-soft hover:shadow-card transition-all flex flex-col">
+          <div :class="showAllPrograms ? 'flex' : 'hidden md:flex'" class="bg-white rounded-3xl overflow-hidden border border-[#E8E2D6] shadow-soft hover:shadow-card transition-all flex-col">
             <div class="aspect-[4/3] overflow-hidden bg-[#F4EFE6]">
               <img src="/images/gallery/wall-chart-learning.jpg" alt="Preschool & Pre-K Readiness in Lorton VA" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
             </div>
@@ -390,7 +390,7 @@
                   Alphabet phonics, 1–100 counting, handwriting grip, calendar &amp; weather circle for Fairfax kindergarten readiness.
                 </p>
               </div>
-              <router-link to="/toddler-preschool-lorton-va" class="text-xs font-semibold text-[#0E7490] hover:text-[#122B4A] inline-flex items-center gap-1">
+              <router-link to="/toddler-preschool-lorton-va" class="text-xs font-semibold text-[#0E7490] hover:text-[#122B4A] inline-flex items-center justify-center md:justify-start gap-1">
                 <span>Explore Pre-K Program</span>
                 <ArrowRight class="w-3.5 h-3.5" />
               </router-link>
@@ -398,7 +398,7 @@
           </div>
 
           <!-- Before & After School -->
-          <div class="bg-white rounded-3xl overflow-hidden border border-[#E8E2D6] shadow-soft hover:shadow-card transition-all flex flex-col">
+          <div :class="showAllPrograms ? 'flex' : 'hidden md:flex'" class="bg-white rounded-3xl overflow-hidden border border-[#E8E2D6] shadow-soft hover:shadow-card transition-all flex-col">
             <div class="aspect-[4/3] overflow-hidden bg-[#F4EFE6]">
               <img src="/images/gallery/afterschool-group-learning.jpg" alt="Before and After School Care in Lorton VA" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
             </div>
@@ -410,12 +410,24 @@
                   Quiet homework study tables, reading help, healthy afternoon CACFP snacks, board games, and outdoor sports.
                 </p>
               </div>
-              <router-link to="/after-school-care-lorton-va" class="text-xs font-semibold text-[#0E7490] hover:text-[#122B4A] inline-flex items-center gap-1">
+              <router-link to="/after-school-care-lorton-va" class="text-xs font-semibold text-[#0E7490] hover:text-[#122B4A] inline-flex items-center justify-center md:justify-start gap-1">
                 <span>Explore After-School</span>
                 <ArrowRight class="w-3.5 h-3.5" />
               </router-link>
             </div>
           </div>
+        </div>
+
+        <!-- Mobile Show More Programs Button -->
+        <div class="md:hidden text-center pt-1">
+          <button
+            type="button"
+            @click="showAllPrograms = !showAllPrograms"
+            class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-white hover:bg-[#F4EFE6] text-[#122B4A] font-semibold text-xs border border-[#D8D0C1] shadow-2xs cursor-pointer"
+          >
+            <span>{{ showAllPrograms ? 'Show Fewer Programs' : 'Show More Programs (+2)' }}</span>
+            <ArrowRight class="w-3.5 h-3.5 text-[#0E7490] transition-transform" :class="showAllPrograms ? '-rotate-90' : 'rotate-90'" />
+          </button>
         </div>
       </div>
     </section>
@@ -433,8 +445,8 @@
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-center md:text-left">
+          <div class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3 flex flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-white border border-[#E8E2D6] text-[#0E7490] flex items-center justify-center shadow-2xs">
               <Heart class="w-5 h-5" />
             </div>
@@ -444,7 +456,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3">
+          <div class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3 flex flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-white border border-[#E8E2D6] text-[#15803D] flex items-center justify-center shadow-2xs">
               <Apple class="w-5 h-5" />
             </div>
@@ -454,7 +466,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3">
+          <div :class="showAllReasons ? 'flex' : 'hidden md:flex'" class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3 flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-white border border-[#E8E2D6] text-[#D97706] flex items-center justify-center shadow-2xs">
               <ShieldCheck class="w-5 h-5" />
             </div>
@@ -464,7 +476,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3">
+          <div :class="showAllReasons ? 'flex' : 'hidden md:flex'" class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3 flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-white border border-[#E8E2D6] text-[#0E7490] flex items-center justify-center shadow-2xs">
               <Palette class="w-5 h-5" />
             </div>
@@ -474,7 +486,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3">
+          <div :class="showAllReasons ? 'flex' : 'hidden md:flex'" class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3 flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-white border border-[#E8E2D6] text-[#15803D] flex items-center justify-center shadow-2xs">
               <Trees class="w-5 h-5" />
             </div>
@@ -484,7 +496,7 @@
             </p>
           </div>
 
-          <div class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3">
+          <div :class="showAllReasons ? 'flex' : 'hidden md:flex'" class="p-7 rounded-3xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-3 flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-white border border-[#E8E2D6] text-[#D97706] flex items-center justify-center shadow-2xs">
               <Clock class="w-5 h-5" />
             </div>
@@ -493,6 +505,18 @@
               Conveniently located near I-95 and Route 1 in Lorton, VA (22079) with early drop-off and evening pick-up built for Northern Virginia working parents.
             </p>
           </div>
+        </div>
+
+        <!-- Mobile Show More Benefits Button -->
+        <div class="md:hidden text-center pt-1">
+          <button
+            type="button"
+            @click="showAllReasons = !showAllReasons"
+            class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#FAF8F4] hover:bg-[#F4EFE6] text-[#122B4A] font-semibold text-xs border border-[#D8D0C1] cursor-pointer"
+          >
+            <span>{{ showAllReasons ? 'Show Fewer Benefits' : 'Show More Benefits (+4)' }}</span>
+            <ArrowRight class="w-3.5 h-3.5 text-[#0E7490] transition-transform" :class="showAllReasons ? '-rotate-90' : 'rotate-90'" />
+          </button>
         </div>
       </div>
     </section>
@@ -541,9 +565,10 @@
         <!-- 3-Column Blog Grid -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
           <article
-            v-for="post in featuredBlogs"
+            v-for="(post, idx) in featuredBlogs"
             :key="post.id"
-            class="bg-[#FAF8F4] rounded-3xl overflow-hidden border border-[#E8E2D6] hover:shadow-card flex flex-col justify-between transition-all duration-300 group"
+            :class="idx < 2 || showAllBlogs ? 'flex' : 'hidden md:flex'"
+            class="bg-[#FAF8F4] rounded-3xl overflow-hidden border border-[#E8E2D6] hover:shadow-card flex-col justify-between transition-all duration-300 group text-center md:text-left"
           >
             <div>
               <router-link :to="`/blog/${post.slug}`" class="block relative aspect-video overflow-hidden bg-[#F4EFE6]">
@@ -590,6 +615,18 @@
             </div>
           </article>
         </div>
+
+        <!-- Mobile Show More Guides Button -->
+        <div v-if="featuredBlogs.length > 2" class="md:hidden text-center pt-1">
+          <button
+            type="button"
+            @click="showAllBlogs = !showAllBlogs"
+            class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#FAF8F4] hover:bg-[#F4EFE6] text-[#122B4A] font-semibold text-xs border border-[#D8D0C1] cursor-pointer"
+          >
+            <span>{{ showAllBlogs ? 'Show Fewer Guides' : `Show More Guides (+${featuredBlogs.length - 2})` }}</span>
+            <ArrowRight class="w-3.5 h-3.5 text-[#0E7490] transition-transform" :class="showAllBlogs ? '-rotate-90' : 'rotate-90'" />
+          </button>
+        </div>
       </div>
     </section>
 
@@ -632,6 +669,9 @@ import {
 } from '../utils/leadSubmit.js'
 
 const activeHeroTab = ref('classroom')
+const showAllPrograms = ref(false)
+const showAllReasons = ref(false)
+const showAllBlogs = ref(false)
 
 const mobileForm = ref({
   parentName: '',

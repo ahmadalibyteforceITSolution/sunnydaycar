@@ -39,13 +39,13 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-8 py-14 sm:py-20 space-y-16">
 
       <!-- Contact Cards Row -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 text-center md:text-left">
         <a
           href="tel:+17036061557"
           @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'contact_card' })"
-          class="bg-white p-7 rounded-3xl border border-[#E8E2D6] shadow-soft hover:shadow-card hover:border-[#0E7490]/40 transition-all flex flex-col justify-between group"
+          class="bg-white p-7 rounded-3xl border border-[#E8E2D6] shadow-soft hover:shadow-card hover:border-[#0E7490]/40 transition-all flex flex-col items-center md:items-start justify-between group"
         >
-          <div>
+          <div class="flex flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-[#F4EFE6] text-[#122B4A] group-hover:bg-[#122B4A] group-hover:text-white transition-colors flex items-center justify-center mb-4">
               <Phone class="w-5 h-5" />
             </div>
@@ -65,9 +65,9 @@
 
         <a
           href="mailto:sunnyskiescare@gmail.com"
-          class="bg-white p-7 rounded-3xl border border-[#E8E2D6] shadow-soft hover:shadow-card hover:border-[#0E7490]/40 transition-all flex flex-col justify-between group"
+          class="bg-white p-7 rounded-3xl border border-[#E8E2D6] shadow-soft hover:shadow-card hover:border-[#0E7490]/40 transition-all flex flex-col items-center md:items-start justify-between group"
         >
-          <div>
+          <div class="flex flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-[#E6F4F7] text-[#0E7490] group-hover:bg-[#0E7490] group-hover:text-white transition-colors flex items-center justify-center mb-4">
               <Mail class="w-5 h-5" />
             </div>
@@ -85,8 +85,8 @@
           </span>
         </a>
 
-        <div class="bg-white p-7 rounded-3xl border border-[#E8E2D6] shadow-soft flex flex-col justify-between">
-          <div>
+        <div class="bg-white p-7 rounded-3xl border border-[#E8E2D6] shadow-soft flex flex-col items-center md:items-start justify-between">
+          <div class="flex flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-[#EEF7F1] text-[#15803D] flex items-center justify-center mb-4">
               <MapPin class="w-5 h-5" />
             </div>
@@ -102,8 +102,8 @@
           </span>
         </div>
 
-        <div class="bg-white p-7 rounded-3xl border border-[#E8E2D6] shadow-soft flex flex-col justify-between">
-          <div>
+        <div class="bg-white p-7 rounded-3xl border border-[#E8E2D6] shadow-soft flex flex-col items-center md:items-start justify-between">
+          <div class="flex flex-col items-center md:items-start">
             <div class="w-11 h-11 rounded-2xl bg-[#FEF7E6] text-[#D97706] flex items-center justify-center mb-4">
               <Clock class="w-5 h-5" />
             </div>
