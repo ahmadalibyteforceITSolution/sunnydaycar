@@ -3,7 +3,7 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/((?!api/).*)",
+      "source": "/((?!api/|assets/|images/|.*\\.(?:js|mjs|css|png|jpg|jpeg|webp|svg|ico|woff2?|ttf|json|xml|txt|csv)$).*)",
       "destination": "/index.html"
     }
   ],
