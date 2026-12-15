@@ -25,20 +25,26 @@
           </button>
 
           <!-- Modal Header -->
-          <div class="p-6 sm:p-8 bg-gradient-to-br from-[#ECF5FB] via-white to-[#E0F7FA] border-b border-[#00BDE0]/20 rounded-t-3xl">
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#CCF2F9] text-[#0A3366] text-xs font-bold border border-[#00BDE0]/30 mb-2">
-              <Calendar class="w-3.5 h-3.5 text-[#00BDE0]" />
-              <span>Schedule a Daycare Visit</span>
+          <div class="p-6 sm:p-8 bg-[#F4EFE6] border-b border-[#E8E2D6] rounded-t-3xl">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white text-[#0E7490] text-xs font-semibold border border-[#E2D9C8] mb-2">
+              <Calendar class="w-3.5 h-3.5 text-[#D97706]" />
+              <span>Schedule a Private Visit</span>
             </div>
-            <h3 class="text-2xl sm:text-3xl font-bold font-heading text-[#0A3366]">
+            <h3 class="text-2xl sm:text-3xl font-bold font-heading text-[#122B4A]">
               Book Your Free Tour
             </h3>
-            <p class="text-xs sm:text-sm text-[#566593] mt-1.5 leading-relaxed font-medium">
-              Visit Sunny Skies Daycare in Lorton, VA. Mon – Fri 6:00 AM – 6:00 PM • Newborn to 15 Years • Active CACFP / WIC Food Program.
+            <p class="text-xs sm:text-sm text-[#4B5B73] mt-1.5 leading-relaxed">
+              Visit Sunny Skies Daycare in Lorton, VA · Mon–Fri 6:00 AM – 6:00 PM · Newborn to 15 Years · Free USDA CACFP Meals.
             </p>
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-[11px] font-extrabold border border-emerald-300 mt-2 shadow-xs">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              <span>🎁 Fast Enrollment Incentive: Claim $50 Tour Tuition Credit upon registration!</span>
+            <div class="mt-3 flex flex-wrap items-center gap-2">
+              <a
+                href="tel:+17036061557"
+                @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'modal_header' })"
+                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#122B4A] hover:bg-[#0E7490] text-white text-xs font-semibold transition-colors"
+              >
+                <Phone class="w-3.5 h-3.5 text-amber-300" />
+                <span>Or Call Directly: (703) 606-1557</span>
+              </a>
             </div>
           </div>
 

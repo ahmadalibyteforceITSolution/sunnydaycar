@@ -1,24 +1,20 @@
 <template>
-  <section class="py-16 sm:py-20 bg-gradient-to-b from-white via-[#F8FBFE] to-[#ECF5FB] relative overflow-hidden border-t border-gray-100">
-    <!-- Ambient decorative backdrop glow -->
-    <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#00BDE0]/10 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl pointer-events-none"></div>
-
+  <section class="py-16 sm:py-20 bg-[#FAF8F4] relative overflow-hidden border-t border-[#E8E2D6]">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 space-y-12">
       
       <!-- Section Header -->
-      <div class="text-center max-w-3xl mx-auto space-y-4">
-        <div class="inline-flex items-center gap-2 bg-[#00BDE0]/15 text-[#0A3366] px-4 py-1.5 rounded-full text-xs font-bold border border-[#00BDE0]/30 shadow-xs">
-          <Award class="w-4 h-4 text-amber-500" />
-          <span>Accredited Standards & Verified Research Attributions</span>
+      <div class="text-center max-w-3xl mx-auto space-y-3">
+        <div class="inline-flex items-center gap-2 bg-white text-[#0E7490] px-4 py-1.5 rounded-full text-xs font-semibold border border-[#E2D9C8]">
+          <Award class="w-4 h-4 text-[#D97706]" />
+          <span>Accredited Standards &amp; Verified References</span>
         </div>
         
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-[#0A3366] tracking-tight leading-tight">
-          Evidence-Based Childcare Backed by <span class="gradient-text-brand">Official References</span>
+        <h2 class="text-3xl sm:text-4xl font-bold font-heading text-[#122B4A] tracking-tight leading-tight">
+          Evidence-Based Childcare Backed by Official Standards
         </h2>
         
-        <p class="text-sm sm:text-base text-[#566593] leading-relaxed">
-          At <router-link to="/" class="font-bold text-[#0A3366] hover:text-[#00BDE0] transition-colors underline decoration-[#00BDE0]/30">Sunny Skies Daycare</router-link>, our <router-link to="/services" class="font-semibold text-[#00BDE0] hover:underline">early learning curriculum</router-link>, <router-link to="/blog/cacfp-usda-food-program-benefits" class="font-semibold text-amber-700 hover:text-[#0A3366] transition-colors underline decoration-amber-400">CACFP nutrition plans</router-link>, <router-link to="/blog/infant-milestones-first-year-guide" class="font-semibold text-[#0A3366] hover:text-[#00BDE0] transition-colors underline decoration-[#00BDE0]/30">safe sleep nursery</router-link>, and <router-link to="/about" class="font-semibold text-[#00BDE0] hover:underline">CDA care standards</router-link> strictly adhere to recognized federal, state, and pediatric medical authorities.
+        <p class="text-sm sm:text-base text-[#4B5B73] leading-relaxed">
+          At <router-link to="/" class="font-semibold text-[#122B4A] hover:text-[#0E7490] underline decoration-[#0E7490]/30">Sunny Skies Daycare</router-link>, our <router-link to="/services" class="font-semibold text-[#0E7490] hover:underline">early learning curriculum</router-link>, <router-link to="/blog/cacfp-usda-food-program-benefits" class="font-semibold text-[#0E7490] hover:underline">CACFP nutrition plans</router-link>, <router-link to="/blog/infant-milestones-first-year-guide" class="font-semibold text-[#0E7490] hover:underline">safe sleep nursery</router-link>, and <router-link to="/about" class="font-semibold text-[#0E7490] hover:underline">CDA care standards</router-link> strictly adhere to federal, state, and pediatric guidelines.
         </p>
       </div>
 

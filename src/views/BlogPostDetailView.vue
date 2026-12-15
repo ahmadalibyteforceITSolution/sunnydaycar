@@ -1,5 +1,5 @@
 <template>
-  <div v-if="blog" class="py-12 bg-[#FCFDFF]">
+  <div v-if="blog" class="py-10 sm:py-14 bg-[#FAF8F4]">
     <!-- Breadcrumb & Header Container -->
     <div class="max-w-4xl mx-auto px-4 sm:px-8 mb-8">
       
@@ -68,15 +68,13 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
         
         <!-- Left: Rich Article Body -->
-        <main class="lg:col-span-8 bg-white rounded-3xl p-6 sm:p-10 border border-gray-100 shadow-sm space-y-8">
+        <main class="lg:col-span-8 bg-white rounded-3xl p-6 sm:p-10 border border-[#E8E2D6] shadow-soft space-y-8">
           
-          <!-- Key Takeaways & Quick Navigation Box (Google Sitelinks & High Authority) -->
-          <div class="bg-gradient-to-br from-[#ECF5FB] via-white to-[#F0F9FF] border border-[#00BDE0]/30 rounded-2xl p-5 sm:p-6 space-y-4 shadow-sm">
+          <!-- Key Takeaways & Quick Navigation Box -->
+          <div class="bg-[#FAF8F4] border border-[#E8E2D6] rounded-2xl p-5 sm:p-6 space-y-4">
             <div class="flex items-center justify-between flex-wrap gap-2">
               <div class="flex items-center gap-2">
-                <Lightbulb,
-  Sun,
-  Sun class="w-5 h-5 text-amber-500" />
+                <Lightbulb class="w-5 h-5 text-[#D97706]" />
                 <h3 class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0A3366]">Parent Summary & Quick Navigation</h3>
               </div>
               <span class="text-[11px] font-semibold text-[#00BDE0] bg-[#CCF2F9] px-2.5 py-0.5 rounded-full">CDA Certified Guide</span>

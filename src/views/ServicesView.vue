@@ -1,369 +1,332 @@
 <template>
-  <div class="py-12 bg-[#FCFDFF]">
-    <!-- Header Banner (Navy & Cyan / Amber) -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-8 mb-16">
-      <div class="bg-gradient-to-r from-[#0F172A] via-[#1E293B] to-[#0F172A] rounded-3xl p-8 sm:p-14 text-white relative overflow-hidden shadow-2xl border border-gray-800">
-        <div class="absolute -right-10 -bottom-10 w-80 h-80 bg-[#00BDE0]/15 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -left-10 -top-10 w-80 h-80 bg-amber-400/10 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="relative z-10 max-w-3xl space-y-4">
-          <div class="inline-flex items-center gap-2 bg-[#00BDE0]/20 border border-[#00BDE0]/40 px-3.5 py-1 rounded-full text-xs font-bold text-[#CCF2F9]">
-            <Sparkles class="w-3.5 h-3.5 text-amber-400 inline" />
-            <span>Programs For Ages Newborn – 15 Years</span>
+  <div class="bg-[#FAF8F4]">
+
+    <!-- Editorial Warm Hero -->
+    <section class="editorial-hero-bg border-b border-[#E8E2D6] pt-10 pb-14 sm:pt-14 sm:pb-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-5">
+            <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8]">
+              <Sparkles class="w-3.5 h-3.5 text-[#D97706]" />
+              <span>Ages Newborn – 15 Years · Lorton, VA</span>
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-bold font-heading text-[#122B4A] tracking-tight leading-[1.12]">
+              Childcare Programs Designed for Every Stage of Growth
+            </h1>
+            <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-2xl">
+              Individualized attention, <router-link to="/about" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">CDA-certified early learning</router-link>, complimentary <router-link to="/blog/cacfp-usda-food-program-benefits" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">USDA CACFP nutritious meals</router-link>, homework support, and daily outdoor play in a calm, screen-free home.
+            </p>
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <a
+                href="tel:+17036061557"
+                @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'services_hero' })"
+                class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold text-white bg-[#122B4A] hover:bg-[#0E7490] shadow-md transition-all"
+              >
+                <Phone class="w-4 h-4 text-amber-300" />
+                <span>Check Openings: (703) 606-1557</span>
+              </a>
+              <router-link
+                to="/appointment"
+                class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold text-[#122B4A] bg-white hover:bg-[#F4EFE6] border border-[#D8D0C1] transition-colors"
+              >
+                <Calendar class="w-4 h-4 text-[#0E7490]" />
+                <span>Book a Free Tour</span>
+              </router-link>
+            </div>
           </div>
-          <h1 class="text-3xl sm:text-5xl font-extrabold font-heading tracking-tight leading-tight text-white">
-            Our Daycare Programs & Services
-          </h1>
-          <p class="text-base sm:text-lg text-gray-200 leading-relaxed font-normal">
-            Individualized attention, <router-link to="/about" class="text-[#00BDE0] font-semibold hover:underline">CDA certified early curriculum</router-link>, <router-link to="/blog/cacfp-usda-food-program-benefits" class="text-[#00BDE0] font-semibold hover:underline">active CACFP / WIC nutritious meals</router-link>, homework support, and active outdoor play in Lorton, VA. Ready to visit? <router-link to="/appointment" class="text-amber-300 font-semibold hover:underline">Book an in-person tour</router-link>.
-          </p>
+
+          <div class="lg:col-span-5">
+            <div class="bg-white rounded-3xl p-3 shadow-card border border-[#E8E2D6]">
+              <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-[#F4EFE6]">
+                <img src="/images/gallery/preschool-math-table.jpg" alt="Early learning activities at Sunny Skies Daycare" class="w-full h-full object-cover" />
+              </div>
+              <div class="pt-3 pb-1 px-2 flex items-center justify-between text-xs">
+                <span class="font-semibold text-[#122B4A]">Mon – Fri · 6:00 AM – 6:00 PM</span>
+                <span class="text-[#15803D] font-semibold">Subsidies &amp; MCCYN Accepted</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-20">
-      
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 py-16 sm:py-20 space-y-20">
+
       <!-- Detailed Programs List -->
-      <div class="space-y-16">
-        
+      <div class="space-y-10">
+
         <!-- 1. Infant & Newborn Care -->
-        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-[#E8E2D6] shadow-soft">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-5 order-2 lg:order-1">
-              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100 border border-gray-200 shadow-sm">
+              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-[#F4EFE6] border border-[#E8E2D6]">
                 <img src="/images/gallery/sensory-crafts-highchairs.jpg" alt="Infant and Toddler Highchair Care" title="Infant and Toddler Highchair Care in Lorton VA" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
             <div class="lg:col-span-7 order-1 lg:order-2 space-y-4">
-              <div class="inline-flex items-center gap-1.5 bg-[#CCF2F9] text-[#0A3366] border border-[#00BDE0]/30 px-3 py-1 rounded-full text-xs font-bold">
-                <Baby class="w-3.5 h-3.5 text-[#00BDE0]" />
+              <div class="inline-flex items-center gap-1.5 bg-[#E6F4F7] text-[#0E7490] px-3 py-1 rounded-full text-xs font-semibold">
+                <Baby class="w-3.5 h-3.5" />
                 <span>Newborn to 12 Months</span>
               </div>
-              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-brand-navy">
-                Tender Infant & Newborn Care
+              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-[#122B4A]">
+                Tender Infant &amp; Newborn Care
               </h2>
-              <p class="text-sm text-brand-slate leading-relaxed">
-                For our youngest little rays of sunshine, we provide a calm, peaceful, sanitized nursery space with constant cuddles, personalized feeding, bottle warming, and nap schedules following <router-link to="/citations#aap-safe-sleep" class="text-[#00BDE0] font-semibold hover:underline">AAP safe sleep standards</router-link>. Learn more about infant developmental stages in our <router-link to="/blog/infant-milestones-first-year-guide" class="text-[#00BDE0] font-semibold hover:underline">first-year infant milestones guide</router-link>.
+              <p class="text-sm sm:text-base text-[#4B5B73] leading-relaxed">
+                For our youngest little ones, we provide a calm, sanitized nursery space with constant cuddles, personalized feeding, bottle warming, and nap routines following <router-link to="/citations#aap-safe-sleep" class="text-[#0E7490] font-semibold hover:underline">AAP safe sleep standards</router-link>. Learn more in our <router-link to="/blog/infant-milestones-first-year-guide" class="text-[#0E7490] font-semibold hover:underline">first-year infant milestones guide</router-link>.
               </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-xs text-brand-navy font-semibold">
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Individualized sleep & feeding log</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Tummy time & neck strength development</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Sensory visual & tactile tracking</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Strict diapering & hygiene protocols</span></div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm text-[#122B4A] font-medium">
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Individualized sleep &amp; feeding log</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Tummy time &amp; motor strength</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Sensory visual &amp; tactile tracking</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Strict diapering &amp; hygiene protocols</span></div>
               </div>
-
-              <!-- Deep-Dive Parent Guides (Internal Linking) -->
-              <div class="pt-3 border-t border-gray-100 flex flex-wrap items-center gap-2 text-xs">
-                <span class="text-[11px] font-bold text-brand-slate uppercase">Helpful Guides:</span>
-                <router-link to="/blog/safe-sleep-guidelines-infants-daycare" class="text-[#00BDE0] font-semibold hover:underline bg-[#ECF5FB] px-2.5 py-1 rounded-full">Safe Sleep Standards</router-link>
-                <router-link to="/blog/infant-milestones-first-year-guide" class="text-[#00BDE0] font-semibold hover:underline bg-[#ECF5FB] px-2.5 py-1 rounded-full">Infant Milestones (0-12 Mo)</router-link>
-                <router-link to="/blog/infant-sleep-regression-solutions-consistent-daycare-naps" class="text-[#00BDE0] font-semibold hover:underline bg-[#ECF5FB] px-2.5 py-1 rounded-full">Sleep Regression Solutions</router-link>
+              <div class="pt-4 border-t border-[#F4EFE6] flex flex-wrap items-center gap-2 text-xs">
+                <span class="font-semibold text-[#64748B] uppercase tracking-wider text-[10px]">Helpful Guides:</span>
+                <router-link to="/blog/safe-sleep-guidelines-infants-daycare" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Safe Sleep Standards</router-link>
+                <router-link to="/blog/infant-milestones-first-year-guide" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Infant Milestones</router-link>
+                <router-link to="/blog/infant-sleep-regression-solutions-consistent-daycare-naps" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Sleep Regressions</router-link>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 2. Toddler Discovery & Sensory Arts -->
-        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+        <!-- 2. Toddler Discovery -->
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-[#E8E2D6] shadow-soft">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-7 space-y-4">
-              <div class="inline-flex items-center gap-1.5 bg-amber-50 text-amber-900 border border-amber-300 px-3 py-1 rounded-full text-xs font-bold">
-                <Sparkles class="w-3.5 h-3.5 text-amber-600" />
+              <div class="inline-flex items-center gap-1.5 bg-[#FEF7E6] text-[#B45309] px-3 py-1 rounded-full text-xs font-semibold">
+                <Sparkles class="w-3.5 h-3.5" />
                 <span>Ages 1 – 3 Years</span>
               </div>
-              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-brand-navy">
-                Toddler Discovery, Puzzles & Sensory Play
+              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-[#122B4A]">
+                Toddler Discovery, Puzzles &amp; Sensory Play
               </h2>
-              <p class="text-sm text-brand-slate leading-relaxed">
-                Toddlers learn by doing! Through shape sorting tangrams, building blocks, playdough, finger painting, and sensory exploration in a <router-link to="/blog/benefits-of-screen-free-daycare-environment" class="text-amber-700 font-semibold hover:underline">screen-free environment</router-link>, children develop fine motor skills and learn to communicate their feelings with guidance, supported by our <router-link to="/blog/gentle-potty-training-strategies-daycare" class="text-amber-700 font-semibold hover:underline">gentle potty-training routine</router-link>.
+              <p class="text-sm sm:text-base text-[#4B5B73] leading-relaxed">
+                Toddlers learn by doing. Through shape-sorting tangrams, building blocks, finger painting, and sensory crafts in a <router-link to="/blog/benefits-of-screen-free-daycare-environment" class="text-[#0E7490] font-semibold hover:underline">screen-free environment</router-link>, children build fine motor skills and early language confidence alongside our <router-link to="/blog/gentle-potty-training-strategies-daycare" class="text-[#0E7490] font-semibold hover:underline">gentle potty-training routine</router-link>.
               </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-xs text-brand-navy font-semibold">
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-amber-500 shrink-0" /> <span>Tangram shape puzzles & block construction</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-amber-500 shrink-0" /> <span>Sensory paper tearing & petal crafts</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-amber-500 shrink-0" /> <span>Language expansion & speech confidence</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-amber-500 shrink-0" /> <span>Gentle potty-training assistance</span></div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm text-[#122B4A] font-medium">
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#D97706] shrink-0" /> <span>Tangram shape puzzles &amp; blocks</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#D97706] shrink-0" /> <span>Sensory arts &amp; petal crafts</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#D97706] shrink-0" /> <span>Language expansion &amp; speech</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#D97706] shrink-0" /> <span>Gentle potty-training support</span></div>
               </div>
-
-              <!-- Deep-Dive Parent Guides (Internal Linking) -->
-              <div class="pt-3 border-t border-gray-100 flex flex-wrap items-center gap-2 text-xs">
-                <span class="text-[11px] font-bold text-brand-slate uppercase">Helpful Guides:</span>
-                <router-link to="/blog/gentle-potty-training-strategies-daycare" class="text-amber-800 font-semibold hover:underline bg-amber-50 px-2.5 py-1 rounded-full">Gentle Potty Training</router-link>
-                <router-link to="/blog/sensory-play-fine-motor-development" class="text-amber-800 font-semibold hover:underline bg-amber-50 px-2.5 py-1 rounded-full">Sensory Motor Play</router-link>
-                <router-link to="/blog/speech-milestones-toddler-language-boost" class="text-amber-800 font-semibold hover:underline bg-amber-50 px-2.5 py-1 rounded-full">Toddler Speech Milestones</router-link>
+              <div class="pt-4 border-t border-[#F4EFE6] flex flex-wrap items-center gap-2 text-xs">
+                <span class="font-semibold text-[#64748B] uppercase tracking-wider text-[10px]">Helpful Guides:</span>
+                <router-link to="/blog/gentle-potty-training-strategies-daycare" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Gentle Potty Training</router-link>
+                <router-link to="/blog/sensory-play-fine-motor-development" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Sensory Motor Play</router-link>
+                <router-link to="/blog/speech-milestones-toddler-language-boost" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Toddler Speech</router-link>
               </div>
             </div>
             <div class="lg:col-span-5">
-              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100 border border-amber-200 shadow-sm">
-                <img src="/images/gallery/shape-puzzle.jpg" alt="Toddler shape puzzles and fine motor play" title="Toddler Tangram Shape Puzzles and Fine Motor Play" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-[#F4EFE6] border border-[#E8E2D6]">
+                <img src="/images/gallery/shape-puzzle.jpg" alt="Toddler shape puzzles and fine motor play" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
           </div>
         </div>
 
         <!-- 3. Preschool & Early Literacy -->
-        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-[#E8E2D6] shadow-soft">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-5 order-2 lg:order-1">
-              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100 border border-gray-200 shadow-sm">
-                <img src="/images/gallery/wall-chart-learning.jpg" alt="Interactive alphabet and calendar chart learning" title="Interactive Alphabet and Calendar Learning Wall" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-[#F4EFE6] border border-[#E8E2D6]">
+                <img src="/images/gallery/wall-chart-learning.jpg" alt="Interactive alphabet and calendar chart learning" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
             <div class="lg:col-span-7 order-1 lg:order-2 space-y-4">
-              <div class="inline-flex items-center gap-1.5 bg-[#CCF2F9] text-[#0A3366] border border-[#00BDE0]/30 px-3 py-1 rounded-full text-xs font-bold">
-                <BookOpen class="w-3.5 h-3.5 text-[#00BDE0]" />
+              <div class="inline-flex items-center gap-1.5 bg-[#E6F4F7] text-[#0E7490] px-3 py-1 rounded-full text-xs font-semibold">
+                <BookOpen class="w-3.5 h-3.5" />
                 <span>Ages 3 – 5 Years</span>
               </div>
-              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-brand-navy">
-                Preschool & Kindergarten Readiness
+              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-[#122B4A]">
+                Preschool &amp; Kindergarten Readiness
               </h2>
-              <p class="text-sm text-brand-slate leading-relaxed">
-                Our CDA certified curriculum introduces phonics, handwriting, early math concepts, weather observation, and calendar time. Children build the focus, self-regulation, and love of reading needed to enter kindergarten with flying colors. Discover our <router-link to="/blog/kindergarten-readiness-skills-fairfax-county" class="text-[#00BDE0] font-semibold hover:underline">kindergarten readiness guide</router-link> or <router-link to="/appointment" class="text-[#00BDE0] font-semibold hover:underline">schedule a tour to see our learning wall</router-link>.
+              <p class="text-sm sm:text-base text-[#4B5B73] leading-relaxed">
+                Our CDA-certified curriculum introduces phonics, handwriting, early math, weather observation, and calendar time so children enter Fairfax County kindergarten confident and prepared. Read our <router-link to="/blog/kindergarten-readiness-skills-fairfax-county" class="text-[#0E7490] font-semibold hover:underline">kindergarten readiness guide</router-link>.
               </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-xs text-brand-navy font-semibold">
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Animal Alphabet Adventures phonics</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Number counting (1 to 100) & pencil tracing</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Daily weather chart, shapes & calendar reading</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Scissor cutting, coloring & creative painting</span></div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm text-[#122B4A] font-medium">
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Animal Alphabet phonics</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Counting (1 to 100) &amp; tracing</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Daily weather &amp; calendar circle</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Scissor skills &amp; creative arts</span></div>
               </div>
-
-              <!-- Deep-Dive Parent Guides (Internal Linking) -->
-              <div class="pt-3 border-t border-gray-100 flex flex-wrap items-center gap-2 text-xs">
-                <span class="text-[11px] font-bold text-brand-slate uppercase">Helpful Guides:</span>
-                <router-link to="/blog/kindergarten-readiness-skills-fairfax-county" class="text-[#00BDE0] font-semibold hover:underline bg-[#CCF2F9]/50 px-2.5 py-1 rounded-full">Fairfax Pre-K Readiness</router-link>
-                <router-link to="/blog/animal-alphabet-phonics-early-reading" class="text-[#00BDE0] font-semibold hover:underline bg-[#CCF2F9]/50 px-2.5 py-1 rounded-full">Phonics & Early Reading</router-link>
-                <router-link to="/blog/stem-and-sensory-math-for-preschoolers-tangrams-counting" class="text-[#00BDE0] font-semibold hover:underline bg-[#CCF2F9]/50 px-2.5 py-1 rounded-full">STEAM & Tangram Math</router-link>
-                <router-link to="/blog/handwriting-readiness-pencil-grip-exercises" class="text-[#00BDE0] font-semibold hover:underline bg-[#CCF2F9]/50 px-2.5 py-1 rounded-full">Pencil Grip Exercises</router-link>
+              <div class="pt-4 border-t border-[#F4EFE6] flex flex-wrap items-center gap-2 text-xs">
+                <span class="font-semibold text-[#64748B] uppercase tracking-wider text-[10px]">Helpful Guides:</span>
+                <router-link to="/blog/kindergarten-readiness-skills-fairfax-county" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Fairfax Pre-K Readiness</router-link>
+                <router-link to="/blog/animal-alphabet-phonics-early-reading" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Phonics &amp; Reading</router-link>
+                <router-link to="/blog/handwriting-readiness-pencil-grip-exercises" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Pencil Grip Exercises</router-link>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 4. School-Age & Homework Support (Up to 15 Years) -->
-        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+        <!-- 4. Before & After-School Care -->
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-[#E8E2D6] shadow-soft">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-7 space-y-4">
-              <div class="inline-flex items-center gap-1.5 bg-purple-50 text-purple-900 border border-purple-200 px-3 py-1 rounded-full text-xs font-bold">
-                <School class="w-3.5 h-3.5 text-purple-700" />
+              <div class="inline-flex items-center gap-1.5 bg-[#F4EFE6] text-[#122B4A] px-3 py-1 rounded-full text-xs font-semibold">
+                <School class="w-3.5 h-3.5 text-[#0E7490]" />
                 <span>Ages 5 – 15 Years</span>
               </div>
-              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-brand-navy">
-                Before & After-School Care & Homework Club
+              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-[#122B4A]">
+                Before &amp; After-School Care &amp; Homework Club
               </h2>
-              <p class="text-sm text-brand-slate leading-relaxed">
-                A safe, supervised haven for older children and youth up to 15 years. We provide quiet study tables, dedicated homework guidance, wholesome afternoon snacks, educational board games like UNO, and outdoor sports. Need after-school care? <router-link to="/contact" class="text-purple-700 font-semibold hover:underline">Contact us for school pickup and slot availability</router-link>.
+              <p class="text-sm sm:text-base text-[#4B5B73] leading-relaxed">
+                A safe, structured haven for school-age children up to 15 years with quiet study tables, dedicated homework assistance, wholesome afternoon snacks, classic board games, and outdoor sports. <router-link to="/contact" class="text-[#0E7490] font-semibold hover:underline">Contact us for slot availability</router-link>.
               </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-xs text-brand-navy font-semibold">
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-purple-600 shrink-0" /> <span>Dedicated homework help & reading time</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-purple-600 shrink-0" /> <span>Brain games, chess, UNO & constructive toys</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-amber-500 shrink-0" /> <span class="font-bold text-amber-700">CACFP / WIC nutritious after-school snacks</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-purple-600 shrink-0" /> <span>Extended drop-off & pick-up (6:00 AM – 6:00 PM)</span></div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm text-[#122B4A] font-medium">
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#0E7490] shrink-0" /> <span>Dedicated homework help &amp; reading</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#0E7490] shrink-0" /> <span>Chess, UNO &amp; constructive games</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Nutritious CACFP after-school snacks</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#0E7490] shrink-0" /> <span>Extended hours (6:00 AM – 6:00 PM)</span></div>
               </div>
-
-              <!-- Deep-Dive Parent Guides (Internal Linking) -->
-              <div class="pt-3 border-t border-gray-100 flex flex-wrap items-center gap-2 text-xs">
-                <span class="text-[11px] font-bold text-brand-slate uppercase">Helpful Guides:</span>
-                <router-link to="/blog/homework-club-benefits-for-working-parents-school-age-care" class="text-purple-800 font-semibold hover:underline bg-purple-50 px-2.5 py-1 rounded-full">After-School Homework Club</router-link>
-                <router-link to="/blog/before-and-after-school-care-benefits-older-kids" class="text-purple-800 font-semibold hover:underline bg-purple-50 px-2.5 py-1 rounded-full">School-Age Enrichment</router-link>
-                <router-link to="/blog/extended-hours-care-supporting-commuters" class="text-purple-800 font-semibold hover:underline bg-purple-50 px-2.5 py-1 rounded-full">6 AM – 6 PM Commuter Hours</router-link>
+              <div class="pt-4 border-t border-[#F4EFE6] flex flex-wrap items-center gap-2 text-xs">
+                <span class="font-semibold text-[#64748B] uppercase tracking-wider text-[10px]">Helpful Guides:</span>
+                <router-link to="/blog/homework-club-benefits-for-working-parents-school-age-care" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">Homework Club Benefits</router-link>
+                <router-link to="/blog/extended-hours-care-supporting-commuters" class="text-[#0E7490] font-medium hover:underline bg-[#FAF8F4] border border-[#E8E2D6] px-3 py-1 rounded-full">6 AM – 6 PM Hours</router-link>
               </div>
             </div>
             <div class="lg:col-span-5">
-              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100 border border-purple-200 shadow-sm">
-                <img src="/images/gallery/afterschool-group-learning.jpg" alt="After-school study table and homework help" title="After-School Study Table and Homework Tutoring Club" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-[#F4EFE6] border border-[#E8E2D6]">
+                <img src="/images/gallery/afterschool-group-learning.jpg" alt="After-school study table and homework help" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 5. Nutritious Meals & Fresh Fruits -->
-        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+        <!-- 5. Nutritious Meals -->
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-[#E8E2D6] shadow-soft">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-5 order-2 lg:order-1">
-              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100 border border-amber-200 shadow-sm">
-                <img src="/images/gallery/healthy-snack-fruit-art.jpg" alt="Fresh fruits, apples, bananas and healthy nutrition" title="Fresh Fruits and USDA CACFP Nutritious Daycare Meals" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-[#F4EFE6] border border-[#E8E2D6]">
+                <img src="/images/gallery/healthy-snack-fruit-art.jpg" alt="Fresh fruits and USDA CACFP nutritious daycare meals" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
             <div class="lg:col-span-7 order-1 lg:order-2 space-y-4">
-              <div class="inline-flex items-center gap-1.5 bg-amber-50 text-amber-900 border border-amber-300 px-3 py-1 rounded-full text-xs font-bold">
-                <Utensils class="w-3.5 h-3.5 text-amber-700" />
-                <span>Active CACFP / WIC Food Program</span>
+              <div class="inline-flex items-center gap-1.5 bg-[#EEF7F1] text-[#15803D] px-3 py-1 rounded-full text-xs font-semibold">
+                <Utensils class="w-3.5 h-3.5" />
+                <span>Complimentary USDA CACFP / WIC Meals</span>
               </div>
-              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-brand-navy">
-                Active CACFP / WIC Food Program & Healthy Homemade Meals
+              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-[#122B4A]">
+                Healthy Homemade Meals &amp; Fresh Daily Fruits
               </h2>
-              <p class="text-sm text-brand-slate leading-relaxed">
-                Good nutrition fuels growing minds and bodies! As an active participant in the <router-link to="/blog/cacfp-usda-food-program-benefits" class="text-amber-700 font-semibold hover:underline">USDA CACFP / WIC food program</router-link>, we provide wholesome balanced breakfasts, hot lunches, fresh fruit (bananas, apples, grapes, berries), whole milk, and nutritious afternoon snacks to all enrolled children at zero extra charge to parents. Read our <router-link to="/citations#federal-nutrition" class="text-amber-700 font-semibold hover:underline">CACFP statutory compliance details</router-link>.
+              <p class="text-sm sm:text-base text-[#4B5B73] leading-relaxed">
+                As an active participant in the <router-link to="/blog/cacfp-usda-food-program-benefits" class="text-[#0E7490] font-semibold hover:underline">USDA CACFP / WIC food program</router-link>, we serve balanced breakfasts, warm lunches, fresh seasonal fruits, whole milk, and afternoon snacks every day at <strong>zero extra cost</strong> to parents.
               </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-xs text-brand-navy font-semibold">
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>USDA CACFP / WIC compliant meals</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Breakfast, hot lunch & afternoon snack</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-amber-500 shrink-0" /> <span>Fresh daily fruits & raw veggies</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>100% peanut-safe / allergy conscious</span></div>
-              </div>
-
-              <!-- Deep-Dive Parent Guides (Internal Linking) -->
-              <div class="pt-3 border-t border-gray-100 flex flex-wrap items-center gap-2 text-xs">
-                <span class="text-[11px] font-bold text-brand-slate uppercase">Helpful Guides:</span>
-                <router-link to="/blog/cacfp-usda-food-program-benefits" class="text-amber-900 font-semibold hover:underline bg-amber-50 px-2.5 py-1 rounded-full">CACFP Federal Nutrition</router-link>
-                <router-link to="/blog/healthy-peanut-free-daycare-snacks-cacfp-approved" class="text-amber-900 font-semibold hover:underline bg-amber-50 px-2.5 py-1 rounded-full">15 Nut-Free Daycare Snacks</router-link>
-                <router-link to="/blog/balanced-warm-lunches-afternoon-energy" class="text-amber-900 font-semibold hover:underline bg-amber-50 px-2.5 py-1 rounded-full">Warm Lunches & Energy</router-link>
-                <router-link to="/blog/peanut-safe-and-allergy-conscious-childcare" class="text-amber-900 font-semibold hover:underline bg-amber-50 px-2.5 py-1 rounded-full">Allergy Protocols</router-link>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm text-[#122B4A] font-medium">
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>USDA CACFP / WIC compliant</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Breakfast, hot lunch &amp; snack included</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Fresh daily fruits &amp; veggies</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>100% peanut-safe / allergy conscious</span></div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 6. Outdoor Play Yard & Nature Walks -->
-        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+        <!-- 6. Outdoor Play Yard -->
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-[#E8E2D6] shadow-soft">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div class="lg:col-span-7 space-y-4">
-              <div class="inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-900 border border-emerald-200 px-3 py-1 rounded-full text-xs font-bold">
-                <Trees class="w-3.5 h-3.5 text-emerald-700" />
-                <span>Fresh Air & Gross Motor Fun</span>
+              <div class="inline-flex items-center gap-1.5 bg-[#EEF7F1] text-[#15803D] px-3 py-1 rounded-full text-xs font-semibold">
+                <Trees class="w-3.5 h-3.5" />
+                <span>Fresh Air &amp; Gross Motor Fun</span>
               </div>
-              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-brand-navy">
-                Outdoor Play Yard & Neighborhood Nature Walks
+              <h2 class="text-2xl sm:text-3xl font-bold font-heading text-[#122B4A]">
+                Fenced Outdoor Play Yard &amp; Nature Walks
               </h2>
-              <p class="text-sm text-brand-slate leading-relaxed">
-                Weather permitting, children enjoy outdoor playtime every single day in our safe, fenced yard and guided community walks. From basketball hoops and balloon games to autumn leaf collection, kids develop healthy active habits under the watchful care of our <router-link to="/about" class="text-emerald-700 font-semibold hover:underline">CPR-certified provider</router-link>. Feel free to <router-link to="/appointment" class="text-emerald-700 font-semibold hover:underline">tour our outdoor play yard</router-link>.
+              <p class="text-sm sm:text-base text-[#4B5B73] leading-relaxed">
+                Weather permitting, children enjoy daily outdoor playtime in our private fenced yard and quiet Lorton residential walks—developing healthy active habits under constant CPR-certified supervision.
               </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-xs text-brand-navy font-semibold">
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Fenced, private outdoor play yard</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Basketball hoops & balloon sensory games</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Quiet residential Lorton, VA neighborhood</span></div>
-                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-emerald-600 shrink-0" /> <span>Constant licensed teacher supervision</span></div>
-              </div>
-
-              <!-- Deep-Dive Parent Guides (Internal Linking) -->
-              <div class="pt-3 border-t border-gray-100 flex flex-wrap items-center gap-2 text-xs">
-                <span class="text-[11px] font-bold text-brand-slate uppercase">Helpful Guides:</span>
-                <router-link to="/blog/outdoor-nature-play-vs-screen-time-early-childhood" class="text-emerald-900 font-semibold hover:underline bg-emerald-50 px-2.5 py-1 rounded-full">Nature Play vs Screen Time</router-link>
-                <router-link to="/blog/outdoor-nature-play-gross-motor-skills" class="text-emerald-900 font-semibold hover:underline bg-emerald-50 px-2.5 py-1 rounded-full">Gross Motor Health</router-link>
-                <router-link to="/blog/benefits-of-screen-free-daycare-environment" class="text-emerald-900 font-semibold hover:underline bg-emerald-50 px-2.5 py-1 rounded-full">Screen-Free Benefits</router-link>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm text-[#122B4A] font-medium">
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Private fenced backyard play space</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Basketball hoops &amp; active games</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>Quiet Lorton residential neighborhood</span></div>
+                <div class="flex items-center gap-2"><Check class="w-4 h-4 text-[#15803D] shrink-0" /> <span>100% screen-free active exploration</span></div>
               </div>
             </div>
             <div class="lg:col-span-5">
-              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-gray-100 border border-emerald-200 shadow-sm">
-                <img src="/images/gallery/outdoor-play-yard.jpg" alt="Sunny outdoor fenced play yard in Lorton" title="Sunny Outdoor Fenced Play Yard in Lorton VA" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-[#F4EFE6] border border-[#E8E2D6]">
+                <img src="/images/gallery/outdoor-play-yard.jpg" alt="Sunny outdoor fenced play yard in Lorton" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
           </div>
         </div>
-
       </div>
 
-      <!-- Interactive Program & Ratio Estimator (Backlink Magnet) -->
+      <!-- Interactive Program & Ratio Estimator -->
       <ProgramEstimator />
 
       <!-- Daily Routine Schedule Table -->
-      <div class="bg-white rounded-3xl p-6 sm:p-10 border border-gray-100 shadow-sm space-y-6">
+      <div class="bg-white rounded-3xl p-6 sm:p-10 border border-[#E8E2D6] shadow-soft space-y-6">
         <div>
-          <span class="text-xs font-bold text-[#00BDE0] uppercase tracking-wider">Predictable, Loving Rhythm</span>
-          <h3 class="text-2xl sm:text-3xl font-bold font-heading text-brand-navy mt-1">
+          <span class="text-xs font-semibold text-[#0E7490] uppercase tracking-wider">Predictable, Loving Rhythm</span>
+          <h3 class="text-2xl sm:text-3xl font-bold font-heading text-[#122B4A] mt-1">
             Our Typical Daily Schedule (6:00 AM – 6:00 PM)
           </h3>
-          <p class="text-xs sm:text-sm text-brand-slate mt-1">
-            Children flourish when they know what to expect. Below is our balanced routine of learning, meals, outdoor play, and peaceful rest. Pair this with our <router-link to="/blog/gentle-potty-training-strategies-daycare" class="text-[#00BDE0] font-semibold hover:underline">home-and-daycare consistency tips</router-link> or <router-link to="/appointment" class="text-[#00BDE0] font-semibold hover:underline">book a morning tour</router-link> to observe circle time.
+          <p class="text-sm text-[#4B5B73] mt-1">
+            Children thrive when they know what to expect. Below is our balanced rhythm of learning, meals, outdoor play, and restful naps.
           </p>
         </div>
 
-        <div class="overflow-x-auto">
+        <div class="overflow-x-auto rounded-2xl border border-[#E8E2D6]">
           <table class="w-full text-left text-xs sm:text-sm border-collapse">
             <thead>
-              <tr class="bg-gray-50 border-b border-gray-200 text-brand-navy">
-                <th class="p-4 font-bold">Time Slot</th>
-                <th class="p-4 font-bold">Activity / Routine</th>
-                <th class="p-4 font-bold hidden sm:table-cell">Development Focus</th>
+              <tr class="bg-[#F4EFE6] border-b border-[#E8E2D6] text-[#122B4A]">
+                <th class="p-4 font-semibold">Time Slot</th>
+                <th class="p-4 font-semibold">Activity / Routine</th>
+                <th class="p-4 font-semibold hidden sm:table-cell">Development Focus</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-gray-100">
-              <tr>
-                <td class="p-4 font-bold text-[#00BDE0]">6:00 AM – 8:00 AM</td>
-                <td class="p-4 text-brand-navy">Early Drop-off, Calm Welcome & Free Exploration</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Gentle transition from home, quiet morning play</td>
-              </tr>
-              <tr class="bg-gray-50/50">
-                <td class="p-4 font-bold text-brand-navy">8:00 AM – 8:45 AM</td>
-                <td class="p-4 text-brand-navy">Fresh CACFP Breakfast & Morning Fresh Fruits</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Nutrition, self-feeding manners, social conversation</td>
-              </tr>
-              <tr>
-                <td class="p-4 font-bold text-brand-navy">8:45 AM – 9:30 AM</td>
-                <td class="p-4 text-brand-navy">Morning Circle Time, Calendar, Weather & Song</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Social bonding, greeting friends, rhythm & routine</td>
-              </tr>
-              <tr class="bg-gray-50/50">
-                <td class="p-4 font-bold text-brand-navy">9:30 AM – 10:45 AM</td>
-                <td class="p-4 text-brand-navy">Animal Phonics, 1-2-3 Counting & Tangram Shape Puzzles</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Early literacy, kindergarten readiness, cognitive focus</td>
-              </tr>
-              <tr>
-                <td class="p-4 font-bold text-brand-navy">10:45 AM – 11:45 AM</td>
-                <td class="p-4 text-brand-navy">Outdoor Play Yard & Active Gross Motor Games</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Fresh air, ball games, physical endurance</td>
-              </tr>
-              <tr class="bg-gray-50/50">
-                <td class="p-4 font-bold text-brand-navy">11:45 AM – 12:30 PM</td>
-                <td class="p-4 text-brand-navy">Warm Nutritious CACFP Lunch & Hygiene Prep</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Family-style meal, handwashing, tooth care</td>
-              </tr>
-              <tr>
-                <td class="p-4 font-bold text-brand-navy">12:30 PM – 2:30 PM</td>
-                <td class="p-4 text-brand-navy">Naptime & Quiet Restful Reading</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Rejuvenating sleep for healthy brain growth</td>
-              </tr>
-              <tr class="bg-gray-50/50">
-                <td class="p-4 font-bold text-brand-navy">2:30 PM – 3:30 PM</td>
-                <td class="p-4 text-brand-navy">Afternoon Snack & School-Age Arrival / Homework Club (5–15 Yr)</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Quiet homework tutoring & tutoring assistance</td>
-              </tr>
-              <tr>
-                <td class="p-4 font-bold text-brand-navy">3:30 PM – 4:45 PM</td>
-                <td class="p-4 text-brand-navy">Creative Arts, Painting, Tangrams & Petal Crafts</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Creativity, imagination & sensory expression</td>
-              </tr>
-              <tr class="bg-gray-50/50">
-                <td class="p-4 font-bold text-[#00BDE0]">4:45 PM – 6:00 PM</td>
-                <td class="p-4 text-brand-navy font-semibold">Story Time Circle, Daily Debrief & Parent Pick-up</td>
-                <td class="p-4 text-gray-500 hidden sm:table-cell">Calm wind-down and happy reunion with parents</td>
-              </tr>
+            <tbody class="divide-y divide-[#F4EFE6]">
+              <tr><td class="p-4 font-semibold text-[#0E7490]">6:00 AM – 8:00 AM</td><td class="p-4 text-[#122B4A]">Early Drop-off, Calm Welcome &amp; Free Play</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Gentle transition from home</td></tr>
+              <tr class="bg-[#FAF8F4]/70"><td class="p-4 font-semibold text-[#122B4A]">8:00 AM – 8:45 AM</td><td class="p-4 text-[#122B4A]">Fresh CACFP Breakfast &amp; Fruits</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Nutrition &amp; table manners</td></tr>
+              <tr><td class="p-4 font-semibold text-[#122B4A]">8:45 AM – 9:30 AM</td><td class="p-4 text-[#122B4A]">Morning Circle, Calendar, Weather &amp; Songs</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Social bonding &amp; rhythm</td></tr>
+              <tr class="bg-[#FAF8F4]/70"><td class="p-4 font-semibold text-[#122B4A]">9:30 AM – 10:45 AM</td><td class="p-4 text-[#122B4A]">Phonics, 1-2-3 Counting &amp; Shape Puzzles</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Early literacy &amp; Pre-K focus</td></tr>
+              <tr><td class="p-4 font-semibold text-[#122B4A]">10:45 AM – 11:45 AM</td><td class="p-4 text-[#122B4A]">Outdoor Play Yard &amp; Gross Motor Games</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Fresh air &amp; physical health</td></tr>
+              <tr class="bg-[#FAF8F4]/70"><td class="p-4 font-semibold text-[#122B4A]">11:45 AM – 12:30 PM</td><td class="p-4 text-[#122B4A]">Warm Nutritious CACFP Lunch &amp; Handwashing</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Family-style meal &amp; hygiene</td></tr>
+              <tr><td class="p-4 font-semibold text-[#122B4A]">12:30 PM – 2:30 PM</td><td class="p-4 text-[#122B4A]">Naptime &amp; Quiet Restful Reading</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Rejuvenating rest for brain growth</td></tr>
+              <tr class="bg-[#FAF8F4]/70"><td class="p-4 font-semibold text-[#122B4A]">2:30 PM – 3:30 PM</td><td class="p-4 text-[#122B4A]">Afternoon Snack &amp; After-School Homework Club</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Quiet tutoring &amp; snack recharge</td></tr>
+              <tr><td class="p-4 font-semibold text-[#122B4A]">3:30 PM – 4:45 PM</td><td class="p-4 text-[#122B4A]">Creative Arts, Painting &amp; Sensory Crafts</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Imagination &amp; fine motor skills</td></tr>
+              <tr class="bg-[#FAF8F4]/70"><td class="p-4 font-semibold text-[#0E7490]">4:45 PM – 6:00 PM</td><td class="p-4 text-[#122B4A] font-medium">Story Time, Daily Updates &amp; Parent Pick-up</td><td class="p-4 text-[#64748B] hidden sm:table-cell">Calm wind-down &amp; parent debrief</td></tr>
             </tbody>
           </table>
         </div>
       </div>
 
-      <!-- Weekly CACFP Nutrition & Meal Planner (Backlink Magnet) -->
+      <!-- Weekly CACFP Nutrition Planner -->
       <WeeklyMenuExplorer />
 
-      <!-- Top Childcare Searches & Specialized Programs in Lorton VA -->
-      <TopSeoKeywords />
-
-      <!-- Quick CTA -->
-      <div class="text-center bg-white p-10 rounded-3xl border border-gray-100 shadow-sm max-w-3xl mx-auto space-y-4">
-        <h3 class="text-2xl font-bold font-heading text-brand-navy">
-          Want to know which program is best for your child?
+      <!-- Quick Conversion CTA -->
+      <div class="text-center bg-[#F4EFE6] p-8 sm:p-12 rounded-3xl border border-[#E2D9C8] max-w-4xl mx-auto space-y-4">
+        <span class="text-xs font-semibold uppercase tracking-wider text-[#0E7490]">Personal Guidance</span>
+        <h3 class="text-2xl sm:text-3xl font-bold font-heading text-[#122B4A]">
+          Not Sure Which Program Fits Your Family Best?
         </h3>
-        <p class="text-sm text-brand-slate">
-          Contact our CDA Certified provider directly or schedule an in-person tour to see our learning areas.
+        <p class="text-sm sm:text-base text-[#4B5B73] max-w-xl mx-auto">
+          Call our CDA-certified provider directly to ask about current openings, tuition, subsidies, or schedule a private tour.
         </p>
-        <div class="pt-2 flex flex-wrap items-center justify-center gap-4">
-          <router-link 
-            to="/appointment" 
-            class="px-7 py-3.5 rounded-full font-bold text-white bg-[#00BDE0] hover:bg-[#00A1BE] border border-[#00BDE0] transition-all shadow-md flex items-center gap-2"
+        <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+          <a
+            href="tel:+17036061557"
+            @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'services_bottom_cta' })"
+            class="px-7 py-3.5 rounded-full font-semibold text-white bg-[#122B4A] hover:bg-[#0E7490] shadow-md transition-all flex items-center gap-2 text-sm"
           >
-            <Calendar class="w-4 h-4 text-white" />
-            <span>Book an Appointment</span>
-          </router-link>
-          <a 
-            href="tel:+17036061557" 
-            class="px-6 py-3.5 rounded-full font-bold text-brand-navy border border-gray-300 hover:bg-[#ECF5FB] transition-colors flex items-center gap-2"
-          >
-            <Phone class="w-4 h-4 text-[#00BDE0]" />
-            <span>Call +1 (703) 606-1557</span>
+            <Phone class="w-4 h-4 text-amber-300" />
+            <span>Call (703) 606-1557</span>
           </a>
+          <router-link
+            to="/appointment"
+            class="px-7 py-3.5 rounded-full font-semibold text-[#122B4A] bg-white hover:bg-[#FAF8F4] border border-[#D8D0C1] transition-colors flex items-center gap-2 text-sm"
+          >
+            <Calendar class="w-4 h-4 text-[#0E7490]" />
+            <span>Book a Free Tour</span>
+          </router-link>
         </div>
       </div>
 
     </div>
+
+    <TopSeoKeywords />
   </div>
 </template>
 
@@ -372,4 +335,5 @@ import { Check, Sparkles, Calendar, Phone, Baby, BookOpen, School, Utensils, Tre
 import ProgramEstimator from '../components/ProgramEstimator.vue'
 import WeeklyMenuExplorer from '../components/WeeklyMenuExplorer.vue'
 import TopSeoKeywords from '../components/TopSeoKeywords.vue'
+import { trackLeadEvent } from '../utils/leadSubmit.js'
 </script>

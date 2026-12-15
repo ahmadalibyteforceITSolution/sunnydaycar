@@ -1,17 +1,17 @@
 <template>
-  <section class="py-16 sm:py-20 bg-gradient-to-b from-[#F7FAFD] via-white to-[#ECF5FB] border-t border-b border-[#00BDE0]/20 text-[#0A3366] relative overflow-hidden" aria-label="Parent Frequently Asked Questions and Program Guide">
+  <section class="py-16 sm:py-20 bg-[#F4EFE6]/60 border-t border-b border-[#E8E2D6] text-[#122B4A] relative overflow-hidden" aria-label="Parent Frequently Asked Questions and Program Guide">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <div class="inline-flex items-center gap-2 bg-[#00BDE0]/10 border border-[#00BDE0]/30 px-4 py-1.5 rounded-full text-xs font-bold text-[#0A3366] mb-3 shadow-sm">
-          <Sparkles class="w-3.5 h-3.5 text-[#00BDE0]" />
-          <span>Helpful Parent Guide • Lorton & Fairfax County, VA</span>
+        <div class="inline-flex items-center gap-2 bg-white border border-[#E2D9C8] px-4 py-1.5 rounded-full text-xs font-semibold text-[#0E7490] mb-3">
+          <Sparkles class="w-3.5 h-3.5 text-[#D97706]" />
+          <span>Helpful Parent Guide · Lorton &amp; Fairfax County, VA</span>
         </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-[#031B4E] tracking-tight leading-snug">
+        <h2 class="text-3xl sm:text-4xl font-bold font-heading text-[#122B4A] tracking-tight leading-snug">
           Common Questions from Northern Virginia Parents
         </h2>
-        <p class="text-sm sm:text-base text-[#566593] mt-3 max-w-2xl mx-auto leading-relaxed">
+        <p class="text-sm sm:text-base text-[#4B5B73] mt-3 max-w-2xl mx-auto leading-relaxed">
           Choosing a licensed family home daycare is one of the most important decisions for your family. Here are clear, transparent answers about our daily programs, nutrition standards, and tuition assistance.
         </p>
       </div>
