@@ -4,8 +4,8 @@
     <!-- Editorial Warm Hero -->
     <section class="editorial-hero-bg border-b border-[#E8E2D6] pt-10 pb-14 sm:pt-14 sm:pb-18">
       <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="max-w-3xl space-y-4">
-          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8]">
+        <div class="max-w-3xl space-y-4 text-center lg:text-left mx-auto lg:mx-0">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8] mx-auto lg:mx-0">
             <MapPin class="w-3.5 h-3.5 text-[#D97706]" />
             <span>Direct Parent Line · Lorton, VA 22079</span>
           </div>
@@ -15,7 +15,7 @@
           <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed">
             Have questions about openings, tuition, subsidies, Military MCCYN, or our <router-link to="/services" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">daily programs</router-link>? Speak directly with our CDA-certified provider — no call centers, no waitlists to get answers.
           </p>
-          <div class="pt-2 flex flex-wrap items-center gap-3">
+          <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3">
             <a
               href="tel:+17036061557"
               @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'contact_hero' })"

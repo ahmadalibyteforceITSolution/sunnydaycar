@@ -7,8 +7,8 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
           <!-- Left: Warm Editorial Headline & Direct Call CTA -->
-          <div class="lg:col-span-7 space-y-5">
-            <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8] shadow-2xs">
+          <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8] shadow-2xs mx-auto lg:mx-0">
               <MapPin class="w-3.5 h-3.5 text-[#D97706]" />
               <span>Virginia Licensed Home Daycare · Lorton, VA</span>
             </div>
@@ -17,12 +17,12 @@
               A Loving Home Away From Home for Your Child
             </h1>
 
-            <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-2xl">
+            <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-2xl mx-auto lg:mx-0">
               At Sunny Skies Daycare, your child's emotional comfort, safety, curiosity, and joyful early learning come first. We serve Fairfax County families with <router-link to="/citations" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">Virginia-licensed home childcare</router-link> and structured <router-link to="/services" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">developmental programs</router-link> for ages newborn through 15.
             </p>
 
             <!-- High-Trust Action Buttons -->
-            <div class="pt-2 flex flex-wrap items-center gap-3">
+            <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3">
               <a
                 href="tel:+17036061557"
                 @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'about_hero' })"
@@ -41,30 +41,30 @@
             </div>
 
             <!-- Clean Inline Trust Metrics (No Neon Badge Clutter) -->
-            <div class="pt-4 border-t border-[#E8E2D6] grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div class="pt-4 border-t border-[#E8E2D6] grid grid-cols-2 sm:grid-cols-4 gap-4 text-center lg:text-left">
               <div>
-                <div class="text-xs font-semibold text-[#122B4A] flex items-center gap-1.5">
+                <div class="text-xs font-semibold text-[#122B4A] flex items-center justify-center lg:justify-start gap-1.5">
                   <Award class="w-3.5 h-3.5 text-[#D97706] shrink-0" />
                   <span>CDA Certified</span>
                 </div>
                 <p class="text-[11px] text-[#64748B] mt-0.5">National Credential</p>
               </div>
               <div>
-                <div class="text-xs font-semibold text-[#122B4A] flex items-center gap-1.5">
+                <div class="text-xs font-semibold text-[#122B4A] flex items-center justify-center lg:justify-start gap-1.5">
                   <ShieldCheck class="w-3.5 h-3.5 text-[#15803D] shrink-0" />
                   <span>Pediatric CPR</span>
                 </div>
                 <p class="text-[11px] text-[#64748B] mt-0.5">&amp; First Aid Certified</p>
               </div>
               <div>
-                <div class="text-xs font-semibold text-[#122B4A] flex items-center gap-1.5">
+                <div class="text-xs font-semibold text-[#122B4A] flex items-center justify-center lg:justify-start gap-1.5">
                   <Apple class="w-3.5 h-3.5 text-[#0E7490] shrink-0" />
                   <span>Free CACFP Meals</span>
                 </div>
                 <p class="text-[11px] text-[#64748B] mt-0.5">USDA / WIC Active</p>
               </div>
               <div>
-                <div class="text-xs font-semibold text-[#122B4A] flex items-center gap-1.5">
+                <div class="text-xs font-semibold text-[#122B4A] flex items-center justify-center lg:justify-start gap-1.5">
                   <Clock class="w-3.5 h-3.5 text-[#D97706] shrink-0" />
                   <span>6 AM – 6 PM</span>
                 </div>
@@ -131,7 +131,7 @@
           </div>
         </div>
 
-        <div class="lg:col-span-7 space-y-5">
+        <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
           <span class="text-xs font-semibold uppercase tracking-wider text-[#0E7490]">Our Mission &amp; Care Philosophy</span>
           <h2 class="text-3xl sm:text-4xl font-bold font-heading text-[#122B4A] leading-tight">
             Where Every Child Is Welcomed with Open Arms &amp; Genuine Family Warmth
@@ -221,7 +221,7 @@
             </p>
           </div>
 
-          <div class="flex flex-wrap items-center gap-3">
+          <div class="flex flex-wrap items-center justify-center md:justify-start gap-3">
             <a
               href="tel:+17036061557"
               @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'about_visit_card' })"

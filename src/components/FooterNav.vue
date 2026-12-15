@@ -37,10 +37,10 @@
       </div>
 
       <!-- Footer Grid Columns -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10 text-center md:text-left">
 
         <!-- Column 1: Brand & Mission -->
-        <div class="space-y-4">
+        <div class="space-y-4 flex flex-col items-center md:items-start">
           <div class="flex items-center gap-3">
             <div class="w-11 h-11 rounded-full overflow-hidden ring-2 ring-white/20 bg-white shadow-sm shrink-0">
               <img src="/favicon-96x96.png" width="44" height="44" loading="lazy" decoding="async" alt="Sunny Skies Daycare" title="Sunny Skies Daycare Logo Lorton VA" class="w-full h-full object-cover" />
@@ -71,7 +71,7 @@
           <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">
             Explore
           </h4>
-          <ul class="space-y-2.5 text-sm">
+          <ul class="space-y-2.5 text-sm flex flex-col items-center md:items-start">
             <li><router-link to="/" class="hover:text-amber-300 transition-colors">Home</router-link></li>
             <li><router-link to="/about" class="hover:text-amber-300 transition-colors">About Our Provider</router-link></li>
             <li><router-link to="/services" class="hover:text-amber-300 transition-colors">Programs &amp; Curriculum</router-link></li>
@@ -87,7 +87,7 @@
           <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">
             Age Programs
           </h4>
-          <ul class="space-y-2.5 text-sm">
+          <ul class="space-y-2.5 text-sm flex flex-col items-center md:items-start">
             <li>
               <router-link to="/infant-care-lorton-va" class="flex items-center gap-2 hover:text-amber-300 transition-colors">
                 <Check class="w-3.5 h-3.5 text-amber-300 shrink-0" />
@@ -128,7 +128,7 @@
           <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">
             Contact &amp; Hours
           </h4>
-          <ul class="space-y-3.5 text-sm">
+          <ul class="space-y-3.5 text-sm flex flex-col items-center md:items-start">
             <li class="flex items-start gap-2.5">
               <Phone class="w-4 h-4 text-amber-300 shrink-0 mt-0.5" />
               <div>

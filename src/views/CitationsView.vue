@@ -4,18 +4,18 @@
     <!-- Editorial Warm Hero -->
     <section class="editorial-hero-bg border-b border-[#E8E2D6] pt-10 pb-14 sm:pt-14 sm:pb-18">
       <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="max-w-4xl space-y-5">
-          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8]">
+        <div class="max-w-4xl space-y-5 text-center lg:text-left mx-auto lg:mx-0">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8] mx-auto lg:mx-0">
             <Award class="w-3.5 h-3.5 text-[#D97706]" />
             <span>Verified Credentials &amp; Regulatory Standards</span>
           </div>
           <h1 class="text-3xl sm:text-5xl font-bold font-heading text-[#122B4A] tracking-tight leading-[1.12]">
             Accreditations, Licensing &amp; Care Standards
           </h1>
-          <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-3xl">
+          <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-3xl mx-auto lg:mx-0">
             Sunny Skies Daycare operates under strict compliance with Virginia child safety statutes, federal <router-link to="/blog/cacfp-usda-food-program-benefits" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30">USDA CACFP nutrition frameworks</router-link>, national <router-link to="/about" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30">CDA educator credentials</router-link>, and pediatric safe-sleep guidelines.
           </p>
-          <div class="pt-1 flex flex-wrap items-center gap-3">
+          <div class="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-3">
             <a
               href="tel:+17036061557"
               @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'citations_hero' })"

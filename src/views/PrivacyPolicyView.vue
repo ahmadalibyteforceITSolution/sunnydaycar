@@ -2,18 +2,18 @@
   <div class="bg-[#FAF8F4] pb-16">
     <!-- Editorial Warm Header -->
     <section class="editorial-hero-bg border-b border-[#E8E2D6] pt-10 pb-12 sm:pt-14 sm:pb-16 mb-12">
-      <div class="max-w-5xl mx-auto px-4 sm:px-8 space-y-4">
-        <div class="inline-flex items-center gap-2 bg-white border border-[#E2D9C8] px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#0E7490]">
+      <div class="max-w-5xl mx-auto px-4 sm:px-8 space-y-4 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 bg-white border border-[#E2D9C8] px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#0E7490] mx-auto lg:mx-0">
           <ShieldCheck class="w-3.5 h-3.5 text-[#D97706]" />
           <span>Transparency &amp; Security · Lorton, VA</span>
         </div>
         <h1 class="text-3xl sm:text-5xl font-bold font-heading text-[#122B4A] tracking-tight leading-tight">
           Privacy Policy
         </h1>
-        <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-2xl">
+        <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-2xl mx-auto lg:mx-0">
           Your trust and your family's privacy are essential to us at Sunny Skies Daycare. This policy explains how we collect, protect, and handle parent and family information.
         </p>
-        <div class="pt-1 text-xs text-[#64748B] flex items-center gap-2">
+        <div class="pt-1 text-xs text-[#64748B] flex items-center justify-center lg:justify-start gap-2">
           <Clock class="w-3.5 h-3.5 text-[#D97706]" />
           <span>Last Updated: March 2026 | Effective for Sunny Skies Daycare</span>
         </div>

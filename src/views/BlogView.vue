@@ -4,8 +4,8 @@
     <!-- Editorial Warm Hero -->
     <section class="editorial-hero-bg border-b border-[#E8E2D6] pt-10 pb-14 sm:pt-14 sm:pb-18">
       <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="max-w-3xl space-y-4">
-          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8]">
+        <div class="max-w-3xl space-y-4 text-center lg:text-left mx-auto lg:mx-0">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8] mx-auto lg:mx-0">
             <BookOpen class="w-3.5 h-3.5 text-[#D97706]" />
             <span>Parent Resource Library · {{ blogs.length }} Comprehensive Guides</span>
           </div>

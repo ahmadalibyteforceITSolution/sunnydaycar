@@ -5,18 +5,18 @@
     <section class="editorial-hero-bg border-b border-[#E8E2D6] pt-10 pb-14 sm:pt-14 sm:pb-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div class="lg:col-span-7 space-y-5">
-            <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8]">
+          <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0E7490] bg-white px-3.5 py-1.5 rounded-full border border-[#E2D9C8] mx-auto lg:mx-0">
               <Sparkles class="w-3.5 h-3.5 text-[#D97706]" />
               <span>Ages Newborn – 15 Years · Lorton, VA</span>
             </div>
             <h1 class="text-3xl sm:text-5xl font-bold font-heading text-[#122B4A] tracking-tight leading-[1.12]">
               Childcare Programs Designed for Every Stage of Growth
             </h1>
-            <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-2xl">
+            <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-2xl mx-auto lg:mx-0">
               Individualized attention, <router-link to="/about" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">CDA-certified early learning</router-link>, complimentary <router-link to="/blog/cacfp-usda-food-program-benefits" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">USDA CACFP nutritious meals</router-link>, homework support, and daily outdoor play in a calm, screen-free home.
             </p>
-            <div class="pt-2 flex flex-wrap items-center gap-3">
+            <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3">
               <a
                 href="tel:+17036061557"
                 @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'services_hero' })"

@@ -23,8 +23,8 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
           <!-- Left Column: High-Trust Value Proposition & Immediate Call CTA -->
-          <div class="lg:col-span-7 space-y-6">
-            <div class="inline-flex items-center gap-2 bg-white/95 px-4 py-1.5 rounded-full border border-[#E2D9C8] shadow-2xs text-xs font-semibold text-[#122B4A]">
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <div class="inline-flex items-center justify-center gap-2 bg-white/95 px-4 py-1.5 rounded-full border border-[#E2D9C8] shadow-2xs text-xs font-semibold text-[#122B4A] mx-auto lg:mx-0">
               <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
               <span>Now Enrolling in Lorton, VA · Newborn to 15 Years</span>
             </div>
@@ -33,12 +33,12 @@
               Warm, Licensed Home Daycare Your Family Can Trust
             </h1>
 
-            <p class="text-base sm:text-lg text-[#4B5B73] max-w-2xl leading-relaxed">
+            <p class="text-base sm:text-lg text-[#4B5B73] max-w-2xl mx-auto lg:mx-0 leading-relaxed">
               Welcome to <strong class="text-[#122B4A]">Sunny Skies Daycare</strong> in Lorton, VA. Led by a <router-link to="/about" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">CDA-certified early educator</router-link>, we offer small ratios, nurturing <router-link to="/services" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">infant through after-school care</router-link>, and complimentary <router-link to="/blog/cacfp-usda-food-program-benefits" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">USDA CACFP homemade meals</router-link> from 6:00 AM to 6:00 PM.
             </p>
 
             <!-- Primary Conversion CTAs (Call First!) -->
-            <div class="flex flex-wrap items-center gap-3 pt-1">
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
               <a
                 href="tel:+17036061557"
                 @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'home_hero' })"
@@ -58,14 +58,14 @@
             </div>
 
             <!-- Reassurance Sub-line -->
-            <p class="text-xs text-[#64748B] flex flex-wrap items-center gap-x-4 gap-y-1">
+            <p class="text-xs text-[#64748B] flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-1">
               <span class="inline-flex items-center gap-1"><Check class="w-3.5 h-3.5 text-[#15803D]" /> Speak directly with our provider</span>
               <span class="inline-flex items-center gap-1"><Check class="w-3.5 h-3.5 text-[#15803D]" /> Same-week private tours available</span>
               <span class="inline-flex items-center gap-1"><Check class="w-3.5 h-3.5 text-[#15803D]" /> VA Subsidies &amp; Military MCCYN accepted</span>
             </p>
 
             <!-- Compact Quick Callback / Message Form -->
-            <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-card border border-[#E8E2D6] mt-4">
+            <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-card border border-[#E8E2D6] mt-4 text-left">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
                 <div>
                   <h2 class="text-base sm:text-lg font-bold font-heading text-[#122B4A]">
@@ -320,7 +320,7 @@
     <!-- 3. AGE-SPECIFIC PROGRAMS SHOWCASE -->
     <section class="py-16 sm:py-24 bg-[#FAF8F4]">
       <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-12">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 text-center md:text-left items-center">
           <div class="max-w-2xl space-y-2">
             <span class="text-xs font-semibold uppercase tracking-wider text-[#0E7490]">Programs by Age</span>
             <h2 class="text-3xl sm:text-4xl font-bold font-heading text-[#122B4A]">
@@ -519,7 +519,7 @@
     <!-- 6. FEATURED PARENTING GUIDES -->
     <section class="py-16 sm:py-24 bg-white border-t border-[#E8E2D6]">
       <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-10">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 text-center md:text-left items-center">
           <div class="max-w-2xl space-y-2">
             <span class="text-xs font-semibold uppercase tracking-wider text-[#0E7490]">Parent Resource Library</span>
             <h2 class="text-3xl sm:text-4xl font-bold font-heading text-[#122B4A]">

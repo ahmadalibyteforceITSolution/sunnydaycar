@@ -4,7 +4,7 @@
     <!-- Editorial Warm Hero Section -->
     <section class="editorial-hero-bg border-b border-[#E8E2D6] pt-10 pb-14 sm:pt-14 sm:pb-20">
       <div class="max-w-6xl mx-auto px-4 sm:px-8">
-        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-[#64748B] mb-5 flex-wrap">
+        <nav aria-label="Breadcrumb" class="flex items-center justify-center lg:justify-start gap-2 text-xs text-[#64748B] mb-5 flex-wrap">
           <router-link to="/" class="hover:text-[#0E7490] transition-colors">Home</router-link>
           <span>/</span>
           <router-link to="/services" class="hover:text-[#0E7490] transition-colors">Programs &amp; Areas</router-link>
@@ -13,7 +13,7 @@
         </nav>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div class="lg:col-span-7 space-y-5">
+          <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
             <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2D9C8] text-xs font-semibold text-[#0E7490]">
               <MapPin class="w-3.5 h-3.5 text-[#D97706]" />
               <span>{{ page.badge }}</span>
@@ -27,7 +27,7 @@
               {{ page.directAnswer }}
             </div>
 
-            <div class="flex flex-wrap items-center gap-3 pt-1">
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
               <a
                 href="tel:+17036061557"
                 @click="trackLeadEvent('contact_click', { channel: 'phone', location: 'local_landing_hero' })"
