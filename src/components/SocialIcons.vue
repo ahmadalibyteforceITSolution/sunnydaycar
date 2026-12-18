@@ -4,7 +4,7 @@
     <a 
       href="https://www.instagram.com/sunnyskiesdaycare_/" 
       target="_blank" 
-      rel="noopener noreferrer"
+      rel="me noopener noreferrer"
       title="Follow Sunny Skies Daycare on Instagram"
       :class="variant === 'dark' 
         ? 'w-8 h-8 rounded-full bg-white/10 text-white hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] border border-white/10' 
@@ -17,9 +17,9 @@
 
     <!-- Official TikTok Icon Vue Component -->
     <a 
-      href="https://www.tiktok.com/@sunnyskiesdaycare?_r=1&_t=ZP-9BCknDf7uPv" 
+      href="https://www.tiktok.com/@sunnyskiesdaycare" 
       target="_blank" 
-      rel="noopener noreferrer"
+      rel="me noopener noreferrer"
       title="Follow Sunny Skies Daycare on TikTok"
       :class="variant === 'dark' 
         ? 'w-8 h-8 rounded-full bg-white/10 text-white hover:bg-black hover:text-brand-yellow border border-white/10' 
@@ -34,7 +34,7 @@
     <a 
       href="https://www.facebook.com/share/1DrwMMXzaZ/?mibextid=wwXIfr" 
       target="_blank" 
-      rel="noopener noreferrer" 
+      rel="me noopener noreferrer" 
       title="Follow Sunny Skies Daycare on Facebook"
       :class="variant === 'dark' 
         ? 'w-8 h-8 rounded-full bg-white/10 text-white hover:bg-[#1877F2] border border-white/10' 
@@ -47,9 +47,9 @@
 
     <!-- Official YouTube Channel -->
     <a 
-      href="https://youtube.com/@sunnyskiescare?si=gKRAEntPgRAQ1Yoq" 
+      href="https://www.youtube.com/@sunnyskiescare" 
       target="_blank" 
-      rel="noopener noreferrer" 
+      rel="me noopener noreferrer" 
       title="Subscribe to Sunny Skies Daycare on YouTube"
       :class="variant === 'dark' 
         ? 'w-8 h-8 rounded-full bg-white/10 text-white hover:bg-[#FF0000] border border-white/10' 

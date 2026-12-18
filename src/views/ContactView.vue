@@ -273,19 +273,19 @@
               See classroom crafts, learning activities, and seasonal fun on our official pages:
             </p>
             <div class="space-y-2">
-              <a href="https://www.instagram.com/sunnyskiesdaycare_/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-medium">
+              <a href="https://www.instagram.com/sunnyskiesdaycare_/" target="_blank" rel="me noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-medium">
                 <div class="flex items-center gap-2.5"><Instagram class="w-4 h-4 text-amber-300" /><span>Instagram: @sunnyskiesdaycare_</span></div>
                 <ArrowRight class="w-4 h-4 text-slate-400" />
               </a>
-              <a href="https://www.tiktok.com/@sunnyskiesdaycare?_r=1&_t=ZP-9BCknDf7uPv" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-medium">
+              <a href="https://www.tiktok.com/@sunnyskiesdaycare" target="_blank" rel="me noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-medium">
                 <div class="flex items-center gap-2.5"><IconTikTok class="w-4 h-4 fill-current text-amber-300" /><span>TikTok: @sunnyskiesdaycare</span></div>
                 <ArrowRight class="w-4 h-4 text-slate-400" />
               </a>
-              <a href="https://www.facebook.com/share/1DrwMMXzaZ/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-medium">
+              <a href="https://www.facebook.com/share/1DrwMMXzaZ/?mibextid=wwXIfr" target="_blank" rel="me noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-medium">
                 <div class="flex items-center gap-2.5"><Facebook class="w-4 h-4 text-amber-300" /><span>Facebook: Sunny Skies Daycare</span></div>
                 <ArrowRight class="w-4 h-4 text-slate-400" />
               </a>
-              <a href="https://youtube.com/@sunnyskiescare?si=gKRAEntPgRAQ1Yoq" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-medium">
+              <a href="https://www.youtube.com/@sunnyskiescare" target="_blank" rel="me noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-medium">
                 <div class="flex items-center gap-2.5"><Youtube class="w-4 h-4 text-amber-300" /><span>YouTube: @sunnyskiescare</span></div>
                 <ArrowRight class="w-4 h-4 text-slate-400" />
               </a>
