@@ -60,6 +60,21 @@
       <Youtube class="w-4 h-4" />
     </a>
 
+    <!-- Official LinkedIn Page -->
+    <a 
+      href="https://www.linkedin.com/company/sunny-skies-daycare-center/" 
+      target="_blank" 
+      rel="me noopener noreferrer" 
+      title="Follow Sunny Skies Daycare on LinkedIn"
+      :class="variant === 'dark' 
+        ? 'w-8 h-8 rounded-full bg-white/10 text-white hover:bg-[#0A66C2] border border-white/10' 
+        : 'w-8 h-8 rounded-full bg-white text-[#0A66C2] border border-gray-200 shadow-sm hover:bg-[#0A66C2] hover:text-white hover:border-transparent'"
+      class="flex items-center justify-center transition-all duration-300 transform hover:scale-110"
+      aria-label="LinkedIn"
+    >
+      <Linkedin class="w-4 h-4" />
+    </a>
+
     <!-- Official WhatsApp Icon Vue Component -->
     <a 
       href="https://wa.me/17036061557" 
@@ -78,7 +93,7 @@
 </template>
 
 <script setup>
-import { Instagram, Facebook, Youtube } from 'lucide-vue-next'
+import { Instagram, Facebook, Youtube, Linkedin } from 'lucide-vue-next'
 import IconTikTok from './icons/IconTikTok.vue'
 import IconWhatsApp from './icons/IconWhatsApp.vue'
 

@@ -2,9 +2,9 @@
   <div class="min-h-screen flex flex-col bg-[#FAF8F4] selection:bg-[#E6F4F7] selection:text-[#122B4A] overflow-x-hidden w-full max-w-full pb-20 sm:pb-0">
     <HeaderNav />
     
-    <main class="flex-grow w-full overflow-x-hidden">
+    <main ref="mainRef" class="flex-grow w-full overflow-x-hidden">
       <router-view v-slot="{ Component }">
-        <transition name="page-fade" mode="out-in">
+        <transition name="page-fade" mode="out-in" @after-enter="onPageEntered">
           <component :is="Component" />
         </transition>
       </router-view>
@@ -12,13 +12,40 @@
 
     <FooterNav />
     <QuickContactFloating />
+    <MouseBubbleEffect />
   </div>
 </template>
 
 <script setup>
+import { ref, onMounted, onUnmounted, nextTick } from 'vue'
 import HeaderNav from './components/HeaderNav.vue'
 import FooterNav from './components/FooterNav.vue'
 import QuickContactFloating from './components/QuickContactFloating.vue'
+import MouseBubbleEffect from './components/MouseBubbleEffect.vue'
+import {
+  initGlobalChromeAnimations,
+  initPageGsapAnimations,
+  cleanupPageGsapAnimations
+} from './utils/gsapAnimations.js'
+
+const mainRef = ref(null)
+
+const onPageEntered = () => {
+  nextTick(() => {
+    initPageGsapAnimations(mainRef.value)
+  })
+}
+
+onMounted(() => {
+  initGlobalChromeAnimations()
+  nextTick(() => {
+    initPageGsapAnimations(mainRef.value)
+  })
+})
+
+onUnmounted(() => {
+  cleanupPageGsapAnimations()
+})
 </script>
 
 <style>

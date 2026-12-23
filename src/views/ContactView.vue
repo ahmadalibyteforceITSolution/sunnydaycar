@@ -289,6 +289,10 @@
                 <div class="flex items-center gap-2.5"><Youtube class="w-4 h-4 text-amber-300" /><span>YouTube: @sunnyskiescare</span></div>
                 <ArrowRight class="w-4 h-4 text-slate-400" />
               </a>
+              <a href="https://www.linkedin.com/company/sunny-skies-daycare-center/" target="_blank" rel="me noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-white/10 hover:bg-white/15 transition-colors text-xs font-medium">
+                <div class="flex items-center gap-2.5"><Linkedin class="w-4 h-4 text-amber-300" /><span>LinkedIn: Sunny Skies Daycare Center</span></div>
+                <ArrowRight class="w-4 h-4 text-slate-400" />
+              </a>
             </div>
           </div>
         </div>
@@ -331,7 +335,7 @@
 
 <script setup>
 import { ref } from 'vue'
-import { Phone, Mail, MapPin, Clock, Send, ArrowRight, Check, Instagram, Facebook, Youtube, MessageSquare } from 'lucide-vue-next'
+import { Phone, Mail, MapPin, Clock, Send, ArrowRight, Check, Instagram, Facebook, Youtube, Linkedin, MessageSquare } from 'lucide-vue-next'
 import IconWhatsApp from '../components/icons/IconWhatsApp.vue'
 import IconTikTok from '../components/icons/IconTikTok.vue'
 import {
