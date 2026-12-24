@@ -207,7 +207,7 @@ import { Award, Utensils, Building, ShieldCheck, BookOpen, MapPin, BookmarkCheck
 import { trackLeadEvent } from '../utils/leadSubmit.js'
 
 onMounted(() => {
-  document.title = 'Accreditations, Research Sources & Standards - Sunny Skies Daycare Lorton VA'
+  document.title = 'Virginia Daycare Licensing, CDA & USDA CACFP Accreditations'
   window.scrollTo({ top: 0, behavior: 'smooth' })
 })
 </script>

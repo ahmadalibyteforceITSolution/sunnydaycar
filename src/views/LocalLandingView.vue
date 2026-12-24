@@ -174,6 +174,12 @@ const otherPages = computed(() => {
 function updatePageSeo() {
   if (!page.value) return
   document.title = page.value.metaTitle
+  const titleMeta = document.querySelector('meta[name="title"]')
+  if (titleMeta) titleMeta.setAttribute('content', page.value.metaTitle)
+  const ogTitle = document.querySelector('meta[property="og:title"]')
+  if (ogTitle) ogTitle.setAttribute('content', page.value.metaTitle)
+  const twTitle = document.querySelector('meta[property="twitter:title"]')
+  if (twTitle) twTitle.setAttribute('content', page.value.metaTitle)
   const desc = document.querySelector('meta[name="description"]')
   if (desc) desc.setAttribute('content', page.value.metaDescription)
   const kw = document.querySelector('meta[name="keywords"]')

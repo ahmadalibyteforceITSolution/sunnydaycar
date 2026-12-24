@@ -734,8 +734,14 @@ function handleContentClick(event) {
 function updateMetadata() {
   if (!blog.value) return
 
-  // 1. Title
-  document.title = `${blog.value.metaTitle} - Sunny Skies Daycare`
+  // 1. Title (keyword-focused, no brand suffix)
+  document.title = blog.value.metaTitle
+  const titleMeta = document.querySelector('meta[name="title"]')
+  if (titleMeta) titleMeta.setAttribute('content', blog.value.metaTitle)
+  const ogTitle = document.querySelector('meta[property="og:title"]')
+  if (ogTitle) ogTitle.setAttribute('content', blog.value.metaTitle)
+  const twTitle = document.querySelector('meta[property="twitter:title"]')
+  if (twTitle) twTitle.setAttribute('content', blog.value.metaTitle)
 
   // 2. Meta description
   let descMeta = document.querySelector('meta[name="description"]')
