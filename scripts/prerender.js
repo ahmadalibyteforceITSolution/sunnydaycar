@@ -22,7 +22,7 @@ const staticRoutes = [
   {
     path: '/',
     title: 'Licensed Home Daycare Lorton, VA | Infant, Toddler & Pre-K',
-    description: 'Licensed, CDA-certified family home daycare in Lorton, VA. Infant care, toddler discovery, Pre-K readiness, before & after school care, and USDA CACFP meals. Call (703) 606-1557.',
+    description: 'Licensed, CDA-certified home daycare in Lorton, VA (22079). Infant care, toddler play, Pre-K, after-school care & free USDA CACFP meals. Call (703) 606-1557.',
     keywords: 'Sunny Skies Daycare Center, Licensed Home Daycare Lorton VA, CDA Certified Childcare, Infant Care Lorton VA, Toddler Care Lorton VA, Pre-K Readiness Lorton VA, USDA CACFP Meals, Fairfax County Childcare',
     schema: null, // Root already has main LocalBusiness schema in template
     body: `
@@ -143,7 +143,7 @@ const staticRoutes = [
   {
     path: '/services',
     title: 'Infant, Toddler, Pre-K & After-School Daycare in Lorton, VA',
-    description: 'Age-appropriate childcare programs in Lorton, VA for newborns through 15 years: infant nursery, toddler sensory discovery, Pre-K readiness, after-school homework club, and CACFP meals.',
+    description: 'Licensed childcare programs in Lorton, VA for ages 0-15: infant nursery, toddler discovery, Pre-K readiness, after-school homework club & free CACFP meals.',
     keywords: 'Childcare Programs Lorton VA, Infant Care Lorton VA, Toddler Discovery Lorton VA, Preschool Pre-K Readiness Lorton VA, Before and After School Care Lorton VA, USDA CACFP Nutrition',
     schema: {
       "@context": "https://schema.org",
@@ -354,7 +354,7 @@ const staticRoutes = [
   {
     path: '/blog',
     title: 'Childcare & Early Childhood Guides | Lorton, VA Parents',
-    description: 'In-depth, evidence-based childcare guides for Northern Virginia parents covering infant safe sleep, CACFP nutrition, toddler speech, Pre-K readiness, and Virginia childcare subsidies.',
+    description: 'Evidence-based childcare guides for Northern Virginia parents on infant safe sleep, USDA CACFP nutrition, toddler speech, Pre-K readiness & VA subsidies.',
     keywords: 'Early Childhood Guides Northern Virginia, Parenting Resources Lorton VA, Infant Safe Sleep Guide, USDA CACFP Childcare Nutrition, Fairfax County Childcare Subsidy Guide',
     schema: {
       "@context": "https://schema.org",
@@ -432,7 +432,7 @@ const staticRoutes = [
   {
     path: '/terms-of-service',
     title: 'Terms of Service & Childcare Editorial Policy | Lorton, VA',
-    description: 'Review our Terms of Service, Google AdSense disclosures, and editorial standards for Sunny Skies Daycare in Lorton, VA.',
+    description: 'Review our Terms of Service, Google AdSense publisher disclosures, and CDA-reviewed editorial standards for our licensed home daycare in Lorton, VA 22079.',
     keywords: 'terms of service, editorial policy, Google AdSense publisher disclosures, childcare service agreement Lorton VA',
     schema: {
       "@context": "https://schema.org",

@@ -8,7 +8,7 @@ export const blogs = [
     "date": "2026-03-01",
     "image": "/images/gallery/classroom-playroom.jpg",
     "metaTitle": "Choosing a Licensed Daycare in Lorton, VA - Parent Guide",
-    "metaDescription": "Looking for a licensed home daycare in Lorton, VA? Use our essential parent checklist covering CDA certification, safety ratios, CACFP meals, and tour questions.",
+    "metaDescription": "Looking for a licensed home daycare in Lorton, VA? Use our parent checklist covering CDA credentials, safety ratios, CACFP meals, and tour questions.",
     "excerpt": "Selecting the ideal early learning environment for your child is one of the most important decisions you will make. Here is our checklist for evaluating home daycares in Lorton, VA.",
     "tags": [
       "Lorton VA Daycare",
@@ -448,7 +448,7 @@ export const blogs = [
     "date": "2026-04-25",
     "image": "/images/gallery/lego-play.jpg",
     "metaTitle": "Teaching Toddlers Sharing & Empathy | Early Social Skills",
-    "metaDescription": "How we guide young children to share, take turns, and resolve conflicts peacefully at Sunny Skies Daycare. Positive discipline and emotional labeling in Lorton, VA.",
+    "metaDescription": "How we guide toddlers to share, take turns, and resolve conflicts peacefully in Lorton, VA using positive discipline and emotional labeling daily.",
     "excerpt": "Young children do not instinctively know how to share. Learn our calm, emotion-labeling techniques that turn conflicts into lessons of empathy.",
     "tags": [
       "Social Emotional Learning",
@@ -488,7 +488,7 @@ export const blogs = [
     "date": "2026-05-01",
     "image": "/images/gallery/sunny-skies-official-flyer.jpg",
     "metaTitle": "Daycare Tour Checklist: 10 Essential Questions for Parents",
-    "metaDescription": "Make the most of your in-person daycare visit. 10 essential questions regarding credentials, CACFP meals, sanitization, and discipline to ask providers in Lorton, VA.",
+    "metaDescription": "Make the most of your daycare tour. 10 essential questions on CDA credentials, CACFP meals, sanitization & discipline to ask Lorton, VA providers.",
     "excerpt": "Make the most of your in-person visit. From teacher credentials to sanitation schedules, here are the essential questions to bring to your tour.",
     "tags": [
       "Daycare Tour",
@@ -608,7 +608,7 @@ export const blogs = [
     "date": "2026-05-18",
     "image": "/images/gallery/classroom-playroom.jpg",
     "metaTitle": "Fairfax County Child Care Subsidy Application Guide (VA)",
-    "metaDescription": "Step-by-step guide to applying for Virginia Child Care Subsidy Program in Fairfax County. Income limits, required documents, and approved providers in Lorton VA.",
+    "metaDescription": "Step-by-step guide to the Virginia Child Care Subsidy Program in Fairfax County: income limits, required documents, and approved Lorton, VA providers.",
     "excerpt": "Childcare expenses shouldn't strain your family budget. Learn how to qualify for the Virginia Department of Social Services Child Care Subsidy and enroll at approved centers in Lorton.",
     "tags": [
       "Fairfax County Childcare",
@@ -628,7 +628,7 @@ export const blogs = [
     "date": "2026-05-22",
     "image": "/images/gallery/sensory-crafts-highchairs.jpg",
     "metaTitle": "Military Childcare Near Fort Belvoir | MCCYN Lorton, VA",
-    "metaDescription": "Complete guide for military families seeking off-base childcare near Fort Belvoir. Learn how MCCYN fee assistance pays your daycare tuition at Sunny Skies Daycare.",
+    "metaDescription": "Guide for Fort Belvoir military families seeking off-base childcare. Learn how MCCYN fee assistance helps pay tuition at licensed Lorton, VA daycares.",
     "excerpt": "Military families stationed at Fort Belvoir often face long waiting lists at on-base CDCs. Discover how Military Child Care in Your Neighborhood (MCCYN) covers off-base care in Lorton.",
     "tags": [
       "Military Childcare",
@@ -710,7 +710,7 @@ export const blogs = [
     "date": "2026-06-03",
     "image": "/images/gallery/shape-puzzle.jpg",
     "metaTitle": "Preschool STEM & Sensory Math: Tangrams & Counting Guide",
-    "metaDescription": "Discover how tangram puzzles, counting bears, and sensory patterns accelerate spatial reasoning, early geometry, and kindergarten math readiness in Fairfax County.",
+    "metaDescription": "How tangram puzzles, counting bears, and sensory patterns build spatial reasoning, early geometry, and FCPS kindergarten math readiness in Fairfax, VA.",
     "excerpt": "Early math isn't about memorizing flashcards—it's about touching, manipulating, and solving geometric puzzles. Discover how STEAM concepts come alive for 2 to 5 year olds.",
     "tags": [
       "Preschool STEAM",
@@ -792,7 +792,7 @@ export const blogs = [
     "date": "2026-06-15",
     "image": "/images/gallery/sensory-crafts-highchairs.jpg",
     "metaTitle": "Daycare Illness Prevention & Sanitization in Fairfax, VA",
-    "metaDescription": "How Sunny Skies Daycare in Lorton VA keeps children healthy year-round. Medical-grade sanitization, HEPA filtration, handwashing rhymes, and illness exclusion rules.",
+    "metaDescription": "How licensed Lorton, VA home daycares keep kids healthy year-round with medical-grade sanitization, HEPA air filtration, handwashing & illness policies.",
     "excerpt": "Worried about daycare colds and bugs? Discover the medical-grade cleaning protocols, air filtration, and hygienic routines that protect children at Sunny Skies Daycare.",
     "tags": [
       "Daycare Sanitization",
@@ -812,7 +812,7 @@ export const blogs = [
     "date": "2026-06-01",
     "image": "/images/gallery/classroom-reading-group.jpg",
     "metaTitle": "Daycare in Lorton VA: 2026 Rates, Ratios & Openings Guide",
-    "metaDescription": "Complete 2026 parent guide to licensed daycare in Lorton VA. Compare caregiver ratios, full-time rates, USDA CACFP meals, and tour openings near Fort Belvoir & 22079.",
+    "metaDescription": "2026 parent guide to licensed daycare in Lorton, VA. Compare caregiver ratios, full-time rates, free USDA CACFP meals & tour openings near ZIP 22079.",
     "excerpt": "Searching for licensed daycare in Lorton, VA? Compare caregiver ratios, health standards, tuition rates, and enrollment availability in Fairfax County.",
     "tags": [
       "Daycare in Lorton VA",
@@ -854,7 +854,7 @@ export const blogs = [
     "date": "2026-06-10",
     "image": "/images/gallery/circle-table-books.jpg",
     "metaTitle": "Virginia Child Care Subsidy Fairfax County: How to Apply",
-    "metaDescription": "Step-by-step guide to applying for Virginia Child Care Subsidy in Fairfax County via CommonHelp. Income thresholds, required documents, and approved Lorton providers.",
+    "metaDescription": "Step-by-step guide to applying for Virginia Child Care Subsidy in Fairfax County via CommonHelp: income limits, documents & approved Lorton providers.",
     "excerpt": "Learn how working parents in Fairfax County qualify for Virginia state childcare subsidies to afford licensed, accredited care in Lorton, VA.",
     "tags": [
       "Virginia Child Care Subsidy",
@@ -875,7 +875,7 @@ export const blogs = [
     "date": "2026-06-15",
     "image": "/images/gallery/multilevel-circle-learning.jpg",
     "metaTitle": "Montessori & Play-Based Home Daycare Curriculum | Lorton VA",
-    "metaDescription": "Discover why mixed-age Montessori manipulatives and play-based learning accelerate toddler speech, fine motor dexterity, and kindergarten readiness in Lorton VA.",
+    "metaDescription": "Why mixed-age Montessori manipulatives and play-based learning accelerate toddler speech, fine motor skills, and Pre-K readiness in Lorton, VA.",
     "excerpt": "Why do mixed-age classrooms foster deeper empathy and faster language explosion? Discover how Montessori manipulatives empower early learning in Lorton.",
     "tags": [
       "Montessori Home Daycare",
@@ -896,7 +896,7 @@ export const blogs = [
     "date": "2026-06-20",
     "image": "/images/gallery/school-age-study-table.jpg",
     "metaTitle": "Before & After School Care Near Lorton Elementary (FCPS)",
-    "metaDescription": "Reliable before and after school childcare in Lorton VA for ages up to 15 years. Homework club, CACFP nutritious snacks, bus stop escort, and full-day holiday care.",
+    "metaDescription": "Reliable before and after school care in Lorton, VA for ages 5-15 with homework club, free CACFP snacks, safe routines, and full-day holiday care.",
     "excerpt": "Need reliable childcare before the morning bell and after 3:30 PM dismissal? Discover our homework assistance and school-age care in Lorton, VA.",
     "tags": [
       "Before and After School Care Lorton",
@@ -938,7 +938,7 @@ export const blogs = [
     "date": "2026-06-30",
     "image": "/images/gallery/wall-chart-learning.jpg",
     "metaTitle": "25 Questions to Ask on a Daycare Tour | Parent Checklist",
-    "metaDescription": "Essential 25-question daycare tour checklist for Northern Virginia parents. Evaluate Virginia state licensing, caregiver credentials, CPR certification, and safe sleep.",
+    "metaDescription": "Essential 25-question daycare tour checklist for Northern Virginia parents. Check Virginia licensing, CDA credentials, CPR training & AAP safe sleep.",
     "excerpt": "Stepping into a daycare tour without a plan can feel overwhelming. Take this 25-question checklist to evaluate safety, licensing, teacher credentials, and hygiene.",
     "tags": [
       "Daycare Tour Questions",
@@ -980,7 +980,7 @@ export const blogs = [
     "date": "2026-07-10",
     "image": "/images/gallery/carpet-uno-puzzles.jpg",
     "metaTitle": "How Screen-Free Daycare Boosts Toddler Speech & Focus",
-    "metaDescription": "Why Sunny Skies Daycare is 100% screen-free. Learn how zero iPads or TV during childcare dramatically enhances speech development, deep focus, and restorative naps.",
+    "metaDescription": "Why 100% screen-free daycare in Lorton, VA boosts toddler speech, deep focus, and restorative naps with zero iPads or TV during childcare hours.",
     "excerpt": "Many daycares rely on cartoons and tablets. Here is why our 100% screen-free environment produces advanced toddler vocabulary and calmer nap routines.",
     "tags": [
       "Screen Free Daycare",

@@ -5,7 +5,7 @@ export const localPages = [
     badge: 'Lorton, VA 22079 • Licensed Home Daycare',
     h1: 'Licensed Home Daycare in Lorton, VA (22079)',
     metaTitle: 'Licensed Home Daycare in Lorton, VA 22079 | CDA Certified',
-    metaDescription: 'Virginia state-licensed, CDA-certified home daycare in Lorton, VA 22079. Infant care, toddler discovery, early preschool, after-school care (0-15 yrs), free USDA CACFP meals, 6 AM-6 PM.',
+    metaDescription: 'Virginia state-licensed, CDA-certified home daycare in Lorton, VA 22079. Infant, toddler, Pre-K & after-school care (ages 0-15), free CACFP meals, 6 AM-6 PM.',
     keywords: 'licensed home daycare Lorton VA, daycare in Lorton VA 22079, best daycare Lorton Virginia, CDA certified childcare Lorton VA, family day home Lorton VA, Virginia Child Care Subsidy Lorton',
     directAnswer: 'Sunny Skies Daycare Center is a Virginia state-licensed, CDA-certified family home daycare located in Lorton, VA (22079). Operating Monday through Friday from 6:00 AM to 6:00 PM, we care for children from newborn to 15 years with low caregiver ratios, complimentary daily USDA CACFP meals, and acceptance of Virginia Child Care Subsidy and Military MCCYN fee assistance.',
     heroImage: '/images/gallery/classroom-playroom.jpg',
@@ -22,7 +22,9 @@ export const localPages = [
       { title: 'Warm, Low-Ratio Home Setting', text: 'Unlike crowded commercial centers, our small-group home environment gives infants, toddlers, and preschoolers calm, consistent bonding with the same CDA-certified provider every day.' },
       { title: 'AAP Safe Sleep & Hospital-Grade Hygiene', text: 'Every infant follows strict American Academy of Pediatrics safe sleep protocols in individual safety-inspected cribs, with daily sanitized toys and allergen-aware zones.' },
       { title: 'Zero Extra Cost for Healthy Meals', text: 'Through active USDA Child and Adult Care Food Program (CACFP) participation, your child receives whole-grain breakfasts, freshly cooked lunches, and nut-free fruit snacks daily.' },
-      { title: 'Built for Northern Virginia Commuters', text: 'Extended 12-hour weekday hours (6:00 AM – 6:00 PM) make I-95, Route 1, and VRE commuting stress-free for working Lorton parents.' }
+      { title: 'Built for Northern Virginia Commuters', text: 'Extended 12-hour weekday hours (6:00 AM – 6:00 PM) make I-95, Route 1, and VRE commuting stress-free for working Lorton parents.' },
+      { title: 'Screen-Free Early Learning & FCPS Readiness', text: 'Our daily rhythm blends Montessori-inspired sensory trays, phonics circle time, tangram math puzzles, fine-motor crafts, and fenced backyard play aligned with Fairfax County Public Schools readiness goals.' },
+      { title: 'Transparent Daily Parent Communication', text: 'Parents receive real-time milestone updates, meal and nap summaries, and direct access to our lead educator so you always feel connected to your child’s day in Lorton.' }
     ],
     faqs: [
       {
@@ -40,6 +42,14 @@ export const localPages = [
       {
         q: 'How do I schedule a tour of Sunny Skies Daycare in Lorton?',
         a: 'You can book a free in-person tour online at sunnyskiesydaycarecenter.com/appointment or call/text +1 (703) 606-1557. Weekday and weekend tour appointments are available.'
+      },
+      {
+        q: 'What is included in your daily tuition for Lorton families?',
+        a: 'Tuition includes full-day care from 6:00 AM to 6:00 PM, complimentary daily USDA CACFP whole-grain breakfast, warm homestyle lunch, nut-free afternoon snacks, age-appropriate Pre-K learning materials, and daily outdoor yard play.'
+      },
+      {
+        q: 'How do you handle food allergies and daily sanitization?',
+        a: 'We maintain a strict peanut-safe kitchen with labeled allergen substitutes, hospital-grade daily toy and surface sanitization, HEPA air filtration, and consistent handwashing routines to keep children healthy year-round.'
       }
     ],
     relatedBlogSlugs: [
@@ -54,7 +64,7 @@ export const localPages = [
     badge: 'Fort Belvoir, VA • Military MCCYN Accepted',
     h1: 'Military MCCYN Daycare Near Fort Belvoir, VA',
     metaTitle: 'Military MCCYN Daycare Near Fort Belvoir, VA | Off-Base Care',
-    metaDescription: 'Licensed off-base childcare near Fort Belvoir, VA accepting Military MCCYN fee assistance. 6:00 AM early drop-off for Army & DoD families, infant care, Pre-K, and free USDA CACFP meals.',
+    metaDescription: 'Licensed off-base daycare near Fort Belvoir, VA accepting Military MCCYN assistance. 6 AM drop-off for Army & DoD families, infant-Pre-K & free CACFP meals.',
     keywords: 'daycare near Fort Belvoir VA, Military MCCYN childcare Fort Belvoir, off base daycare Fort Belvoir, Army childcare fee assistance Lorton VA, DoD childcare Northern Virginia',
     directAnswer: 'Sunny Skies Daycare Center in Lorton, VA (22079) is a Virginia state-licensed, CDA-certified off-base daycare minutes from Fort Belvoir that accepts Military Child Care in Your Neighborhood (MCCYN) fee assistance. With 6:00 AM–6:00 PM hours, infant through 15-year care, and complimentary USDA CACFP meals, we are built for active-duty Army, DoD civilian, and military families.',
     heroImage: '/images/gallery/outdoor-play-yard.jpg',
@@ -71,7 +81,9 @@ export const localPages = [
       { title: 'MCCYN Fee Assistance Ready', text: 'Skip long on-base CDC waitlists. We guide Fort Belvoir families through MilitaryChildCare.com and Child Care Aware of America MCCYN fee assistance paperwork.' },
       { title: '6:00 AM Opening for Early Duty Hours', text: 'Our 6:00 AM opening and 6:00 PM closing accommodate PT, Fort Belvoir Hospital shifts, and I-95 commutes to the Pentagon or Quantico.' },
       { title: 'Stable, Nurturing Care During PCS & Deployments', text: 'Small-group home childcare offers comforting predictability and emotional security for military children navigating transitions.' },
-      { title: 'Infant, Toddler, Pre-K & School-Age Under One Roof', text: 'Keep siblings together from infancy through age 15 with homework support, outdoor play, and freshly prepared CACFP meals.' }
+      { title: 'Infant, Toddler, Pre-K & School-Age Under One Roof', text: 'Keep siblings together from infancy through age 15 with homework support, outdoor play, and freshly prepared CACFP meals.' },
+      { title: 'Virginia Licensed & CDA-Certified Lead Educator', text: 'Military parents gain complete peace of mind knowing our home meets strict Virginia Department of Education inspections, Pediatric CPR/AED training, and national CDA early childhood standards.' },
+      { title: 'Minutes From Belvoir Gates & Major Commuter Corridors', text: 'Quick access off Route 1 and Telegraph Road means faster morning drop-offs near Tulley Gate, Pence Gate, and Lieber Gate without detouring through heavy traffic.' }
     ],
     faqs: [
       {
@@ -89,6 +101,14 @@ export const localPages = [
       {
         q: 'Are meals included for military families enrolled?',
         a: 'Yes—every enrolled child receives complimentary whole-grain breakfasts, warm lunches, and nut-free fresh fruit snacks daily through our USDA CACFP program.'
+      },
+      {
+        q: 'Can DoD civilians and dual-military families apply for MCCYN here?',
+        a: 'Yes. Active-duty service members, Guard/Reserve on active orders, and eligible DoD civilian personnel who meet Child Care Aware of America criteria can use MCCYN fee assistance at our licensed Lorton home daycare.'
+      },
+      {
+        q: 'How quickly can we enroll after a PCS move to Fort Belvoir?',
+        a: 'We offer flexible virtual or in-person tours prior to or right after your PCS arrival, and we help you organize your provider verification forms so your child starts smoothly with zero unnecessary delays.'
       }
     ],
     relatedBlogSlugs: [
@@ -103,7 +123,7 @@ export const localPages = [
     badge: 'Near Springfield, VA • 22150–22153',
     h1: 'Licensed Home Daycare Near Springfield, VA',
     metaTitle: 'Licensed Home Daycare Near Springfield, VA | Infant & Pre-K',
-    metaDescription: 'Trusted CDA-certified home daycare minutes from Springfield, VA (22150, 22152, 22153). Infant care, toddler learning, Pre-K readiness, after-school care, free CACFP meals, 6 AM-6 PM.',
+    metaDescription: 'CDA-certified licensed home daycare near Springfield, VA (22150-22153). Infant care, toddler learning, Pre-K readiness, after-school care & free CACFP meals.',
     keywords: 'daycare near Springfield VA, licensed home daycare Springfield VA, infant care Springfield VA 22153, preschool near Springfield VA, affordable daycare South Springfield VA',
     directAnswer: 'Sunny Skies Daycare Center serves Springfield, VA (22150–22153) families from our licensed, CDA-certified family day home just minutes south in Lorton, VA (22079). Open 6:00 AM to 6:00 PM Monday through Friday, we offer infant nursery care, toddler discovery, Pre-K readiness, after-school homework support, free USDA CACFP meals, and Fairfax County Child Care Subsidy acceptance.',
     heroImage: '/images/gallery/preschool-math-table.jpg',
@@ -120,7 +140,9 @@ export const localPages = [
       { title: 'Easy Springfield & Fairfax County Parkway Drop-Off', text: 'Conveniently situated right off the Lorton/Springfield corridor so parents heading to the Mixing Bowl, Franconia-Springfield Metro, or Tysons save time every morning.' },
       { title: 'FCPS Kindergarten Readiness Curriculum', text: 'Hands-on phonics, number writing, circle time, and social-emotional coaching designed specifically around Fairfax County Public Schools (FCPS) readiness benchmarks.' },
       { title: 'Small-Group Care With Zero Center Chaos', text: 'Fewer illnesses, quieter nap environments, and individualized attention compared to high-turnover corporate daycare chains.' },
-      { title: 'Transparent All-Inclusive Meals', text: 'Fresh breakfasts, hot lunches, and afternoon fruit snacks are included at no extra charge via USDA CACFP.' }
+      { title: 'Transparent All-Inclusive Meals', text: 'Fresh breakfasts, hot lunches, and afternoon fruit snacks are included at no extra charge via USDA CACFP.' },
+      { title: 'AAP Safe Sleep Infant Nursery & Toddler Discovery', text: 'Infants sleep in individual safety-inspected cribs with responsive feeding, while toddlers enjoy screen-free sensory trays, gentle potty training, and bilingual storytime.' },
+      { title: 'Fairfax County Subsidy & Sibling Convenience', text: 'We welcome children from newborn to age 15 under one licensed roof and proudly accept Fairfax County Child Care Assistance and Military MCCYN fee assistance.' }
     ],
     faqs: [
       {
@@ -138,6 +160,14 @@ export const localPages = [
       {
         q: 'What are your daily hours for commuting parents?',
         a: 'We are open 12 hours every weekday from 6:00 AM to 6:00 PM, Monday through Friday.'
+      },
+      {
+        q: 'Why do Springfield parents choose a licensed home daycare over a large center?',
+        a: 'Families love our lower caregiver-to-child ratios, consistent daily educator with a national CDA credential, reduced germ exposure, home-cooked USDA CACFP meals, and significantly more affordable tuition.'
+      },
+      {
+        q: 'Do you offer screen-free play and outdoor yard time every day?',
+        a: 'Yes. We are 100% screen-free for infants, toddlers, and preschoolers, prioritizing hands-on puzzles, early reading, creative art, and supervised daily fresh-air play in our fenced backyard.'
       }
     ],
     relatedBlogSlugs: [
@@ -152,7 +182,7 @@ export const localPages = [
     badge: 'Near Woodbridge, VA • 22191–22193',
     h1: 'Licensed Home Daycare Near Woodbridge, VA',
     metaTitle: 'Licensed Home Daycare Near Woodbridge, VA | I-95 Commuters',
-    metaDescription: 'Virginia licensed, CDA-certified home daycare just north of Woodbridge & Occoquan, VA off I-95 & Route 1. Infant care, toddler discovery, Pre-K, after-school care, free CACFP meals, 6 AM-6 PM.',
+    metaDescription: 'Licensed home daycare north of Woodbridge & Occoquan off I-95 & Route 1. Infant, toddler, Pre-K & after-school care with free CACFP meals, 6 AM-6 PM.',
     keywords: 'daycare near Woodbridge VA, licensed daycare Occoquan Woodbridge, I-95 commuter daycare Woodbridge to DC, infant care near Woodbridge VA, Virginia subsidy daycare Woodbridge',
     directAnswer: 'Sunny Skies Daycare Center is a Virginia state-licensed, CDA-certified family home daycare located right across the Occoquan River from Woodbridge, VA in Lorton (22079). Ideal for I-95 and Route 1 commuters heading north from Woodbridge or Lake Ridge, we offer 6:00 AM–6:00 PM care for ages newborn to 15, complimentary USDA CACFP meals, and Virginia Child Care Subsidy acceptance.',
     heroImage: '/images/gallery/multilevel-circle-learning.jpg',
@@ -169,7 +199,9 @@ export const localPages = [
       { title: 'Right on Your I-95 / Route 1 Commute', text: 'Drop off right after crossing the Occoquan bridge in Lorton with 6:00 AM early opening so you beat Northern Virginia rush hour.' },
       { title: 'Safe Infant Nursery Through Age 15', text: 'Individualized feeding and AAP safe-sleep routines for babies, plus sensory play, Pre-K math/literacy, and after-school homework support for older siblings.' },
       { title: 'Complimentary Nutritious Meals', text: 'Save morning prep time—whole-grain breakfast, warm lunch, and fresh fruit snacks are prepared fresh daily through USDA CACFP.' },
-      { title: 'Subsidy & Military MCCYN Friendly', text: 'We accept Virginia Child Care Subsidy and Military MCCYN fee assistance.' }
+      { title: 'Subsidy & Military MCCYN Friendly', text: 'We accept Virginia Child Care Subsidy and Military MCCYN fee assistance.' },
+      { title: 'CDA-Certified Educator & Virginia State Licensing', text: 'Our lead provider holds a national Child Development Associate credential, Pediatric CPR/AED and First Aid certification, and full Virginia Department of Education licensing.' },
+      { title: 'Calm, Screen-Free Learning & Fenced Yard Play', text: 'Children thrive with tactile STEM puzzles, early phonics, gentle potty training, bilingual circle songs, and daily outdoor play rather than passive screen time.' }
     ],
     faqs: [
       {
@@ -187,6 +219,14 @@ export const localPages = [
       {
         q: 'How do I check current openings?',
         a: 'Call or text +1 (703) 606-1557 or book a free tour at sunnyskiesydaycarecenter.com/appointment.'
+      },
+      {
+        q: 'Does Virginia Child Care Subsidy work if we live in Woodbridge and use daycare in Lorton?',
+        a: 'Yes. The Virginia Child Care Subsidy Program allows eligible families to select any state-approved participating provider, including our licensed Lorton family day home right across the Occoquan River.'
+      },
+      {
+        q: 'How do you keep Woodbridge parents updated during the workday?',
+        a: 'We share daily updates on feedings, naps, potty training progress, and learning milestones, and parents can reach our director directly by call or text anytime at (703) 606-1557.'
       }
     ],
     relatedBlogSlugs: [
@@ -201,7 +241,7 @@ export const localPages = [
     badge: 'Near Burke & Fairfax Station, VA',
     h1: 'Licensed Daycare Near Burke & Fairfax Station, VA',
     metaTitle: 'Licensed Home Daycare Near Burke & Fairfax Station, VA',
-    metaDescription: 'CDA-certified licensed home daycare near Burke & Fairfax Station, VA. Low-ratio infant care, toddler discovery, early preschool Pre-K, after-school club, free CACFP meals, 6 AM-6 PM.',
+    metaDescription: 'CDA-certified licensed home daycare near Burke & Fairfax Station, VA. Low-ratio infant, toddler, Pre-K & after-school care with free CACFP meals, 6 AM-6 PM.',
     keywords: 'daycare near Burke VA, daycare Fairfax Station VA, home daycare near Burke Centre, infant care Fairfax Station VA, preschool near Burke VA 22015',
     directAnswer: 'Sunny Skies Daycare Center offers Burke and Fairfax Station, VA families a calm, Virginia state-licensed, CDA-certified home daycare just down Fairfax County Parkway in Lorton (22079). Open 6:00 AM–6:00 PM weekdays, we provide low-ratio care for ages newborn to 15, FCPS Pre-K readiness, complimentary USDA CACFP meals, and Fairfax County Child Care Subsidy acceptance.',
     heroImage: '/images/gallery/classroom-reading-group.jpg',
@@ -218,7 +258,9 @@ export const localPages = [
       { title: 'Minutes Down Silverbrook & Route 123', text: 'Convenient for Burke and Fairfax Station parents commuting via Fairfax County Parkway, VRE, or I-95.' },
       { title: 'Nurturing Alternative to Large Preschool Chains', text: 'Low caregiver-to-child ratios mean your child gets genuine 1-on-1 reading, puzzle time, and emotional warmth.' },
       { title: 'Fenced Outdoor Play & Nature Exploration', text: 'Daily fresh-air play in our secure fenced backyard, supporting healthy motor skills and joyful curiosity.' },
-      { title: 'All Meals & Snacks Included', text: 'Active USDA CACFP menus featuring fresh fruits, vegetables, whole grains, and warm homestyle lunches.' }
+      { title: 'All Meals & Snacks Included', text: 'Active USDA CACFP menus featuring fresh fruits, vegetables, whole grains, and warm homestyle lunches.' },
+      { title: 'AAP Safe Sleep & Hospital-Grade Sanitization', text: 'Newborns and infants rest safely in individual cribs following AAP back-to-sleep guidelines, while playrooms are sanitized daily with HEPA air filtration.' },
+      { title: 'Fairfax County Subsidy & Military MCCYN Accepted', text: 'We support Burke and Fairfax Station families with transparent tuition, Fairfax County Child Care Assistance, and Military MCCYN fee assistance.' }
     ],
     faqs: [
       {
@@ -236,6 +278,14 @@ export const localPages = [
       {
         q: 'Can we visit on a weekend or after work?',
         a: 'Yes! We offer flexible weekday and weekend tour appointments. Schedule online or call/text +1 (703) 606-1557.'
+      },
+      {
+        q: 'How do you prepare preschoolers for Fairfax County Public Schools (FCPS)?',
+        a: 'Our CDA-guided Pre-K curriculum builds phonemic awareness, letter and number writing, pencil grip strength, counting and tangram geometry, and cooperative social-emotional skills aligned with FCPS kindergarten expectations.'
+      },
+      {
+        q: 'What ages can attend together for Burke and Fairfax Station families?',
+        a: 'We welcome siblings from 6 weeks old through age 15—covering infant care, toddler discovery, early preschool, and before/after-school homework care in one trusted home.'
       }
     ],
     relatedBlogSlugs: [
@@ -250,7 +300,7 @@ export const localPages = [
     badge: 'Ages 0–12 Months • AAP Safe Sleep Certified',
     h1: 'Infant & Newborn Care in Lorton, VA (0–12 Months)',
     metaTitle: 'Infant & Newborn Daycare in Lorton, VA | AAP Safe Sleep',
-    metaDescription: 'Licensed newborn & infant daycare in Lorton, VA (22079). Low ratios, strict AAP safe sleep cribs, individualized feeding & tummy time, CDA-certified provider, 6 AM-6 PM.',
+    metaDescription: 'Licensed newborn & infant daycare in Lorton, VA (22079). Low ratios, AAP safe sleep cribs, individualized feeding & tummy time, CDA provider, 6 AM-6 PM.',
     keywords: 'infant care Lorton VA, newborn daycare Lorton VA 22079, licensed infant childcare Fairfax County, safe sleep infant daycare near Fort Belvoir, baby daycare Lorton Virginia',
     directAnswer: 'Sunny Skies Daycare Center provides Virginia state-licensed, CDA-certified newborn and infant care in Lorton, VA (22079) for babies aged 6 weeks to 12 months. Every infant receives low-ratio nurturing, strict American Academy of Pediatrics (AAP) safe-sleep crib routines, individualized bottle feeding and tummy time, and daily parent milestone updates from 6:00 AM to 6:00 PM.',
     heroImage: '/images/gallery/sensory-crafts-highchairs.jpg',
@@ -267,7 +317,9 @@ export const localPages = [
       { title: 'Strict AAP Safe Sleep Standards', text: 'Every baby sleeps alone, on their back, on a firm safety-inspected crib mattress with zero loose blankets—continuously monitored during every nap.' },
       { title: 'Individualized Baby Schedules', text: 'We follow your baby’s exact feeding, burping, diaper, and nap cues rather than forcing rigid institutional schedules.' },
       { title: 'Guided Tummy Time & Sensory Bonding', text: 'Gentle visual tracking, soft music, language narration, and daily supervised tummy time build neck, core, and early motor milestones.' },
-      { title: 'Calm, Low-Germ Home Environment', text: 'Smaller group sizes mean dramatically lower exposure to daycare germs and consistent attachment with one loving, CDA-certified caregiver.' }
+      { title: 'Calm, Low-Germ Home Environment', text: 'Smaller group sizes mean dramatically lower exposure to daycare germs and consistent attachment with one loving, CDA-certified caregiver.' },
+      { title: 'Breastmilk, Formula & Puree Transition Support', text: 'We follow Virginia licensing protocols for safe breastmilk storage, gentle bottle warming, responsive paced feeding, and USDA CACFP-compliant first solid purees when your pediatrician gives the green light.' },
+      { title: 'Pediatric CPR/AED & Direct Parent Updates', text: 'Our lead infant educator maintains current Pediatric CPR, AED, and First Aid certifications and keeps parents informed throughout the day on bottles, naps, diapers, and first smiles.' }
     ],
     faqs: [
       {
@@ -285,6 +337,14 @@ export const localPages = [
       {
         q: 'Is infant care covered by Virginia Subsidy or Military MCCYN?',
         a: 'Yes, eligible families can use Virginia Child Care Subsidy (Fairfax County) or Military MCCYN fee assistance toward infant tuition.'
+      },
+      {
+        q: 'How do you help babies adjust during their first week of infant daycare?',
+        a: 'We invite parents to share familiar feeding and nap cues before day one, maintain a quiet soothing nursery atmosphere, and offer gentle holding and consistent voice reassurance so babies form secure attachment quickly.'
+      },
+      {
+        q: 'How often are infant toys, cribs, and changing areas sanitized?',
+        a: 'Diaper changing surfaces are disinfected after every single use, mouthed infant toys are sanitized daily with child-safe medical-grade solutions, and crib sheets are washed regularly under Virginia licensing standards.'
       }
     ],
     relatedBlogSlugs: [
@@ -299,7 +359,7 @@ export const localPages = [
     badge: 'Ages 1–5 Years • Toddler & Early Preschool',
     h1: 'Toddler & Early Preschool in Lorton, VA (1–5 Years)',
     metaTitle: 'Toddler Care & Early Preschool in Lorton, VA | Pre-K Ready',
-    metaDescription: 'Play-based toddler care & early preschool in Lorton, VA (22079). Gentle potty training, phonics, math puzzles, FCPS kindergarten readiness, free USDA CACFP meals, 6 AM-6 PM.',
+    metaDescription: 'Play-based toddler care & early preschool in Lorton, VA (22079). Gentle potty training, phonics, math, FCPS Pre-K readiness & free CACFP meals, 6 AM-6 PM.',
     keywords: 'early preschool in Lorton VA, toddler daycare Lorton VA, Pre-K readiness Lorton Virginia, licensed preschool Fairfax County 22079, potty training daycare Lorton VA',
     directAnswer: 'Sunny Skies Daycare Center offers a Virginia state-licensed, CDA-led toddler and early preschool program in Lorton, VA (22079) for ages 1 to 5. Children thrive through sensory discovery, gentle potty training support, early phonics and number writing, bilingual circle time, fenced outdoor play, and complimentary daily USDA CACFP meals to build confident Fairfax County (FCPS) kindergarten readiness.',
     heroImage: '/images/gallery/number-writing-desk.jpg',
@@ -316,7 +376,9 @@ export const localPages = [
       { title: 'FCPS Kindergarten Readiness Without Pressure', text: 'Pre-K learners practice letter recognition, pencil grip, counting, tangram geometry, and cooperative sharing through joyful small-group stations.' },
       { title: 'Gentle Potty Training Support', text: 'When your toddler shows readiness signs, we mirror your home routine with patient encouragement and zero shame.' },
       { title: 'Screen-Free Sensory & Language Growth', text: 'Hands-on bead sorting, Lego engineering, daily read-alouds, and bilingual circle-time songs spark rapid vocabulary expansion.' },
-      { title: 'Daily Fresh-Air Outdoor Play', text: 'Structured outdoor yard play builds balance, gross motor coordination, and healthy sleep habits.' }
+      { title: 'Daily Fresh-Air Outdoor Play', text: 'Structured outdoor yard play builds balance, gross motor coordination, and healthy sleep habits.' },
+      { title: 'Complimentary USDA CACFP Healthy Meals', text: 'Growing toddlers and preschoolers enjoy whole-grain breakfasts, freshly prepared warm lunches, and nut-free fresh fruit snacks every day at zero extra cost to parents.' },
+      { title: 'Social-Emotional Coaching & Calm Transitions', text: 'Predictable daily routines, positive redirection, and guided turn-taking help toddlers manage big feelings and build lasting classroom confidence.' }
     ],
     faqs: [
       {
@@ -334,6 +396,14 @@ export const localPages = [
       {
         q: 'Can we tour the preschool classroom before enrolling?',
         a: 'Absolutely! Book a free in-person tour at sunnyskiesydaycarecenter.com/appointment or call/text +1 (703) 606-1557.'
+      },
+      {
+        q: 'Do you use iPads, tablets, or television during toddler and preschool hours?',
+        a: 'No. Our early childhood program is 100% screen-free so toddlers and preschoolers develop stronger speech, longer attention spans, and real hands-on problem-solving skills.'
+      },
+      {
+        q: 'Are Virginia Child Care Subsidy and Military MCCYN accepted for preschool?',
+        a: 'Yes! Eligible Lorton, Fort Belvoir, and Fairfax County families can apply both Virginia Child Care Subsidy and Military MCCYN fee assistance toward toddler and Pre-K enrollment.'
       }
     ],
     relatedBlogSlugs: [
@@ -348,7 +418,7 @@ export const localPages = [
     badge: 'Ages 5–15 Years • Homework Club & Care',
     h1: 'Before & After School Care in Lorton, VA (Ages 5–15)',
     metaTitle: 'Before & After School Care in Lorton, VA | Ages 5-15',
-    metaDescription: 'Licensed before & after school care in Lorton, VA (22079) for ages 5-15. Quiet homework coaching, STEM games, outdoor play, free USDA CACFP snacks & meals, open 6 AM-6 PM.',
+    metaDescription: 'Licensed before & after school care in Lorton, VA (22079) for ages 5-15. Quiet homework help, STEM games, outdoor play & free CACFP snacks, open 6 AM-6 PM.',
     keywords: 'before and after school care Lorton VA, after school program Lorton VA 22079, homework help daycare Lorton, school age childcare Fairfax County, summer camp daycare Lorton VA',
     directAnswer: 'Sunny Skies Daycare Center provides Virginia state-licensed before and after school care in Lorton, VA (22079) for elementary and middle school students aged 5 to 15. Open 6:00 AM to 6:00 PM Monday through Friday, our program includes quiet supervised homework coaching, screen-balanced STEM and reading clubs, fenced outdoor recreation, and complimentary USDA CACFP breakfasts and afternoon snacks.',
     heroImage: '/images/gallery/school-age-study-table.jpg',
@@ -365,7 +435,9 @@ export const localPages = [
       { title: 'Homework Done Before You Get Home', text: 'Dedicated study tables and calm CDA-guided homework check-ins mean evenings at home stay relaxed for family dinner and rest.' },
       { title: 'Safe, Supervised Space Up to Age 15', text: 'Parents don’t have to worry about older elementary or middle schoolers home alone after dismissal—especially on FCPS early-release days.' },
       { title: 'Nutritious After-School Fuel Included', text: 'Fresh fruit, whole-grain snacks, and wholesome CACFP meals keep growing kids energized without sugary junk food.' },
-      { title: 'One Drop-Off for All Siblings', text: 'Families with both younger children (infants/toddlers) and school-age kids can keep everyone together in one trusted, licensed Lorton home.' }
+      { title: 'One Drop-Off for All Siblings', text: 'Families with both younger children (infants/toddlers) and school-age kids can keep everyone together in one trusted, licensed Lorton home.' },
+      { title: '6:00 AM Early Drop-Off for Working Commuters', text: 'Our 6:00 AM opening and 6:00 PM closing align seamlessly with I-95, Route 1, VRE, and Fort Belvoir work schedules so parents never rush to beat school bells.' },
+      { title: 'Balanced STEM Games, Reading & Fenced Outdoor Play', text: 'After homework is complete, students unwind with strategy board games, creative building challenges, quiet reading time, and active fresh-air yard games.' }
     ],
     faqs: [
       {
@@ -383,6 +455,14 @@ export const localPages = [
       {
         q: 'How do I reserve a before/after-school spot?',
         a: 'Call or text +1 (703) 606-1557 or schedule a tour online at sunnyskiesydaycarecenter.com/appointment.'
+      },
+      {
+        q: 'Do you provide care on FCPS teacher workdays, early-release days, and school breaks?',
+        a: 'Yes! We support working parents during FCPS early-release days, teacher workdays, and most school breaks so your childcare schedule stays predictable all year.'
+      },
+      {
+        q: 'Can we use Virginia Child Care Subsidy or Military MCCYN for before and after school care?',
+        a: 'Yes. Eligible families in Lorton, Fairfax County, and Fort Belvoir can apply Virginia Child Care Subsidy or Military MCCYN fee assistance toward school-age care.'
       }
     ],
     relatedBlogSlugs: [

@@ -144,7 +144,7 @@ onMounted(() => {
   if (descMeta) {
     descMeta.setAttribute(
       'content',
-      'Review the Terms of Service, Google AdSense disclosures, and editorial citation standards for Sunny Skies Daycare in Lorton, VA.'
+      'Review our Terms of Service, Google AdSense publisher disclosures, and CDA-reviewed editorial standards for our licensed home daycare in Lorton, VA 22079.'
     )
   }
   window.scrollTo({ top: 0, behavior: 'smooth' })
