@@ -203,15 +203,23 @@ const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes,
   scrollBehavior(to, from, savedPosition) {
+    if (to.hash) {
+      return { el: to.hash, behavior: 'smooth' }
+    }
     if (savedPosition) {
       return savedPosition
-    } else {
-      return { top: 0, behavior: 'smooth' }
     }
+    return { top: 0, left: 0, behavior: 'instant' }
   }
 })
 
 router.afterEach((to) => {
+  // Always move viewport immediately to the top on route change (unless navigating to an anchor hash)
+  if (typeof window !== 'undefined' && !to.hash) {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+    document.documentElement.scrollTop = 0
+    document.body.scrollTop = 0
+  }
   // 1. Dynamic Unique Document Title & Title Meta Tags
   if (to.meta && to.meta.title) {
     document.title = to.meta.title
