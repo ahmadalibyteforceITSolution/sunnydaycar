@@ -203,6 +203,40 @@
         </div>
 
       </div>
+
+      <!-- Parent Tour Preparation & Enrollment Overview -->
+      <div class="mt-14 bg-white rounded-3xl p-8 sm:p-10 border border-[#E8E2D6] shadow-soft space-y-6">
+        <div class="max-w-3xl space-y-2">
+          <span class="tecture-tag tecture-tag-line">Tour Preparation Guide</span>
+          <h2 class="text-2xl sm:text-3xl font-display font-normal text-[#122B4A]">
+            What to Expect When Visiting Our Lorton Home Daycare
+          </h2>
+          <p class="text-sm text-[#4B5B73] leading-relaxed">
+            Every private tour at Sunny Skies Daycare Center is relaxed, unhurried, and tailored to your child's age group. Whether you are preparing for your first infant drop-off, transitioning a curious toddler into screen-free discovery, or looking for dependable before- and after-school care near I-95 and Fort Belvoir, visiting in person gives you complete confidence in your childcare choice.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-sm text-[#4B5B73]">
+          <div class="p-5 rounded-2xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-2">
+            <h3 class="text-base font-display font-normal text-[#122B4A]">Licensing &amp; Safety Walkthrough</h3>
+            <p class="text-xs leading-relaxed">
+              Inspect our Virginia family day home license, CDA credentials, Pediatric CPR &amp; First Aid certifications, AAP-compliant infant safe-sleep cribs, and sanitized daily play zones.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-2">
+            <h3 class="text-base font-display font-normal text-[#122B4A]">Curriculum &amp; CACFP Menus</h3>
+            <p class="text-xs leading-relaxed">
+              Review our screen-free daily schedule, phonics and tangram math stations, fenced backyard play area, and complimentary USDA CACFP weekly breakfast, warm lunch, and fruit snack menus.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl bg-[#FAF8F4] border border-[#E8E2D6] space-y-2">
+            <h3 class="text-base font-display font-normal text-[#122B4A]">Subsidies &amp; Military MCCYN</h3>
+            <p class="text-xs leading-relaxed">
+              Bring any questions about private-pay tuition, Fairfax County Virginia Child Care Subsidy vouchers, or Military Child Care in Your Neighborhood (MCCYN) fee assistance for Fort Belvoir families.
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- Booking Confirmation Modal -->
