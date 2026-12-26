@@ -1,6 +1,23 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/design-partner",
+      "destination": "https://www.hqdesignservices.com/",
+      "permanent": true
+    },
+    {
+      "source": "/interior-design",
+      "destination": "https://www.hqdesignservices.com/",
+      "permanent": true
+    },
+    {
+      "source": "/hq-design",
+      "destination": "https://www.hqdesignservices.com/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/((?!api/|assets/|images/|.*\\.(?:js|mjs|css|png|jpg|jpeg|webp|svg|ico|woff2?|ttf|json|xml|txt|csv)$).*)",

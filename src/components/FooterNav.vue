@@ -136,7 +136,17 @@
           <span>↑ Back to top</span>
         </button>
 
-        <p class="text-[#64748B]">Lorton, VA · Licensed Home Daycare</p>
+        <p class="text-[#64748B]">
+          Lorton, VA · Design Partner:
+          <a
+            href="https://www.hqdesignservices.com/"
+            target="_blank"
+            rel="noopener"
+            class="text-[#122B4A] hover:text-[#0E7490] font-semibold underline decoration-[#0E7490]/35 hover:decoration-[#0E7490] transition-colors"
+          >
+            H&amp;Q Design Services
+          </a>
+        </p>
       </div>
     </div>
   </footer>

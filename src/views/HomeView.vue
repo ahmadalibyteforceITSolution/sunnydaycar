@@ -455,7 +455,9 @@
             <p class="text-sm sm:text-base text-[#4B5B73] leading-relaxed">
               Welcome to <strong class="text-[#122B4A]">Sunny Skies Daycare Center</strong> in Lorton, VA. Led by a
               <router-link to="/about" class="text-[#0E7490] font-medium underline decoration-[#0E7490]/35 hover:decoration-[#0E7490]">nationally CDA-certified early educator</router-link>,
-              we pair the emotional warmth of a loving home with Virginia state licensing,
+              we pair the emotional warmth of a thoughtfully designed home — with clean, child-friendly space aesthetics inspired by
+              <a href="https://www.hqdesignservices.com/" target="_blank" rel="noopener" class="text-[#0E7490] font-medium underline decoration-[#0E7490]/35 hover:decoration-[#0E7490]">H&amp;Q Design Services</a>
+              — alongside Virginia state licensing,
               <router-link to="/services" class="text-[#0E7490] font-medium underline decoration-[#0E7490]/35 hover:decoration-[#0E7490]">screen-free early learning</router-link>,
               and complimentary
               <router-link to="/blog/cacfp-usda-food-program-benefits" class="text-[#0E7490] font-medium underline decoration-[#0E7490]/35 hover:decoration-[#0E7490]">USDA CACFP homemade meals</router-link>.
@@ -645,6 +647,17 @@
             <h2 class="text-3xl sm:text-4xl lg:text-[42px] font-display font-normal text-[#122B4A] leading-tight">
               Real Classrooms, Crafts &amp; Play Spaces in Lorton
             </h2>
+            <p class="text-sm text-[#4B5B73]">
+              Warm, organized learning zones styled for calm focus · Interior &amp; architectural design partner:
+              <a
+                href="https://www.hqdesignservices.com/"
+                target="_blank"
+                rel="noopener"
+                class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/35 hover:decoration-[#0E7490]"
+              >
+                H&amp;Q Design Services ↗
+              </a>
+            </p>
           </div>
           <router-link
             to="/appointment"

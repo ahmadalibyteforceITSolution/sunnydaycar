@@ -18,7 +18,7 @@
             </h1>
 
             <p class="text-base sm:text-lg text-[#4B5B73] leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              At Sunny Skies Daycare, your child's emotional comfort, safety, curiosity, and joyful early learning come first. We serve Fairfax County families with <router-link to="/citations" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">Virginia-licensed home childcare</router-link> and structured <router-link to="/services" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">developmental programs</router-link> for ages newborn through 15.
+              At Sunny Skies Daycare, your child's emotional comfort, safety, curiosity, and joyful early learning come first. We serve Fairfax County families with <router-link to="/citations" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">Virginia-licensed home childcare</router-link>, structured <router-link to="/services" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">developmental programs</router-link>, and calm home interiors inspired by <a href="https://www.hqdesignservices.com/" target="_blank" rel="noopener" class="text-[#0E7490] font-semibold underline decoration-[#0E7490]/30 hover:decoration-[#0E7490]">H&amp;Q Design Services</a> for ages newborn through 15.
             </p>
 
             <!-- High-Trust Action Buttons -->
