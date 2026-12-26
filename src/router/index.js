@@ -99,6 +99,22 @@ const routes = [
     }
   },
   {
+    path: '/all-guides',
+    name: 'AllGuidesDirectory',
+    component: () => import('../views/AllGuidesDirectoryView.vue'),
+    meta: {
+      title: 'All 50 Parenting & Childcare Guides Directory | Sunny Skies Daycare',
+      description: 'Complete directory of all 50 CDA-reviewed childcare, infant safe sleep, USDA CACFP nutrition, Fairfax subsidy, and Fort Belvoir MCCYN guides.',
+      keywords: 'All Childcare Guides Lorton VA, Parenting Articles Directory, Sunny Skies Daycare Blog Directory, Fairfax County Childcare Guides',
+      schema: {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        'url': 'https://www.sunnyskiesydaycarecenter.com/all-guides',
+        'name': 'All 50 Parenting & Childcare Guides Directory | Sunny Skies Daycare'
+      }
+    }
+  },
+  {
     path: '/blog/:slug',
     name: 'BlogPostDetail',
     component: () => import('../views/BlogPostDetailView.vue')

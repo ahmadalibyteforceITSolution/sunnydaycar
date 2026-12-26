@@ -50,6 +50,7 @@
             <li><router-link to="/about" class="hover:text-[#0E7490] transition-colors">About Provider</router-link></li>
             <li><router-link to="/citations" class="hover:text-[#0E7490] transition-colors">Accreditations</router-link></li>
             <li><router-link to="/blog" class="hover:text-[#0E7490] transition-colors">Parent Guides</router-link></li>
+            <li><router-link to="/all-guides" class="hover:text-[#0E7490] transition-colors">All 50 Guides</router-link></li>
             <li><router-link to="/contact" class="hover:text-[#0E7490] transition-colors">Contact</router-link></li>
           </ul>
         </div>
