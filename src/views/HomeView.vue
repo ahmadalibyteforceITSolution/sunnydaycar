@@ -823,32 +823,6 @@
             </article>
           </div>
 
-          <!-- Clean 2-Row Popular Guides Pill Strip (HQ Design Style, Expandable to All 50) -->
-          <div class="pt-6 border-t border-[#E8E2D6] space-y-3.5">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#64748B]">
-                Popular Lorton, Fairfax &amp; Fort Belvoir Parent Guides
-              </div>
-              <button
-                type="button"
-                @click="showAllGuideLinks = !showAllGuideLinks"
-                class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0E7490] hover:text-[#122B4A] transition-colors cursor-pointer"
-              >
-                {{ showAllGuideLinks ? 'Show Fewer Guides −' : `View All ${allBlogLinks.length} Guides +` }}
-              </button>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <router-link
-                v-for="pill in visibleGuidePills"
-                :key="pill.slug"
-                :to="`/blog/${pill.slug}`"
-                class="px-3.5 py-1.5 rounded-full bg-[#FAF8F4] hover:bg-[#122B4A] text-[#122B4A] hover:text-white border border-[#E8E2D6] text-xs font-medium transition-colors"
-              >
-                {{ pill.label }}
-              </router-link>
-            </div>
-          </div>
-
         </div>
       </div>
     </section>
@@ -861,7 +835,7 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted, onUnmounted, defineAsyncComponent } from 'vue'
+import { ref, onMounted, onUnmounted, defineAsyncComponent } from 'vue'
 import {
   Clock,
   ArrowRight,
@@ -886,7 +860,6 @@ import {
 } from 'lucide-vue-next'
 import IconWhatsApp from '../components/icons/IconWhatsApp.vue'
 import { featuredBlogs } from '../data/featuredBlogs.js'
-import { allBlogLinks } from '../data/blogIndex.js'
 const ProgramEstimator = defineAsyncComponent(() => import('../components/ProgramEstimator.vue'))
 const ShowcaseGallery = defineAsyncComponent(() => import('../components/ShowcaseGallery.vue'))
 const CitationsAccreditationSection = defineAsyncComponent(() => import('../components/CitationsAccreditationSection.vue'))
@@ -1066,26 +1039,6 @@ const workflowSteps = [
     description: 'Stay connected with real-time communication, milestone check-ins, and ongoing partnership with the same trusted caregiver.'
   }
 ]
-
-const showAllGuideLinks = ref(false)
-
-const shortPopularGuides = [
-  { slug: 'choosing-licensed-daycare-lorton-va', label: 'Choosing Licensed Daycare' },
-  { slug: 'safe-sleep-guidelines-infants-daycare', label: 'Infant Safe Sleep (AAP)' },
-  { slug: 'cacfp-usda-food-program-benefits', label: 'USDA CACFP Nutrition' },
-  { slug: 'kindergarten-readiness-skills-fairfax-county', label: 'Fairfax Pre-K Readiness' },
-  { slug: 'fairfax-county-child-care-subsidy-application-guide', label: 'Fairfax VA Subsidies' },
-  { slug: 'military-childcare-subsidies-mccyn-northern-va', label: 'Fort Belvoir MCCYN' },
-  { slug: 'benefits-of-screen-free-daycare-environment', label: '100% Screen-Free Care' },
-  { slug: 'family-home-daycare-vs-large-commercial-centers', label: 'Home Daycare vs. Centers' },
-  { slug: 'before-after-school-care-lorton-elementary', label: 'After-School Homework Club' },
-  { slug: 'childcare-costs-rates-fairfax-county-lorton-va', label: '2026 Fairfax Daycare Rates' }
-]
-
-const visibleGuidePills = computed(() => {
-  if (!showAllGuideLinks.value) return shortPopularGuides
-  return allBlogLinks.map((b) => ({ slug: b.slug, label: b.title }))
-})
 
 // Hero Glass Form State
 const mobileForm = ref({

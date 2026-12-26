@@ -144,9 +144,11 @@
                 Virginia state-licensed family home daycare director in Lorton, VA (Fairfax County, 22079) with over 15 years of hands-on infant, toddler, and Pre-K teaching experience, Pediatric CPR/AED &amp; First Aid certification, and active USDA CACFP nutrition participation.
               </p>
               <div class="flex flex-wrap items-center gap-3 pt-1 text-[11px] font-semibold">
-                <router-link to="/about" class="text-[#00BDE0] hover:underline">Meet Our Educator &rarr;</router-link>
+                <router-link to="/about" class="text-[#0E7490] hover:underline">Meet Our Educator &rarr;</router-link>
                 <span class="text-gray-300">•</span>
-                <router-link to="/appointment" class="text-[#0A3366] hover:text-[#00BDE0] hover:underline">Schedule a Tour</router-link>
+                <router-link to="/appointment" class="text-[#122B4A] hover:text-[#0E7490] hover:underline">Schedule a Tour</router-link>
+                <span class="text-gray-300">•</span>
+                <a href="https://www.hqdesignservices.com/" target="_blank" rel="noopener" class="text-[#0E7490] hover:text-[#122B4A] hover:underline">Interior &amp; Architecture Partner: H&amp;Q Design Services &#8599;</a>
               </div>
             </div>
           </div>
