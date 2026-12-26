@@ -40,9 +40,11 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['"DM Sans"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
-        heading: ['"Fraunces"', 'Georgia', 'serif'],
-        ui: ['"Plus Jakarta Sans"', '"DM Sans"', 'system-ui', 'sans-serif'],
+        sans: ['"Archivo"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
+        heading: ['"Libre Caslon Text"', 'Georgia', 'serif'],
+        display: ['"Libre Caslon Text"', 'Georgia', 'serif'],
+        ui: ['"Archivo"', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       boxShadow: {
         'glow-cyan': '0 10px 25px -5px rgba(14, 116, 144, 0.22)',

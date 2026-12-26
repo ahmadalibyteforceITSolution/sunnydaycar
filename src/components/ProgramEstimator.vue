@@ -1,147 +1,149 @@
 <template>
-  <div id="estimator" class="bg-gradient-to-br from-[#0F172A] via-[#1E293B] to-[#0A3366] rounded-3xl p-6 sm:p-12 text-white border border-gray-800 shadow-2xl relative overflow-hidden">
-    <!-- Ambient glowing accents -->
-    <div class="absolute -right-20 -top-20 w-96 h-96 bg-[#00BDE0]/20 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute -left-20 -bottom-20 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
-
-    <div class="relative z-10 space-y-8">
-      <!-- Section Header -->
-      <div class="text-center max-w-3xl mx-auto space-y-3">
-        <div class="inline-flex items-center gap-2 bg-[#00BDE0]/20 border border-[#00BDE0]/40 px-3.5 py-1 rounded-full text-xs font-bold text-[#CCF2F9]">
-          <Calculator class="w-3.5 h-3.5 text-amber-400" />
-          <span>Interactive Childcare Program Explorer</span>
-        </div>
-        <h2 class="text-2xl sm:text-4xl font-extrabold font-heading text-white tracking-tight">
-          Find the Perfect Program & Ratios for Your Child
-        </h2>
-        <p class="text-sm sm:text-base text-gray-300">
-          Select your child's age group below to see Virginia licensing caregiver ratios, daily developmental milestones, CACFP meals, and available subsidy assistance.
-        </p>
-      </div>
-
-      <!-- Age Selector Tabs -->
-      <div class="flex flex-wrap justify-center gap-2 sm:gap-3">
-        <button
-          v-for="prog in programs"
-          :key="prog.id"
-          type="button"
-          @click="selectedId = prog.id"
-          :class="[
-            'px-4 py-2.5 sm:px-6 sm:py-3 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center gap-2 border',
-            selectedId === prog.id
-              ? 'bg-[#00BDE0] text-[#0A3366] border-[#00BDE0] shadow-lg shadow-[#00BDE0]/30 scale-105'
-              : 'bg-white/10 hover:bg-white/15 text-gray-200 border-white/10'
-          ]"
-        >
-          <span class="text-base sm:text-lg">{{ prog.icon }}</span>
-          <span>{{ prog.name }}</span>
-        </button>
-      </div>
-
-      <!-- Program Details Card -->
-      <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 sm:p-8 border border-white/15 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <!-- Left: Key Stats -->
-        <div class="lg:col-span-7 space-y-5">
-          <div class="flex flex-wrap items-center gap-3">
-            <span class="bg-amber-400 text-gray-900 text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">
-              {{ currentProgram.ageRange }}
-            </span>
-            <span class="text-xs text-cyan-300 font-semibold flex items-center gap-1.5">
-              <Clock class="w-3.5 h-3.5" /> 6:00 AM – 6:00 PM Full Coverage
-            </span>
-          </div>
-
-          <h3 class="text-2xl sm:text-3xl font-bold font-heading text-white">
-            {{ currentProgram.title }}
-          </h3>
-
-          <p class="text-sm text-gray-200 leading-relaxed">
-            {{ currentProgram.description }}
+  <div id="estimator" class="bg-white rounded-3xl p-6 sm:p-10 lg:p-12 border border-[#E8E2D6] shadow-2xl relative overflow-hidden">
+    <div class="space-y-8">
+      <!-- Top Header Row (HQ Design Estimation Suite Layout) -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[#E8E2D6]">
+        <div class="space-y-2.5 max-w-2xl">
+          <span class="tecture-tag tecture-tag-line">Program &amp; Ratio Suite</span>
+          <h2 class="text-2xl sm:text-4xl font-display font-normal text-[#122B4A] leading-tight">
+            Interactive Age-Group Care &amp; Ratio Explorer
+          </h2>
+          <p class="text-sm sm:text-base text-[#4B5B73] leading-relaxed">
+            Select your child's age group to preview Virginia regulated caregiver ratios, daily screen-free milestones, complimentary USDA CACFP meals, and accepted subsidy programs.
           </p>
+        </div>
 
-          <!-- Metrics Grid -->
-          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
-            <div class="bg-white/5 rounded-xl p-3 border border-white/10 text-center">
-              <div class="text-xs text-gray-400 font-medium">Caregiver Ratio</div>
-              <div class="text-xl sm:text-2xl font-black text-[#00BDE0] mt-0.5">{{ currentProgram.ratio }}</div>
-              <div class="text-[10px] text-gray-400">Virginia Regulated</div>
-            </div>
-            <div class="bg-white/5 rounded-xl p-3 border border-white/10 text-center">
-              <div class="text-xs text-gray-400 font-medium">CACFP Meals</div>
-              <div class="text-xl sm:text-2xl font-black text-amber-400 mt-0.5">4 Daily</div>
-              <div class="text-[10px] text-gray-400">100% Free Included</div>
-            </div>
-            <div class="bg-white/5 rounded-xl p-3 border border-white/10 text-center col-span-2 sm:col-span-1">
-              <div class="text-xs text-gray-400 font-medium">Certification</div>
-              <div class="text-xl sm:text-2xl font-black text-emerald-400 mt-0.5">CDA & CPR</div>
-              <div class="text-[10px] text-gray-400">First Aid Certified</div>
-            </div>
-          </div>
+        <router-link
+          to="/services"
+          class="tecture-btn-outline px-6 py-3 shrink-0 self-start lg:self-auto"
+        >
+          <span>View Full Curriculum</span>
+          <ArrowRight class="w-3.5 h-3.5" />
+        </router-link>
+      </div>
 
-          <!-- Feature Bullets -->
-          <div class="space-y-2 pt-2">
-            <div v-for="(feat, idx) in currentProgram.features" :key="idx" class="flex items-start gap-2.5 text-xs sm:text-sm text-gray-200">
-              <CheckCircle2 class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-              <span>{{ feat }}</span>
+      <!-- 3-Column Interactive Grid (Matches HQ Design Cost Estimator) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+
+        <!-- Column 1: Select Age Group (4 cols) -->
+        <div class="lg:col-span-4 rounded-2xl border border-[#E8E2D6] bg-[#FAF8F4]/70 p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#64748B]">
+              1. Select Child's Age Group
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2">
+              <button
+                v-for="prog in programs"
+                :key="prog.id"
+                type="button"
+                @click="selectedId = prog.id"
+                :class="[
+                  'w-full px-4 py-3 rounded-xl text-left text-xs sm:text-sm font-semibold transition-all flex items-center justify-between border cursor-pointer',
+                  selectedId === prog.id
+                    ? 'bg-[#122B4A] text-white border-[#122B4A] shadow-md'
+                    : 'bg-white text-[#122B4A] border-[#E8E2D6] hover:border-[#0E7490]/50 hover:bg-[#F4EFE6]/60'
+                ]"
+              >
+                <span class="flex items-center gap-2.5">
+                  <span class="text-base">{{ prog.icon }}</span>
+                  <span>{{ prog.name }}</span>
+                </span>
+                <span
+                  class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded-full"
+                  :class="selectedId === prog.id ? 'bg-white/15 text-[#FCD34D]' : 'bg-[#F4EFE6] text-[#64748B]'"
+                >
+                  {{ prog.shortAge }}
+                </span>
+              </button>
             </div>
           </div>
         </div>
 
-        <!-- Right: Action & Tuition Assistance Box -->
-        <div class="lg:col-span-5 bg-[#0F172A]/80 rounded-2xl p-6 border border-white/20 shadow-xl space-y-5">
-          <div class="border-b border-gray-700 pb-4">
-            <div class="text-xs font-bold text-amber-400 uppercase tracking-wider">Tuition Assistance & Subsidies</div>
-            <div class="text-lg font-bold text-white mt-1">Accepted Payment Programs</div>
-            <p class="text-xs text-gray-300 mt-1">
-              We proudly support military families and working Virginia parents through approved fee assistance programs:
+        <!-- Column 2: Daily Care Highlights (4 cols) -->
+        <div class="lg:col-span-4 rounded-2xl border border-[#E8E2D6] bg-[#FAF8F4]/70 p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#64748B]">
+              2. Daily Curriculum &amp; Care
+            </div>
+            <h3 class="text-xl font-display font-normal text-[#122B4A] leading-snug">
+              {{ currentProgram.title }}
+            </h3>
+            <p class="text-xs sm:text-sm text-[#4B5B73] leading-relaxed">
+              {{ currentProgram.description }}
+            </p>
+            <ul class="space-y-2.5 pt-2">
+              <li
+                v-for="(feat, idx) in currentProgram.features"
+                :key="idx"
+                class="flex items-start gap-2 text-xs text-[#122B4A]"
+              >
+                <CheckCircle2 class="w-4 h-4 text-[#0E7490] shrink-0 mt-0.5" />
+                <span>{{ feat }}</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-3 border-t border-[#E8E2D6] flex flex-wrap gap-2 text-[11px] font-semibold">
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#EEF7F1] text-[#15803D]">
+              <Utensils class="w-3 h-3" /> 4 Free CACFP Meals
+            </span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#E6F4F7] text-[#0E7490]">
+              <ShieldCheck class="w-3 h-3" /> MCCYN &amp; VA Subsidy
+            </span>
+          </div>
+        </div>
+
+        <!-- Column 3: Highlighted Readout Box (4 cols — HQ Design Budget Box Counterpart) -->
+        <div class="lg:col-span-4 rounded-2xl border-2 border-[#0E7490]/35 bg-white p-6 shadow-xl flex flex-col justify-between text-center space-y-5">
+          <div class="space-y-2">
+            <div class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#0E7490]">
+              Virginia Regulated Care Ratio
+            </div>
+            <div class="text-4xl sm:text-5xl font-display font-normal text-[#122B4A] tracking-tight py-1">
+              {{ currentProgram.ratio }}
+            </div>
+            <p class="text-xs text-[#64748B]">
+              Age Group: <strong class="text-[#122B4A]">{{ currentProgram.ageRange }}</strong>
+            </p>
+            <p class="text-xs text-[#64748B]">
+              Hours: <strong class="text-[#122B4A]">Mon–Fri · 6:00 AM – 6:00 PM</strong>
             </p>
           </div>
 
-          <div class="space-y-3 text-xs text-gray-200">
-            <div class="flex items-center gap-2.5 bg-white/5 p-2.5 rounded-xl border border-white/10">
-              <ShieldCheck class="w-4 h-4 text-cyan-400 shrink-0" />
-              <div>
-                <strong class="text-white">Military MCCYN / Child Care Aware</strong>
-                <p class="text-[11px] text-gray-300">Active duty & DoD fee assistance subsidies</p>
-              </div>
+          <div class="bg-[#FAF8F4] rounded-xl p-3.5 border border-[#E8E2D6] text-left space-y-1.5 text-xs text-[#4B5B73]">
+            <div class="flex items-center justify-between">
+              <span>USDA CACFP Meals</span>
+              <span class="font-semibold text-[#15803D]">Included Free</span>
             </div>
-
-            <div class="flex items-center gap-2.5 bg-white/5 p-2.5 rounded-xl border border-white/10">
-              <Award class="w-4 h-4 text-amber-400 shrink-0" />
-              <div>
-                <strong class="text-white">Virginia Child Care Subsidy (DSS)</strong>
-                <p class="text-[11px] text-gray-300">Fairfax County childcare vendor approved</p>
-              </div>
+            <div class="flex items-center justify-between">
+              <span>Educator Credential</span>
+              <span class="font-semibold text-[#122B4A]">CDA &amp; Pediatric CPR</span>
             </div>
-
-            <div class="flex items-center gap-2.5 bg-white/5 p-2.5 rounded-xl border border-white/10">
-              <Utensils class="w-4 h-4 text-emerald-400 shrink-0" />
-              <div>
-                <strong class="text-white">USDA CACFP Food Program</strong>
-                <p class="text-[11px] text-gray-300">Saves families $150+/month per child in meal costs</p>
-              </div>
+            <div class="flex items-center justify-between">
+              <span>Fee Assistance</span>
+              <span class="font-semibold text-[#0E7490]">Subsidy &amp; MCCYN</span>
             </div>
           </div>
 
-          <!-- CTAs -->
-          <div class="space-y-2.5 pt-2">
+          <div class="space-y-2.5">
             <router-link
               :to="{ path: '/appointment', query: { program: currentProgram.name } }"
-              class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#00BDE0] to-cyan-500 hover:from-cyan-400 hover:to-[#00BDE0] text-[#0A3366] font-extrabold text-sm text-center flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-cyan-500/25"
+              class="tecture-btn-primary w-full py-3.5 px-5"
             >
-              <Calendar class="w-4 h-4" />
+              <Calendar class="w-3.5 h-3.5 text-[#FCD34D]" />
               <span>Book Tour for {{ currentProgram.name }}</span>
             </router-link>
 
             <a
               href="tel:+17036061557"
-              class="w-full py-3 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-white font-bold text-xs text-center flex items-center justify-center gap-2 border border-white/15 transition-colors"
+              class="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-[#0E7490] hover:text-[#122B4A] transition-colors pt-1"
             >
-              <Phone class="w-3.5 h-3.5 text-amber-400" />
-              <span>Call Director at +1 (703) 606-1557</span>
+              <Phone class="w-3.5 h-3.5" />
+              <span>Or Call Director: (703) 606-1557</span>
             </a>
           </div>
         </div>
+
       </div>
     </div>
   </div>
@@ -149,7 +151,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import { Calculator, CheckCircle2, Clock, ShieldCheck, Award, Utensils, Calendar, Phone } from 'lucide-vue-next'
+import { ArrowRight, CheckCircle2, ShieldCheck, Utensils, Calendar, Phone } from 'lucide-vue-next'
 
 const selectedId = ref('infant')
 
@@ -157,76 +159,81 @@ const programs = [
   {
     id: 'infant',
     name: 'Infant & Baby',
+    shortAge: '0–16 Mo',
     icon: '🍼',
     ageRange: 'Newborn to 16 Months',
     ratio: '1 : 4',
     title: 'Nurturing Infant Nursery & Sensory Care',
-    description: 'A cozy, sanitized infant haven designed for peaceful naps, personalized bottle feedings, tummy time, and gentle caregiver bonding.',
+    description: 'A calm, sanitized infant haven designed for AAP-compliant safe naps, personalized bottle feedings, tummy time, and gentle caregiver bonding.',
     features: [
-      'Strict individualized feeding & sleep logs updated in real-time',
-      'Daily sensory tactile tracking, songs & gentle rocking',
-      'Sanitized cribs with individual sanitized sheets & bedding',
-      'Gentle transition for returning working & military moms'
+      'Individualized feeding & sleep logs shared daily',
+      'Sensory tactile tracking, lullabies & gentle rocking',
+      'Sanitized individual cribs with fresh bedding',
+      'Warm transition support for working & military parents'
     ]
   },
   {
     id: 'toddler',
     name: 'Toddler Discovery',
+    shortAge: '16–24 Mo',
     icon: '🧸',
     ageRange: '16 to 24 Months',
     ratio: '1 : 5',
     title: 'Curious Toddler Motor & Language Exploration',
-    description: 'Toddlers develop confidence through shape sorting tangrams, safe climbing blocks, vocabulary expansion, and social group discovery.',
+    description: 'Toddlers build confidence through shape sorting tangrams, safe climbing blocks, vocabulary expansion, and joyful small-group discovery.',
     features: [
-      'Tangram shape puzzles and colorful building blocks',
-      'Daily animal phonics songs, gestures & speech vocabulary',
-      'Gentle, stress-free potty-training cooperation',
-      'Safe indoor gross-motor play & supervised yard games'
+      'Tangram shape puzzles and wooden building blocks',
+      'Daily phonics songs, gestures & speech vocabulary',
+      'Gentle, stress-free potty-training partnership',
+      'Supervised indoor motor play & fenced yard games'
     ]
   },
   {
     id: 'preschool',
     name: 'Early Preschool',
+    shortAge: '2–3 Yrs',
     icon: '🎨',
     ageRange: '2 to 3 Years',
     ratio: '1 : 8',
     title: 'Creative Preschool Arts, Numbers & Phonics',
-    description: 'Focused early learning center emphasizing social-emotional sharing, finger painting, number recognition, and healthy meal manners.',
+    description: 'Screen-free early learning emphasizing social-emotional sharing, brushwork, early counting, and healthy family-style meal habits.',
     features: [
       'Interactive morning circle: calendar, weather & feelings',
-      'Sensory petal crafts, playdough modeling & finger painting',
-      'Early math counting 1-20 and primary colors mastery',
-      'Family-style dining promoting utensil skills and table courtesy'
+      'Sensory crafts, playdough modeling & finger painting',
+      'Early math counting 1–20 and primary colors mastery',
+      'Family-style dining promoting utensil skills & courtesy'
     ]
   },
   {
     id: 'prek',
     name: 'Pre-K Readiness',
+    shortAge: '4–5 Yrs',
     icon: '📚',
     ageRange: '4 to 5 Years',
     ratio: '1 : 10',
     title: 'Kindergarten Readiness & Early Literacy',
-    description: 'Comprehensive curriculum preparing young minds for Fairfax County Public Schools (FCPS) with letter formation, phonics, and science curiosity.',
+    description: 'Structured curriculum preparing young learners for Fairfax County Public Schools (FCPS) with phonics, letter formation, and curiosity.',
     features: [
-      'Sight-word recognition, handwriting & name writing practice',
-      'Early STEAM logic, nature observations & weather experiments',
-      'Structured group cooperation and independent problem solving',
-      'Nutritious CACFP meals giving sustained morning learning energy'
+      'Sight-word recognition, handwriting & name writing',
+      'Early STEAM logic, nature walks & weather charts',
+      'Group cooperation and independent problem solving',
+      'Nutritious USDA CACFP meals fueling morning learning'
     ]
   },
   {
     id: 'schoolage',
     name: 'School-Age Club',
+    shortAge: '5–15 Yrs',
     icon: '🎒',
     ageRange: 'Ages 5 to 15 Years',
     ratio: '1 : 15',
-    title: 'Before & After School Tutoring & Enrichment',
-    description: 'Safe haven for older children offering dedicated homework tutoring, nutritious afternoon snacks, outdoor sports, and constructive socializing.',
+    title: 'Before & After School Homework & Enrichment',
+    description: 'Supportive home setting for older children offering quiet homework tables, wholesome afternoon snacks, outdoor sports, and social games.',
     features: [
-      'Quiet, supervised homework assistance by experienced educators',
-      'Wholesome hot snack upon arrival from Fairfax schools',
-      'Spacious outdoor fenced yard for sports and soccer play',
-      'Extended hours: open as early as 6:00 AM and until 6:00 PM'
+      'Quiet, supervised homework assistance daily',
+      'Wholesome afternoon snack upon school arrival',
+      'Private fenced yard for outdoor sports & fresh air',
+      'Extended commuter hours from 6:00 AM to 6:00 PM'
     ]
   }
 ]

@@ -2,6 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --ss-canvas: #FAF8F4;
+  --ss-paper: #FFFFFF;
+  --ss-sand: #F4EFE6;
+  --ss-line: #E8E2D6;
+  --ss-ink: #122B4A;
+  --ss-ink-dark: #0B1D35;
+  --ss-slate: #4B5B73;
+  --ss-muted: #64748B;
+  --ss-teal: #0E7490;
+  --ss-teal-hover: #0B5E75;
+  --ss-teal-light: #E6F4F7;
+  --ss-amber: #D97706;
+  --ss-amber-soft: #FEF7E6;
+  --ss-amber-bright: #FCD34D;
+  --ss-sage: #15803D;
+  --ss-sage-light: #EEF7F1;
+}
+
 @layer base {
   html, body {
     overflow-x: hidden;
@@ -9,14 +28,16 @@
     width: 100%;
   }
   body {
-    @apply font-sans text-brand-slate bg-brand-cream antialiased selection:bg-brand-teal-light selection:text-brand-navy;
+    @apply font-sans text-[#4B5B73] bg-[#FAF8F4] antialiased selection:bg-[#E6F4F7] selection:text-[#122B4A];
+    font-size: 16px;
+    line-height: 1.65;
   }
-  h1, h2, h3, .font-heading {
-    font-family: 'Fraunces', Georgia, serif;
+  h1, h2, h3, .font-heading, .font-display {
+    font-family: 'Libre Caslon Text', Georgia, serif;
     letter-spacing: -0.015em;
   }
   h4, h5, h6 {
-    font-family: 'Plus Jakarta Sans', 'DM Sans', system-ui, sans-serif;
+    font-family: 'Archivo', system-ui, sans-serif;
     letter-spacing: -0.01em;
   }
   h1, h2 {
@@ -43,8 +64,166 @@
   background: #0E7490;
 }
 
-/* Continuous Marquee Animation */
+/* Editorial Theme System (HQ Design Architecture + Sunny Skies Palette) */
+.tecture-tag {
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: #0E7490;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.tecture-tag-line::before {
+  content: '';
+  display: inline-block;
+  width: 1.5rem;
+  height: 1px;
+  background-color: #0E7490;
+  flex-shrink: 0;
+}
+
+.tecture-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E2D6;
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 45px -32px rgba(18, 43, 74, 0.22);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tecture-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(14, 116, 144, 0.45);
+  box-shadow: 0 26px 55px -30px rgba(18, 43, 74, 0.32);
+}
+
+.tecture-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background-color: #122B4A;
+  color: #FFFFFF;
+  border: 1px solid #122B4A;
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tecture-btn-primary:hover {
+  background-color: #0E7490;
+  border-color: #0E7490;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px -8px rgba(14, 116, 144, 0.42);
+}
+
+.tecture-btn-accent {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background-color: #0E7490;
+  color: #FFFFFF;
+  border: 1px solid #0B5E75;
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tecture-btn-accent:hover {
+  background-color: #0B5E75;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px -8px rgba(14, 116, 144, 0.45);
+}
+
+.tecture-btn-amber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background-color: #FCD34D;
+  color: #122B4A;
+  border: 1px solid #F59E0B;
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tecture-btn-amber:hover {
+  background-color: #FBBF24;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px -8px rgba(217, 119, 6, 0.45);
+}
+
+.tecture-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background-color: transparent;
+  color: #122B4A;
+  border: 1px solid rgba(18, 43, 74, 0.25);
+  font-family: 'Archivo', system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tecture-btn-outline:hover,
+.group:hover .tecture-btn-outline-group {
+  background-color: #0E7490;
+  border-color: #0E7490;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px -10px rgba(14, 116, 144, 0.38);
+}
+
+/* Hero Ken Burns & Slide Progress */
+@keyframes heroKen {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.09); }
+}
+
+.animate-hero-ken {
+  animation: heroKen 12s ease-out forwards;
+}
+
+@keyframes slideProgress {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+
+.animate-slide-progress {
+  animation: slideProgress 6.5s linear forwards;
+}
+
+/* Continuous Marquee & Reviews Slider */
 @keyframes marquee-scroll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes reviews-slider-rtl {
   0% { transform: translateX(0%); }
   100% { transform: translateX(-50%); }
 }
@@ -60,11 +239,22 @@
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: marquee-scroll 34s linear infinite;
+  animation: marquee-scroll 38s linear infinite;
   will-change: transform;
 }
 
 .animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-reviews-marquee {
+  display: flex;
+  width: max-content;
+  animation: reviews-slider-rtl 46s linear infinite;
+  will-change: transform;
+}
+
+.animate-reviews-marquee:hover {
   animation-play-state: paused;
 }
 
@@ -74,22 +264,13 @@
   50% { transform: translateY(-6px); }
 }
 
-@keyframes float-delayed {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-8px); }
-}
-
 .animate-float {
   animation: float-slow 5s ease-in-out infinite;
 }
 
-.animate-float-delayed {
-  animation: float-delayed 6s ease-in-out 1.5s infinite;
-}
-
 /* Refined Glass & Accent Surfaces */
 .glass-header {
-  background: rgba(255, 255, 255, 0.96);
+  background: rgba(250, 248, 244, 0.94);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
